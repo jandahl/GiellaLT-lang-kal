@@ -1,0 +1,27 @@
+# fail2ban jail: ban IPs that repeatedly hit the API without a valid key.
+# Install to: /etc/fail2ban/jail.d/caddy-apikey.local  then  systemctl restart fail2ban
+#
+# IMPORTANT (Docker): published container ports are filtered in the DOCKER-USER
+# chain, NOT INPUT. A ban placed in INPUT will NOT block traffic to the
+# container. We therefore set chain = DOCKER-USER so bans actually take effect.
+# (On nftables-only hosts, use a corresponding nftables banaction instead.)
+
+[caddy-apikey]
+enabled   = true
+filter    = caddy-apikey
+backend   = auto
+
+# Point this at the host path where compose mounts Caddy's log (deploy/logs).
+# Edit to the absolute path on your VPS, e.g. /opt/lang-kal/deploy/logs/access.log
+logpath   = /opt/lang-kal/deploy/logs/access.log
+
+maxretry  = 5
+findtime  = 10m
+bantime   = 1h
+# Escalate repeat offenders (optional; needs fail2ban >= 0.11):
+# bantime.increment = true
+# bantime.maxtime   = 1w
+
+port      = http,https
+banaction = iptables-allports
+chain     = DOCKER-USER

@@ -17,11 +17,12 @@ Hardening posture:
 from __future__ import annotations
 
 import asyncio
+import hmac
 import os
 import re
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
@@ -42,6 +43,11 @@ MAX_OUTPUT_BYTES = int(os.environ.get("MAX_OUTPUT_BYTES", "8000000"))  # 8 MB
 
 HFST_LOOKUP = os.environ.get("HFST_LOOKUP", "hfst-optimized-lookup")
 KAL_ANALYSE = os.environ.get("KAL_ANALYSE", str(GIELLA_PREFIX / "bin" / "kal-analyse"))
+
+# Shared-secret auth. Required: the service refuses protected requests unless a
+# matching X-API-Key header is present. This is the app-layer backstop; the
+# Caddy edge also enforces it (and is where fail2ban watches for abuse).
+API_KEY = os.environ.get("API_KEY", "")
 
 # Only allow analyser filenames that physically exist in FST_DIR and match a
 # strict pattern. This prevents path traversal via the `analyser` field.
@@ -88,6 +94,24 @@ class Token(BaseModel):
 class AnalyseResponse(BaseModel):
     analyser: str
     tokens: list[Token]
+
+
+# ---------------------------------------------------------------------------
+# Auth
+# ---------------------------------------------------------------------------
+def require_api_key(x_api_key: str | None = Header(default=None)) -> None:
+    """Constant-time check of the X-API-Key header against the configured key.
+
+    Fails closed: if no key is configured on the server, every protected
+    request is rejected rather than silently left open."""
+    if not API_KEY:
+        raise HTTPException(status_code=503, detail="Server auth not configured.")
+    if not hmac.compare_digest(x_api_key or "", API_KEY):
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid or missing API key.",
+            headers={"WWW-Authenticate": "ApiKey"},
+        )
 
 
 # ---------------------------------------------------------------------------
@@ -194,7 +218,7 @@ async def health() -> JSONResponse:
     return JSONResponse({"status": "ok"})
 
 
-@app.get("/info")
+@app.get("/info", dependencies=[Depends(require_api_key)])
 async def info() -> dict:
     analysers = sorted(p.name for p in FST_DIR.glob("*.hfstol")) if FST_DIR.is_dir() else []
     return {
@@ -218,7 +242,7 @@ async def info() -> dict:
     }
 
 
-@app.post("/analyse", response_model=AnalyseResponse)
+@app.post("/analyse", response_model=AnalyseResponse, dependencies=[Depends(require_api_key)])
 async def analyse(req: AnalyseRequest) -> AnalyseResponse:
     """Word-level morphological analysis (FST lookup). Fast and always available."""
     analyser_path = _resolve_analyser(req.analyser)
@@ -236,7 +260,7 @@ class DisambiguateRequest(BaseModel):
     text: str = Field(..., min_length=1, max_length=MAX_INPUT_CHARS)
 
 
-@app.post("/disambiguate")
+@app.post("/disambiguate", dependencies=[Depends(require_api_key)])
 async def disambiguate(req: DisambiguateRequest) -> dict:
     """Full GiellaLT pipeline (tokenise -> CG3 disambiguation), if built in.
 

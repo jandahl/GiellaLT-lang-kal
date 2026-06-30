@@ -14,6 +14,18 @@
 {$DOMAIN} {
 	encode zstd gzip
 
+	# Access log to a file fail2ban can watch. Common-Log-style timestamp so
+	# fail2ban's standard datepattern parses it. 401s here = bad/absent keys.
+	log {
+		output file /var/log/caddy/access.log {
+			roll_size 10MiB
+			roll_keep 5
+		}
+		format json {
+			time_format "02/Jan/2006:15:04:05 -0700"
+		}
+	}
+
 	header {
 		Strict-Transport-Security "max-age=31536000; includeSubDomains"
 		X-Content-Type-Options "nosniff"
@@ -28,8 +40,21 @@
 		max_size 64KB
 	}
 
-	reverse_proxy api:8000 {
-		header_up X-Forwarded-For {remote_host}
-		header_up X-Forwarded-Proto {scheme}
+	# route preserves written order: reject unauthenticated requests at the
+	# edge (the app never sees them) BEFORE proxying. /health stays open so
+	# external uptime checks don't need the key.
+	route {
+		@unauth {
+			not header X-API-Key {$API_KEY}
+			not path /health
+		}
+		respond @unauth "Unauthorized" 401 {
+			close
+		}
+
+		reverse_proxy api:8000 {
+			header_up X-Forwarded-For {remote_host}
+			header_up X-Forwarded-Proto {scheme}
+		}
 	}
 }

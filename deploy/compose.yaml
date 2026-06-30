@@ -53,6 +53,8 @@ services:
         hard: 2048
 
     environment:
+      # Shared secret; compose refuses to start if it isn't set in deploy/.env.
+      API_KEY: ${API_KEY:?set API_KEY in deploy/.env (openssl rand -hex 32)}
       # Tune the app-level guards here; see deploy/.env.example for the full list.
       MAX_INPUT_CHARS: "10000"
       MAX_TOKENS: "2000"
@@ -87,9 +89,11 @@ services:
     environment:
       DOMAIN: ${DOMAIN:?set DOMAIN in deploy/.env}
       TLS_EMAIL: ${TLS_EMAIL:?set TLS_EMAIL in deploy/.env}
+      API_KEY: ${API_KEY:?set API_KEY in deploy/.env (openssl rand -hex 32)}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - caddy_data:/data           # persisted certificates
+      - ./logs:/var/log/caddy        # access log on the host for fail2ban
+      - caddy_data:/data             # persisted certificates
       - caddy_config:/config
 
 networks:
