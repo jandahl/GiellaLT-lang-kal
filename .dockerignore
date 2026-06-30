@@ -1,0 +1,16 @@
+# Keep the Docker build context small and reproducible.
+.git
+.gut
+old_src
+deploy/.env
+# NB: do NOT ignore docs/ — top-level Makefile.am lists it in SUBDIRS and the
+# build recurses into it.
+**/*.o
+**/*.lo
+**/*.la
+**/.deps
+**/.libs
+**/.generated
+autom4te.cache
+config.log
+config.status

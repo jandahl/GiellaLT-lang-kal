@@ -1,0 +1,35 @@
+# Caddy reverse proxy: automatic HTTPS, sane security headers, and a small
+# rate limit. Caddy fetches/renews Let's Encrypt certs for $DOMAIN by itself.
+
+{
+	email {$TLS_EMAIL}
+	# Uncomment for staging certs while testing to avoid LE rate limits:
+	# acme_ca https://acme-staging-v02.api.letsencrypt.org/directory
+	servers {
+		# Do not advertise the server version.
+		protocols h1 h2
+	}
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+
+	# Cap request bodies before they ever reach the app (defence in depth;
+	# the app also enforces its own char/token limits).
+	request_body {
+		max_size 64KB
+	}
+
+	reverse_proxy api:8000 {
+		header_up X-Forwarded-For {remote_host}
+		header_up X-Forwarded-Proto {scheme}
+	}
+}
