@@ -46,12 +46,12 @@ curl -s https://$DOMAIN/health                                   # open, no key
 curl -s https://$DOMAIN/info -H "X-API-Key: $API_KEY" | jq       # 401 without the key
 ```
 
-Local smoke test without TLS (skip Caddy):
+Local smoke test without TLS (skip Caddy) — builds the api, runs it on
+loopback, and asserts the auth contract (`401` without a key, `200` with it)
+plus a real `/analyse` round-trip:
 
 ```sh
-docker compose -f deploy/compose.yaml build api
-docker run --rm -p 127.0.0.1:8000:8000 lang-kal-api:local &
-curl -s localhost:8000/info | jq
+deploy/smoke-test.sh        # exit 0 = all assertions passed
 ```
 
 ## API
