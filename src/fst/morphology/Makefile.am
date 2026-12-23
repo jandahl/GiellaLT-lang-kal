@@ -42,8 +42,9 @@ GT_LEXC_SRCS_L1_L2=\
 			stems/propernouns.lexc               \
 			stems/verbs.lexc                     \
 			affixes/derivations-inflections.lexc \
-			affixes/noun_to_noun.lexc \
-			affixes/noun_to_verb.lexc \
+			affixes/nv_and_vn.lexc               \
+			affixes/verb_inflections.lexc        \
+			affixes/noun_to_noun.lexc            \
 			affixes/numerals.lexc                \
 			affixes/symbols.lexc                 \
 			affixes/propernouns.lexc
@@ -69,11 +70,11 @@ GENERATED_LEXC_SRCS=generated_files/mul-$(GLANG)-punctuation.lexc \
 
 # change handling of shared lexical data here:
 if HAVE_SHARED_COMMON
-.generated/url.tmp.lexc: $(gt_SHARED_common)/src/fst/url.lexc
+.generated/url.tmp.lexc: $(gt_SHARED_common)/src/fst/morphology/url.lexc
 	$(MAKE) $(GENDIR)
 	$(AM_V_CP)cp -f $< $@
 
-generated_files/mul-$(GLANG)-%.lexc: $(gt_SHARED_common)/src/fst/stems/%.lexc
+generated_files/mul-$(GLANG)-%.lexc: $(gt_SHARED_common)/src/fst/morphology/stems/%.lexc
 	$(AM_V_at)$(MKDIR_P) generated_files
 	$(AM_V_CP)cp -f $< $@
 else
@@ -85,6 +86,8 @@ else
 .generated/mul-$(GLANG)-%.lexc:
 	$(MAKE) $(GENDIR)
 	echo "! Missing shared common data" > $@
+	echo "LEXICON mul-$(GLANG)-$*-error" >> $@
+	echo "0 # ;" >> $@
 endif
 # add other lexical shared data handling here
 

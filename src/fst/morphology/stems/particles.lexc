@@ -15,6 +15,7 @@ aah oqq ;
 ah oqq ;
 aaja oqq ;
 aajaa oqq ;
+aajannarujussuaq part ; !aajannarujussuaq piss. 20260721 OD, Taseralik.
 aajja oqq ;
 aajjaa oqq ;
 aajugga oqq ;
@@ -51,7 +52,7 @@ aappaagu+Adv:aappaagu Krestr ;
 aappaagu+Adv+Lok:aappaaguani LokVb ;
 aappaagu+Adv+Abl:aappaaguanit AblVb ;
 aappaagu+Adv+Abl:aappaaguaniit Krestr ;
-aappaagu+Adv+Abl:aappaagumit AblVb;
+aappaagu+Adv+Abl:aappaagumit AblVb ;
 aappaagu+Adv+Abl:aappaagumiit Krestr ;
 aappaagu+Adv+Trm:aappaagumut TrmVb ;
 aappaagu+Adv+Via:aappaagukkut ViaVb ;
@@ -94,6 +95,7 @@ ajjakaa oqq ;
 ajja oqq ;
 ajjaa oqq ;
 ajaa oqq ;
+aju oqq ; !nappaassuaq atoratsigu aju! piss. 20260722 OD, Taseralik.
 akki oqq ;
 ak oqq ;
 alla+Sem/H+N+Aeq+Sg+RUJUK+SUAQ:allatorujussuaq Krestr ;
@@ -122,7 +124,7 @@ aqagu+Adv:aqagu K_TUQ ;
 aqagu+Adv+Lok+3SgPoss:aqaguani LokVb ;
 aqagu+Adv+Abl+3SgPoss:aqaguanit AblVb ;
 aqagu+Adv+Abl+3SgPoss:aqaguaniit Krestr ;
-aqagu+Adv+Abl:aqagumit AblVb;
+aqagu+Adv+Abl:aqagumit AblVb ;
 aqagu+Adv+Abl:aqagumiit Krestr ;
 aqagu+Adv+Trm:aqagumut TrmVb ;
 aqagu+Adv+Via:aqagukkut ViaVb ;
@@ -131,7 +133,7 @@ aqaguagu+Adv:aqaguagu K_TUQ ;
 aqaguagu+Adv+Lok+3SgPoss:aqaguaguani LokVb ;
 aqaguagu+Adv+Abl+3SgPoss:aqaguaguanit AblVb ;
 aqaguagu+Adv+Abl+3SgPoss:aqaguaguaniit Krestr ;
-aqaguagu+Adv+Abl:aqaguagumit AblVb;
+aqaguagu+Adv+Abl:aqaguagumit AblVb ;
 aqaguagu+Adv+Abl:aqaguagumiit Krestr ;
 aqaguagu+Adv+Trm:aqaguagumut TrmVb ;
 aqaguagu+Adv+Via:aqaguagukkut ViaVb ;
@@ -143,9 +145,10 @@ arfininngorpat adv ; !indkommenteret. Hvis marlunngormat er adv, er denne også.
 arfininngormat+Pali+Trm:arfininngormamut TrmVb ;
 arfininngormat+Pali+Abl:arfininngormamit AblVb ;
 arfininngormat+Pali+Abl:arfininngormamiit AblVb ;
-arfininngorpat++Trm:arfininngorpamut TrmVb ;
+arfininngorpat+Trm:arfininngorpamut TrmVb ;
 arfininngorpat+Pali+Abl:arfininngorpamit TrmVb ;
 arfininngorpat+Pali+Abl:arfininngorpamiit TrmVb ;
+arlaleriaq adv ;
 arng oqq ;
 arpaannaq adv ;
 arraa oqq ;
@@ -245,7 +248,7 @@ ha'haa	oqq ;
 hai	oqq ;
 halala+Orth/Arch:halala oqq ;
 halleluja oqq ;
-halloo oqq;
+halloo oqq ;
 ha'	oqq ;
 ha	oqq ;
 hajja oqq ;
@@ -293,6 +296,7 @@ iggu+NNGUAQ+Der/nn:iggunnguaq oqq ;
 ih	oqq ;
 iikasik	oqq ;
 ii	oqq ;
+ijaa oqq ; !Ijaa! piss. 20260723 OD, Taseralik.
 ikaneralaannguaq	adv ;
 ikinnerpaamik	adv ;
 ikkii	oqq ;
@@ -605,8 +609,8 @@ qanga+Adv+RUJUK+Der/nn+SUAQ+Der/nn:qangarujussuaq adv ; !PL20241128
 qangarujussuummat part ;
 qangarujussuummat adv ;
 qangatsiaq part ;
-qangatsiaq+SUAQ+Der/nn:qangatsiaq adv ;
-qangatsiaq+SUAQ+Der/nn:qangatsiaq oqq ; !qangatsiarsuarli piss. 20260404 OD, Taseralik.
+qangatsiaq+SUAQ+Der/nn:qangatsiarsuaq adv ;
+qangatsiaq+SUAQ+Der/nn:qangatsiarsuaq oqq ; !qangatsiarsuarli piss. 20260404 OD, Taseralik.
 qangataamak part ;
 qanimut adv ;
 qanoq adv ;
@@ -679,6 +683,7 @@ siorna+Dial/Vgr:siorngatigut adv ;
 siorngaaginna adv ; !? ender på q i ordbogeeraq
 siornaak+Dial/Vgr:siorngaak adv ;
 siornaaginnaq adv ;
+siornaaginnannguaq adv ; !Siornaaginnannguaq piss. 20260722 OD, Taseralik.
 siornaak adv ;
 siornaammat adv ; 
 siorna+Pali+Aeq:siornartut adv ;
@@ -688,7 +693,7 @@ siornatigut+Pali+Abl:siornatigorniit part ;
 siornagut+Pali+Abl:siornagornit part ;
 siornagut+Pali+Abl:siornagumit part ;
 siornagut+Pali+Aeq:siornagutut part ;
-siornagut+Pali+Aeq:siornatigutut part ;
+siornagut+Adv+Aeq:siornatigutut adv ;
 siornagut part ;
 siornagut+Pali+Trm:siornagumut part ;
 siorna+Adv+Abl:siornamit adv ;
@@ -752,6 +757,7 @@ suna+Gram/Int+Pron+PIAQ+Lok+Sg:sumerpiami LokVb ; !disse pleonastiske former er 
 sumitsakiaq oqq ;
 suna+Gram/Int+Pron+Trm+Sg+SUAQ:sumorsuaq adv ;
 suna+Gram/Int+Pron+Trm+Sg+RUJUK+Der/nn+SUAQ:sumorujussuaq adv ;
+sumutsiaq adv ; !sumutsiaq piss. 20260723 OD, Taseralik.
 suna+Gram/Int+Pron+Ins+Pl+PIAQ:sunerpiaq adv ; !kun dokumenteret som @ADVL til imaqarnersoq_Par
 sunami-taava part ; !suna+Pron+Gram/Int +mi conj
 sunalikiaq oqq ;
@@ -945,7 +951,7 @@ ugg oqq ;
 !uggornat	oqq ;
 !uissuumminaq	oqq ;
 uitsarmi	part ; !som qianngarmi
-ukiarmanna:ukiamanna	part;
+ukiarmanna:ukiamanna part ;
 ukiarmanna	part ;
 ukiaru	adv ;
 ukioq-manna adv ;

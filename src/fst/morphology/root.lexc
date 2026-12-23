@@ -133,7 +133,9 @@ TA+     !!≈ * **@CODE@** = præfiks
 +Sem/f-an  !!≈ * **@CODE@** =  Feature, anatomical   
 +Sem/f-q  !!≈ * **@CODE@** =  Feature, quantifiable   
 +Sem/ling  !!≈ * **@CODE@** =  Language    
++Sem/mon  !!≈ * **@CODE@** =  mon	Money
 +Sem/occ  !!≈ * **@CODE@** =  Temporal, occasion   
++Sem/sem-r !!≈ * **@CODE@** =  Semiotic, readable
 +Sem/per  !!≈ * **@CODE@** =  Temporal, period of/in time 
 +Sem/temp  !!≈ * **@CODE@** =  Temporal    
 +Sem/therapy  !!≈ * **@CODE@** =  Therapy    
@@ -159,6 +161,7 @@ TA+     !!≈ * **@CODE@** = præfiks
 +Sem/do !V.3.0	:do, Do
 +Sem/end !V.55.4.2	:end, Start/Stop
 +Sem/grow !V.26.2.1	:grow, Make
++Sem/have !V.5.0	:have, Have
 +Sem/move_dir !V.51.1.1	:move_dir, Mode of Movement
 +Sem/order_Influence !V.60.1	:order, Influence
 +Sem/reach !V.51.8	:reach, Mode of Movement
@@ -250,6 +253,7 @@ TA+     !!≈ * **@CODE@** = præfiks
 
 !! ### Usage/error
  +Use/-Spell  !!≈ * **@CODE@** = Do not include in speller
+ +Use/SpellNoSugg
  +Use/Hybrid  !!≈ * **@CODE@** = For generating split hybrids. Should not be included in speller, analyser, or norm-generator
  +Err/Sub   !!≈ * **@CODE@** = Not authorized spelling: 2-imik
  +Err/Orth  !! !!≈ * **@CODE@**  tag, vi ikke bruger, men som optræder i de delte filer
@@ -333,6 +337,10 @@ TA+     !!≈ * **@CODE@** = præfiks
 @U.ObjNum.Pl@ !!≈ * **@CODE@** 
 @U.ObjNum.Sg@ !!≈ * **@CODE@** 
 @C.ObjNum@   !!≈ * **@CODE@** 
+
+@U.SubjNum.Pl@ !!≈ * **@CODE@** 
+@U.SubjNum.Sg@ !!≈ * **@CODE@** 
+@C.SubjNum@   !!≈ * **@CODE@** 
 
 !! Test af boolsk variabel til ad hoc blokeringer
 
@@ -424,14 +432,37 @@ TA+     !!≈ * **@CODE@** = præfiks
 @D.Loan.i@ !!≈ * **@CODE@** disallow test
 @C.Loan.i@ !!≈ * **@CODE@** 
 
+@P.Loan.noti@
+@D.Loan.noti@
 
 ! noun flags
+@P.svagstamme.ON@
+@R.svagstamme.ON@
+@D.svagstamme.ON@
+@C.svagstamme@
+
+@P.stærkstamme.ON@
+@R.stærkstamme.ON@
+@D.stærkstamme.ON@
+@C.stærkstamme@
+
+@P.aqstamme.ON@
+@R.aqstamme.ON@
+@D.aqstamme.ON@
+@C.aqstamme@
+
 @P.aak.ON@
 @R.aak.ON@
 @D.aak.ON@
 
 @P.gtokk.ON@
 @R.gtokk.ON@
+@C.gtokk@
+
+@P.qtor.ON@
+@R.qtor.ON@
+@D.qtor.ON@
+@C.qtor@
 
 @P.qimmeq.ON@
 @R.qimmeq.ON@
@@ -448,6 +479,10 @@ TA+     !!≈ * **@CODE@** = præfiks
 @R.schwa.ON@
 @D.schwa.ON@
 @C.schwa@
+
+@P.negation.ON@
+@D.negation.ON@
+@R.negation.ON@
 
 ! prop flags
 @U.prop.poss@ !!≈ * **@CODE@** = Prop + possessor
@@ -498,17 +533,26 @@ TA+     !!≈ * **@CODE@** = præfiks
 @U.danskaa.ON@ !endelser på aa som å - dansk, Aabenraa+U -> Aabenraajuvoq, ikke Aabenraaavoq
 @U.danskaa.OFF@
 
+!##
+! noun stems
+!##
+@P.oqaq.ON@
+@D.oqaq.ON@
+@R.oqaq.ON@
 
 !##########!
 !# Der/nn #!
 !##########!
+@P.araq.OFF@
 @U.araq.ON@
 @U.araq.OFF@
 !aanneeraq *aap-niq-araq
 
+@P.giitnn.ON@
 @U.giitnn.ON@
 @U.giitnn.OFF@
 @R.giitnn.ON@
+@C.giitnn@
 !klimagiiginerugiga
 !isornartoriiunera
 
@@ -560,6 +604,9 @@ TA+     !!≈ * **@CODE@** = præfiks
 @R.nnguaq.ON@
 @D.nnguaq.ON@
 @C.nnguaq@
+
+@U.pak.ON@
+@U.pak.OFF@
 
 @U.qatenn.ON@
 @U.qatenn.OFF@
@@ -629,6 +676,9 @@ TA+     !!≈ * **@CODE@** = præfiks
 @U.irsir.OFF@
 !uiguusuerserneq uigoq+U+Der/nv+Gram/IV+TUQ+Der/vn+IRSIR+Der/nv+Gram/IV+Gram/IV+NIQ+Der/vn+N+Abs+Sg
 
+@U.liriv.ON@
+@U.liriv.OFF@
+
 @U.liri.ON@
 @U.liri.OFF@
 !aalerissutiga aak+LIRI+Der/nv+Gram/IV+UTE+Der/vn+N+Abs+Sg+1SgPoss
@@ -653,6 +703,9 @@ TA+     !!≈ * **@CODE@** = præfiks
 @U.nip.OFF@
 !malinnaavineqineqarlutik
 
+@U.nnap.ON@
+@U.nnap.OFF@
+
 @U.nngir.ON@
 @U.nngir.OFF@
 !pisaanngiumeriaruma pisaaq+NNGIR+Der/nv+Gram/IV+UMI+Der/vv+RIAR+Der/vv+Gram/IV+V+Con+1Sg
@@ -660,6 +713,9 @@ TA+     !!≈ * **@CODE@** = præfiks
 @U.nngur.ON@
 @U.nngur.OFF@
 !malinnaavinnguineqarlutik
+
+@U.pasipnv.ON@
+@U.pasipnv.OFF@
 
 @U.rsur.ON@
 @U.rsur.OFF@
@@ -778,6 +834,11 @@ TA+     !!≈ * **@CODE@** = præfiks
 !meersikkallu
 !imeersikkallu
 
+@P.ssa.vv@
+@D.ssa.vv@
+@R.ssa.vv@
+@C.ssa.vv@
+
 @U.suar.ON@
 @U.suar.OFF@
 !fysioterapiliaatissuaaraa
@@ -822,6 +883,15 @@ TA+     !!≈ * **@CODE@** = præfiks
 @U.usar.ON@
 @U.usar.OFF@
 !atorneqaasarpa
+
+@P.utevv.ON@
+@D.utevv.ON@
+@R.utevv.ON@
+@C.utevv@
+
+@P.utevvspeciel.ON@
+@D.utevvspeciel.ON@
+@R.utevvspeciel.ON@
 
 @U.vip.ON@
 @U.vip.OFF@
@@ -1410,6 +1480,7 @@ PJAT_FOR_AT_FAA_SKIDTET_TIL_AT_KOMPILERE !!≈ * **@CODE@**  en dummy, der kan k
 +TUATAAR      !!≈ * **@CODE@** 
 +TUGAQ      !!≈ * **@CODE@** 
 +TUKASSAA      !!≈ * **@CODE@** 
++TUPILUSSUU		!!= * **CODE** PL20260805 TUQ=PILUK=SUAQ=U ved transitiver jf. TURUJUSSUU
 +TUQ         !!≈ * **@CODE@** 
 +TUQAQ       !!≈ * **@CODE@** 
 +TUR         !!≈ * **@CODE@** 
@@ -1468,15 +1539,22 @@ PJAT_FOR_AT_FAA_SKIDTET_TIL_AT_KOMPILERE !!≈ * **@CODE@**  en dummy, der kan k
 !! ### Vore morfofonemer
 
 !t2 g2 g3 g4 c2 i2 - aendret 19.9.
-g2 g3 g4 c2 !!≈ * **@CODE@**
-g5 !!≈ * **@CODE@** = gi i +GIARTUR+Der/vv
+c2 !!≈ * **@CODE@**
+g2 !!≈ * **@CODE@** = g2 bruges i lexc-filerne både ved imperativ modus, ved +N+Abs+Sg+1SgPoss og ved suffikset +GE+Der/nv
+g3 !!≈ * **@CODE@** = g3 bruges ved suffikserne: +GUMA+Der/vv, +GUMINAR+Der/vv, +GUMINAALLI+Der/vv, +GUNAR+Der/vv, +GUNNAIR+Der/vv, +GUNNAR+Der/vv
+g4 !!≈ * **@CODE@** = g4 bruges ved +Imp
+g5 !!≈ * **@CODE@** = g5 står sammen med j2 i suffikset +GIARTUR+Der/vv
 j2 !!≈ * **@CODE@** = j i +GIARTUR+Der/vv
+f2 !!≈ * **@CODE@** =  
+n2 !!≈ * **@CODE@** = +ContNeg -> ga/na
 r2   !!≈ * **@CODE@** = recessivt r 
 {t2}   !!≈ * **@CODE@** = recessivt t, {t2} bare fordi hverken t2 eller ^t2 virkede
+t3 !!≈ * **@CODE@** = det såkaldte archifonem T, tikit+tariaq -> tikittariaq, taku+tariaq -> takusariaq
 i2 !!≈ * **@CODE@** = den normale schwa (stammefinalt nul) som ved tptmorf i src/fst/morphology/stems/nouns.lexc
 i3 !!≈ * **@CODE@** = schwa'et som er et stammefinalt 'i' som ved Z1eZmorf i src/fst/morphology/stems/nouns.lexc
 !! ch til Heinrich/ Heinriup men kvæler alle ch-sekvenser. Udkommenteret 20181008
 í  á  ú  î  â  û  ê  ô  ĩ  ã  ũ !!≈ * **@CODE@** vokaler i gammel retskrivning
+v2 !!≈ * **@CODE@** = v'et der bliver til p efter konsonant
 
 +CLB +PUNCT +LEFT +RIGHT +MIDDLE !!≈ * **@CODE@** 
 
@@ -1487,7 +1565,6 @@ i3 !!≈ * **@CODE@** = schwa'et som er et stammefinalt 'i' som ved Z1eZmorf i s
 ^CLIT !!≈ * **@CODE@**  Klitika
 ^CVqT  !!≈ * **@CODE@** = tidligere %CVqTRUNC
 ^EPH   !!≈ * **@CODE@** = tidligere %EPENT Epentetisk vokal mellem konsonant og clitis i fremmedord
-^FUS   !!≈ * **@CODE@** = til konsonantsletning ved fusion, for at undgå sammenblanding med ^T
 ^GEMEQ    !!≈ * **@CODE@** gemineringskode til p-bøjede på seq og leq
 ^POSST !!≈ * **@CODE@** = tidligere %POSSESSORTRUNC
 ^PROP     !!≈ * **@CODE@** = tidligere %PROP, Blokering mod vokalreglerne

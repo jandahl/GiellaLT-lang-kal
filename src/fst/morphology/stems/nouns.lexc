@@ -37,6 +37,7 @@
 !! - SIKgemin		svag bøjning, gemination: sik -> tsit, ikusik -> ikutsit
 !! - SUKgemin		svag bøjning, gemination: suk -> tsut, pukusuk -> pukutsut
 !! - Z1_kaZmorf		svag bøjning, gemination: gaq -> kkat, aalisagaq -> aalisakkat, iigaq -> iikkat
+!! - Z1_keZmorf		svag bøjning, gemination: geq -> kkap, atigeq -> atigit, atikkap
 !! - Z1_koZmorf		svag bøjning, gemination: g -> kk, pugutoq -> putukkup
 !! - Z1_laZmorf		svag bøjning, gemination: l -> ll, imeqqutaalaq -> imeqqutaallap
 !! - Z1_le_UdenPossessumZmorf				  l -> ll, kalaaleq -> kalaallit
@@ -58,6 +59,7 @@
 !! - Z1joqZmorf		svag bøjning, gemination: j -> ts, tarajoq -> taratsut
 !! - Z1nujaqZmorf	svag bøjning, gemination: j -> ts, nujaq -> nutsat
 !! - ZsaqZmorf		svag bøjning, gemination: saq -> tsat, qarasaq -> qaratsat
+!! - Z1tipeZmorf	nominet tipi2 -> tipaaruppoq, tikka (tipi+N+Abs+Sg+3SgPoss)
 
 !! - stærke stammer, bøjninger: (+Rel+Sg: -up/ (+Rel+Pl/+Abs+Pl): -it)
 !! - Z2_qZmorf     		Nomen, q-stamme, stærk bøjning (-up/-it), truncativ v/+Rel+Sg avalleq -> avalliup/avalliit
@@ -65,11 +67,13 @@
 !! - Z2_lZmorf     		Nomen, ender på +LIK+Der/nn, bøjes: ipulik -> ipuliup/ipullip/ipullup og ipullit
 !! - Z2_rZmorf     		Nomen, ender på -neq eller -meq, stærk bøjning (-up/-it) med metatese: seqineq -> seqernup, seqernit
 !! - Z2aqZmorf     		Nomen, ender på aq, stærk bøjning (-up/-it), hvor aq trunkeres: anorersuaq -> anorersuup/anorersuit
-!! - Z2i2Zmorf     		Nomen, ender på -i2q, stærk bøjning (-up/-it), hvor i2 slettes og der sker regressiv konsonant assimilation: tupeq - toqqip/toqqup, toqqit
+!! - Z2i2Zmorf     		Nomen, ender på -i2q, stærk bøjning (-up/-it), hvor i2 slettes og der sker regressiv konsonant assimilation: nateq - naqqup, naqqit
+!! - Z2tupeqZ     		Nominet tupeq, stærk bøjning (-up/-it), hvor i2 slettes og der sker regressiv konsonant assimilation: tupeq - toqqip/toqqup, toqqit
 !! - Z2kZmorf      		Nomen, ender på -ik, stærk truncativ eller additiv bøjning (-up/-it), stammefinal k nasaleres v/additiv: mulik -> mulingup (muliup), mulingit (muliit)
-!! - Z2veqZmorf    		Nomineq aaveq, stærk truncativ bøjning (-up/-it): aarfip, aarfup, aarrip, aarrup / aarfit, aarrit
+!! - Z2veqZmorf    		Nominet aaveq, stærk truncativ bøjning (-up/-it): aarfip, aarfup, aarrip, aarrup / aarfit, aarrit
 !! - Z2Zmorf       		Nomen, q-stamme, stærk bøjning (-up/-it), additiv v/+Rel+Sg erneq -> ernerup/ernerit
-
+!! - Z2_uukZmorf		"katalog til nuuk+kuuk"
+!! - Z2_eqZmorf 		"Nyt leksikon til tup-2, magen til Z2_qZmorf, men har andre fleksioner til tulleq og qiterleq"
 
 
 !! De mest almindelige nomenleksika:
@@ -142,7 +146,7 @@ LEXICON Nomen
      xxxnaq Z1_naZmorf    ; !erinaq
       xxxnu Z1nujaqZmorf    ; !nujaq:nu
       xxxpu Z1joqZmorf    ; !pujoq:pu
-    xxxkkut ZkkutZmorf    ; !saki og sakikkut og arlariit
+    xxxkkut ZkkutZmorf    ; !saki og sakikkut og arlariit !gammel kommentar fra noun.lexc: livm 20170510 ZkkutZmorf er kun til kkut og giit
      xxxiit ZkkutZmorf    ; !saki og sakikkut og arlariit
       xxxeq Z2Zmorf       ; !erneq
       xxxaq Z2Zmorf       ; !nerukkaq
@@ -155,9 +159,9 @@ LEXICON Nomen
         xxx Z2_lZmorf     ; !aamalik:aama
       xxxneq Z2_rZmorf     ; !ilamineq
         xxx Z1Zmorf       ; !decembari
-        xxx ZoqsZmorf     ; !arkiv
-        xxx ZoqseZmorf    ; !bøje:bøj
-       xxxi ZoqsieZmorf   ; !linolie:linoli
+!        xxx ZoqsZmorf     ; !arkiv
+!        xxx ZoqseZmorf    ; !bøje:bøj !20260728 ser ikke ud til at være i brug - slettet
+!       xxxi ZoqsieZmorf   ; !linolie:linoli !20260728 ser ikke ud til at være i brug - slettet
  xxxataaseq Num1morf      ; !ataaseq
   xxxmarluk Num2morf      ; !marluk
    xxxpinga Num3morf      ; !pingasut:pinga
@@ -387,7 +391,7 @@ aammit ZtiZmorf ;
 aanaa@U.nip.OFF@ Z1VZmorf ;
 aanaa+GE+Der/nn+GALUAQ+Der/nn:aanagigaluaq GEGALUAQ ;
 aanaa+N+Abs+Sg+1SgPoss:aanaga Krestr ;
-aanaaq@U.nip.OFF@ Z1Zmorf ; !livm 20170510 ZkkutZmorf er kun til kkut og giit
+aanaaq@U.nip.OFF@ Z1Zmorf ;
 aanaaqqiiuu Z1VZmorf ;
 aanaarnaveersaat tptmorf ;
 aanaq Z1Zmorf ;
@@ -426,7 +430,7 @@ aappaluattoq+Err/Sub:aappaluattoq Z1Zmorf ; !Frederik Nielsen Ilissi tassa nunas
 aappalungusersoq Z1Zmorf ;
 aappannaaq Z1Zmorf ;
 aappaq Num2Ord ;
-aappaq@U.giitnn.ON@ Z1Zmorf ;
+aappaq@P.giitnn.ON@ Z1Zmorf ;
 aappassiaq Z1Zmorf ;
 aappeersoq Z1Zmorf ;
 aappersariaq Z1_ssZmorf ;
@@ -487,8 +491,8 @@ aassingup Krestr ;
 aassuk Z2_Zmorf ;
 aassut tptmorf ;
 aasunnissoq Z1Zmorf ;
-aata Z1VZmorf ; !livm 20170510 ZkkutZmorf er kun til kkut og giit
-aataa Z1VZmorf ; !livm 20170510 ZkkutZmorf er kun til kkut og giit
+aata Z1VZmorf ;
+aataa Z1VZmorf ;
 aataakulooq Z1Zmorf ;
 aataaq Z1Zmorf ;
 aataarpak Z2_Zmorf ;
@@ -497,7 +501,7 @@ aataasaq Z1Zmorf ;
 aataasiaq Z1Zmorf ;
 aataatsiaq Z1Zmorf ;
 aatak Z2_Zmorf ;
-aataq Z1Zmorf ; !livm 20170510 ZkkutZmorf er kun til kkut og giit
+aataq Z1Zmorf ;
 aataqqii@U.nisaq.OFF@ Z1VZmorf ;
 aataqqiut tptmorf ;
 aatsar+Gram/IV+NAVIIR+Der/vv+Gram/IV+UTE+Der/vn:aatsarnaveeqqut tptmorf ;
@@ -571,6 +575,7 @@ ajoqersor+Gram/TV+TE+Der/vn:ajoqersorti3 Z1eZmorf ;
 ajoqersor+Gram/TV+UTE+Der/vn:ajoqersuut tptmorf ;
 ajoqersortaq Z1Zmorf ;
 ajoqersuinerluut tptmorf ;
+ajoqersuussisi:ajoqersuussisi3 Z1eZmorf ;
 ajoqersuussut tptmorf ;
 ajoqi Z1VZmorf ;
 ajoqii Z1VZmorf ;
@@ -666,6 +671,7 @@ akiniaaleritooq Z1Zmorf ;
 akinialeritooq Z1Zmorf ;
 akinnassut tptmorf ;
 akioriissutissaq Z1Zmorf ;
+akior+Gram/TV+TE+Der/vn:akiorti3 Z1eZmorf ;
 akisaasaq Z1Zmorf ;
 akiseq SEQgemin ; !livm 20171002
 akiseq Z1Zmorf ;
@@ -945,7 +951,7 @@ allagarsiussaq Z1Zmorf ;
 allagarsiuttagaq Z1_kaZmorf ;
 allagartassiaq Z1Zmorf ;
 allagassiaq Z1Zmorf ;
-allagaq+TUQAQ+Der/nn+UTE+Der/nn:allagatoqaat tptmorf; !Allagatoqaateqanngikkaluaratta piss. 20260406 OD, Taseralik.
+allagaq+TUQAQ+Der/nn+UTE+Der/nn:allagatoqaat tptmorf ; !Allagatoqaateqanngikkaluaratta piss. 20260406 OD, Taseralik.
 allak@U.Boole.Off@@U.utenn.OFF@ Z2_Zmorf ; !til forebyggelse af idiosynkratisk *allappalaartoq
 allak+TUUQ+Der/nn+Gram/lex+Sem/Aich:allattooq Z1Zmorf ;
 allakaatitaq Z1Zmorf ;
@@ -982,6 +988,7 @@ allap+Gram/HV+Gram/IV+TAR+Der/vv+USIQ+Der/vn:allattaaseq SEQgemin ;
 allap+Gram/HV+Gram/IV+TAR+Der/vv+RIAR+Der/vv+USIQ+Der/vn:allattariaaseq SEQgemin ;
 allap+Gram/HV+Gram/IV+USIQ+Der/vn:allaaseq SEQgemin ;
 allattooq Z1Zmorf ; !allattuunnguup piss. 20250809 OD, Taseraq Pingajuallu. Allattooq G-ED: young harp seal
+allattorsimaffik+Sem/sem-r:allattorsimaffik Z2_Zmorf ;
 allattugaq Z1_kaZmorf ;
 allattuiffissiaq Z1Zmorf ;
 allattuuaraq Z1_qaZmorf ;
@@ -1105,6 +1112,7 @@ amiit@U.Num.Pl@ ZtiZmorf ;
 amiitsoq Z1Zmorf ;
 amikkakoq Z1Zmorf ;
 amikkaku Z1VZmorf ;
+amikkisaar+UTE+Der/vn:amikkisaarut tptmorf ;
 amikkoq Z1Zmorf ;
 amikoq+Sem/Aich:amikoq Z1Zmorf ;
 amiku Z1VZmorf ;
@@ -1158,7 +1166,7 @@ amuugaq Z1_kaZmorf ;
 anaalerisitaaneq Z2Zmorf ;
 anaalerusersoq Z1Zmorf ;
 anaalerut tptmorf ;
-anaana@U.tur.OFF@@U.giitnn.ON@ Z1VZmorf ;
+anaana@U.tur.OFF@@P.giitnn.ON@ Z1VZmorf ;
 anaana+Der/Vok+Sg:anaanak # ;
 anaana+N+Abs+Sg+Orth/Alt:anaanaq Krestr ;
 anaana+NNGUASIK+Der/nn:anaanannguasik Z1Zmorf ;
@@ -1214,7 +1222,7 @@ angakkuagaq Z1_kaZmorf ;
 angakkuarninneq Z2Zmorf ;
 angala+Gram/IV+UTE+Der/vn+UTE+Der/nn:angallataat tptmorf ;
 angala+Gram/IV+UTE+Der/vn:angallat tptmorf ;
-angala+Gram/IV+UTE+Der/vv+Gram/TV+TAR+Der/vv+TAQ+Der/vn:angallattagaq Z1_kaZmorf;
+angala+Gram/IV+UTE+Der/vv+Gram/TV+TAR+Der/vv+TAQ+Der/vn:angallattagaq Z1_kaZmorf ;
 angala+VIK+Der/vn:angallavik Z2_Zmorf ;
 angalaqat tptmorf ;
 angalaqatigiiaaq@U.Num.Pl@ Z1Zmorf ;
@@ -1224,7 +1232,7 @@ angallassissut tptmorf ;
 angallat+N+Abs+Sg+3SgPoss:angallasaa Krestr ;
 angallat+NNGUAQ+Der/nn:angallasinnguaq Z1nnguaqZmorf ;
 angeqat tptmorf ;
-angeqatigiissut tptmorf ; !livm 20170510 ZkkutZmorf er kun til kkut og giit
+angeqatigiissut tptmorf ;
 angeqqi:angeqqi3 Z1eZmorf ;
 angeqqik Z2kZmorf ;
 anger+Gram/IV+UTE+Der/vn:angerut tptmorf ;
@@ -1359,7 +1367,7 @@ anngaq Z1Zmorf ;
 anngersoq Z1Zmorf ;
 anngiaasaq Z1Zmorf ;
 anngiaq Z1_ssZmorf ;
-anngiiaat tptmorf ; !livm 20170510 ZkkutZmorf er kun til kkut og giit
+anngiiaat tptmorf ;
 anngik Z2_Zmorf ;
 anngissooq Z1Zmorf ;
 anngiusaaq Z1Zmorf ;
@@ -1636,6 +1644,7 @@ asaluusaq Z1Zmorf ;
 asanaat tptmorf ;
 asanarnerpaajut tptmorf ;
 asanneqqu+Gram/TV+UTE+Der/vn:asanneqqussut tptmorf ;
+asannip+Gram/IV+NIQ+Der/vn:asanninneq Z2Zmorf ; !Fuldform for at muliggøre læsning uden NIQ_AJUR og dermed udelukke @SUBJ> som Asanninneq ajortuunngilaq
 asannitsi Z1VZmorf ;
 asap+Gram/TV+HTR+Der/vv+VIK+Der/vn:asaavik Z2_Zmorf ;
 asap+Gram/TV+UTE+Der/vn:asaat tptmorf ;
@@ -1651,6 +1660,7 @@ aseqquku Z1VZmorf ;
 aserfallajuissoq Z1Zmorf ;
 aseror+Gram/TV+UTE+Der/vn:aseruut tptmorf ;
 aserorsar+Gram/TV+UTE+Der/vn:aserorsaat tptmorf ;
+aseror+Gram/IV+SAAR+Der/vv+UTE+Der/vn:aserorsaarut tptmorf ;
 aserorterivik Z2_Zmorf ;
 aserorterut tptmorf ;
 aserujuissoq Z1Zmorf ;
@@ -1774,7 +1784,7 @@ ataatsimiinnermusiaq Z1Zmorf ;
 ataatsimiip+Gram/IV+UTE+Der/vn:ataatsimiissut tptmorf ;
 ataatsimiittukkuutaaq@U.Num.Pl@ Z1Zmorf ;
 ataatsimoortukkuutaaq@U.Num.Pl@ Z1Zmorf ;
-ataatsimoorussaq Z1Zmorf ;
+!ataatsimoorussaq Z1Zmorf ;
 ataatunge poss_noun_schwa ;
 ataavartoq Z1Zmorf ;
 atallaaq Z1Zmorf ;
@@ -2096,7 +2106,7 @@ eqqanaraluttuaq Z2aqZmorf ;
 eqqanassaraluttuaq Z2aqZmorf ;
 eqqaq Z1Zmorf ;
 eqqarasuartaat tptmorf ;
-eqqarleq Z2-eqZmorf ;
+eqqarleq Z2_eqZmorf ;
 eqqarleriikkuutaaq@U.Num.Pl@ Z1Zmorf ;
 eqqarleriiaat ZkkutZmorf ;
 eqqarlimaarut tptmorf ;
@@ -2154,6 +2164,7 @@ erinaq+RSUR+Der/nv+Gram/IV+UTE+Der/vn:erinarsuut tptmorf ;
 erinaqatigiissoq Z1Zmorf ;
 erinarsoqatigiissoq Z1Zmorf ;
 erinarsugassiaq Z1Zmorf ;
+erinarsuleritooq Z1Zmorf ; !erinarsulerituujummata piss. 20260720 OD, Taseralik.
 erineersaat tptmorf ;
 erininarserianngitsoq Z1Zmorf ;
 erinitsaarluersoq Z1Zmorf ;
@@ -2266,6 +2277,7 @@ ersorsit ZtiZmorf ;
 ersortaq Z1Zmorf ;
 ersugaq Z1_kaZmorf ;
 ersukkersoq Z1Zmorf ;
+euro+Sem/Unit:euro N_Loan_o ;
 europalitsi Z1VZmorf ;
 film+LIUR+Der/nv+Gram/IV+TUQ+Der/vn+Gram/lex+Sem/Hprof:filmiliortoq Z1Zmorf ;
 geogebra Z1VZmorf ;
@@ -2332,6 +2344,7 @@ iisaqusaq Z1Zmorf ;
 ii+Gram/TV+TAR+Der/vv+TAR+Der/vv+TAQ+Der/vn:iisartagaq Z1_kaZmorf ;
 iisorniusersoq Z1Zmorf ;
 iisorniut tptmorf ;
+ii+Gram/TV+GUMINAR+Der/vv+Gram/IV+UTE+Der/vn:iiuminaqut tptmorf ; !iiuminaqutaalluinnarput piss. 20260718 OD,Taseralik.
 iivanngkiiliu Z1VZmorf ;
 iivanngkiiliu+Orth/Alt:iivangkiiliu Z1VZmorf ; !iivanngkiiliu iflg. Katersat
 iivanngkilisti Z1VZmorf ;
@@ -2368,7 +2381,7 @@ ikiaroornartuerniaq Z1Zmorf ;
 ikiaroq Z1Zmorf ;
 ikikkagaq Z1_kaZmorf ;
 ikileriar+Gram/IV+UTE+Der/vn:ikileriaat tptmorf ;
-ikinngut tptmorf ;
+ikinngut@P.giitnn.ON@ tptmorf ;
 ikinngutiffaarik Z2_Zmorf ;
 ikinngutinnaaq Z1Zmorf ;
 ikinngutinnaq Z1Zmorf ;
@@ -2425,7 +2438,7 @@ ikungakanneq Z2Zmorf ;
 ikusik:iku SIKgemin ;
 ikussaq Z1Zmorf ;
 ikutaq Z1Zmorf ;
-ila@U.giitnn.ON@ Z1VZmorf ;
+ila@P.giitnn.ON@ Z1VZmorf ;
 ila+N+Aeq+Pl+3SgPoss+Err/Sub:ilaatut Krestr ;
 ilaanarujussuaq Z2aqZmorf ;
 ilaannagiinngitsoq Z1Zmorf ;
@@ -2445,10 +2458,10 @@ ilaat tptmorf ; !PL20240331 ilaut
 ilagiissaq@U.Num.Pl@ Z1Zmorf ;
 ilagiissi:ilagiissi3 Z1eZmorf ;
 ilagiissuaq Z2aqZmorf ;
-ilagisariik@U.Num.Pl@ Z2-Zmorf ;
+ilagisariik@U.Num.Pl@ Z2_Zmorf ;
 ilagisariikkuutaaq@U.Num.Pl@ Z1Zmorf ;
 ilagisariissoq@U.Num.Pl@ Z1Zmorf ;
-ilagisarpaaluk Z2-Zmorf ; !ilagisarpaalulik pissutigalugu
+ilagisarpaaluk Z2_Zmorf ; !ilagisarpaalulik pissutigalugu
 ilajortortoq@U.Num.Pl@ Z1Zmorf ;
 ilakuersersoq Z1Zmorf ;
 ilakunnaaq Z1Zmorf ;
@@ -2473,7 +2486,7 @@ ilapittor+Gram/TV+UTE+Der/vn:ilapittuut tptmorf ;
 ilaquseq SEQgemin ;
 ilaqusernaasaq Z1Zmorf ;
 ilaqusernaq Z1Zmorf ;
-ilaqutaq Z1_tZmorf ;
+ilaqutaq@P.giitnn.ON@ Z1_tZmorf ;
 ilaqutariiginnaq@U.Num.Pl@ Z2_qZmorf ;
 ilaqutariikkuutaaq@U.Num.Pl@ Z1Zmorf ;
 ilaqutariissoq@U.Num.Pl@ Z1Zmorf ;
@@ -2492,6 +2505,7 @@ ilatsersoq Z1Zmorf ;
 ileqqoq Z1Zmorf ;
 ileqqoq+LUP+Der/nv+Gram/IV+UTE+Der/vn:ileqqorluut tptmorf ; !ileqqorluutitut piss. 20260113 OD, Allaqqitat.
 ileqqorsuut tptmorf ;
+ileqqoq+LIRSUR+Der/nv+UTE+Der/vn:ileqqulersuut tptmorf ; !ileqqulersuuterpassui piss. 20260716 OD, Taseralik.
 ileqqulior+Gram/IV+UTE+Der/vn:ileqquliut tptmorf ;
 ileqquuseq SEQgemin ;
 ilerasup+Gram/IV+UTE+Der/vn:ilerasuut tptmorf ;
@@ -2511,7 +2525,7 @@ iliarsunnguakkuluk Z2_Zmorf ;
 iligiikkuutaaq@U.Num.Pl@ Z1Zmorf ;
 iligiissoq@U.Num.Pl@ Z1Zmorf ;
 iliissoq Z1Zmorf ;
-ilik Z2_Zmorf ;
+ilik@P.giitnn.ON@ Z2_Zmorf ;
 ilikkarseriissoq Z1Zmorf ;
 ilikkar+Gram/IV+TIP+Der/vv+Gram/TV+HTR+Der/vv+Gram/IV+RIAR+Der/vv+USIQ+Der/vn:ilikkartitseriaaseq SEQgemin ;
 ilikkoq Z1Zmorf ;
@@ -2566,7 +2580,7 @@ ilisserut tptmorf ;
 ilissunnissoq Z1Zmorf ;
 ilitsersor+Gram/TV+UTE+Der/vn:ilitsersuut tptmorf ;
 ilitsersorti:ilitsersorti3 Z1eZmorf ;
-ilitsik Z2_Zmorf ;
+ilitsik@U.rsur.OFF@ Z2_Zmorf ;
 iliveq Z2Zmorf ;
 iliveq+N+Abs+Pl+3PlPoss:ilerri Krestr ;
 iliveq+N+Abs+Pl+Orth/Arch:ilorfit Krestr ;
@@ -2603,7 +2617,8 @@ illaaq Z1Zmorf ;
 illaarsuk Z2_Zmorf ;
 illaaseq SEQgemin ;
 illalaarrannersuaq Z2aqZmorf ;
-illaq:illaq Z1Zmorf ; !i betydningen 'latter' ingen forekomst efter SL
+illaq:illaq tp_infl ; !tidligere: Z1Zmorf, skal ikke gå igennem alle mulige derivativer, når den slet ikke er produktiv !i betydningen 'latter' ingen forekomst efter SL
+illaq+U+Der/nv+NNGIT+Der/vv+TUQ+Der/vn+N+Ins+Sg:illaanngitsumik # ;
 illar+Gram/IV+SAAR+Der/vv+Gram/TV+UTE+Der/vn:illarsaarut tptmorf ; !illarsaaruteqarneq piss. 20260106 OD, Allaqqitat.
 illar+Gram/IV+UTE+Der/vn:illassut tptmorf ;
 illarpalaaq Z1Zmorf ;
@@ -2612,6 +2627,7 @@ illeq Z2Zmorf ;
 illeraq@U.lirsur.OFF@ Z1_qaZmorf ;
 illerfik+N+Abs+Pl+4Pl:illerfisik K_plur ;
 illerfiusaq Z1Zmorf ;
+iller+Gram/TV+HTR+Der/vv+TE+Der/vn:illiisi3 Z1eZmorf ;
 illernaasaq Z1Zmorf ;
 illernaq Z1Zmorf ;
 illernarsagaassut tptmorf ;
@@ -2626,7 +2642,7 @@ illineq Z2_rZmorf ;
 illineq Z2Zmorf ;
 illiseq Z1Zmorf ;
 illisissaq Z1Zmorf ;
-illit+Gram/Pers+Pron+N+Via+Sg+3SgPoss:ilissitigut Krestr ; ! ilissitigut piss. Ondi 20240906
+!illit+Gram/Pers+Pron+N+Via+Sg+3SgPoss:ilissitigut Krestr ; ! ilissitigut piss. Ondi 20240906 ! 20260727JD pronouns.lexc-mut nuuppoq: PersPron2-p ataani +Gram/Pers+Pron+Via+2Pl:%>issitigut	# ;
 illit ZtiZmorf ;
 illooraq Z1_qaZmorf ;
 illooriut tptmorf ;
@@ -2646,8 +2662,8 @@ illua-tunge+Use/-Spell:illua-tunge0 Z1eZmorf ;
 illua-tungeq+Use/-Spell:illua-tungeq0 Z1Zmorf ;
 illuartaq Z1Zmorf ;
 illuatunge poss_noun_schwa ;
-illuatungeq@U.giitnn.ON@ Z1Zmorf ;
-illuatungiliup+Gram/IV+TUQ+Der/vn:illuatungiliuttoq Z1Zmorf;
+illuatungeq@P.giitnn.ON@ Z1Zmorf ;
+illuatungiliup+Gram/IV+TUQ+Der/vn:illuatungiliuttoq Z1Zmorf ;
 illugiiaaq@U.Num.Pl@ Z1Zmorf ;
 illugiiaartoq@U.Num.Pl@ Z1Zmorf ;
 illugiiffaarissoq Z1Zmorf ;
@@ -2710,7 +2726,7 @@ iluameer+Gram/IV+UTE+Der/vn+SSAQ+Der/nn:iluameerussaq Z1Zmorf ; !iluameerussamil
 iluanaaqut tptmorf ;
 iluanaarajooq Z1Zmorf ;
 iluangersoq Z1Zmorf ;
-iluaq+Orth/Arch:iluaq Z1_ssZmorf ;
+iluaq+Orth/Arch:iluaq Z1_ssZ_infl ; !Z1_ssZmorf, kun fleksion
 iluaq+Orth/Arch:iluaq Z1Zmorf ;
 iluaqut tptmorf ;
 iluar+Gram/IV+GE+Der/vv+Gram/TV+QQUSAAR+Der/vv+Gram/IV+UTE+Der/vn:iluareqqusaarut tptmorf ;
@@ -2891,6 +2907,7 @@ inatsisaatsuuseq SEQgemin ;
 !inatsisileritooq Z1Zmorf ;
 inatsisinut% atortitsinermut% ministeri+Sem/Hprof:inatsisinut% atortitsinermut% ministeri Z1VZmorf ;
 inatsit@U.siaqnn.OFF@ ZtiZmorf ;
+inatsit+LIRI+Der/nv+Gram/IV+TUUQ+Der/vn:inatsisileritooq Z1Zmorf ;
 independence% 1 num_V ; !skal den i stedet stå som proprium og/eller uden 1?
 independence% I num_V ;
 indianer+OLang/DAN+Err/Sub:indiaanereq Z2Zmorf ;
@@ -2919,6 +2936,8 @@ ingeniøriusoq Z1Zmorf ;
 ingeq Z1Zmorf ;
 ingeqat tptmorf ;
 ingeqqusisoq Z1Zmorf ;
+ingerlama IV_voq ; !ingerlamatiinnangajattarpaat piss. 20260718 OD, Taseralik.
+ingerla+Gram/IV+NIQ+Der/vn+Abs+Sg+3SgPoss:ingerlarnga Krestr ; !ingerlarnga piss. 20260720 OD, Taseralik.
 ingerla+Gram/IV+NIQ+Der/vn+N+Lok+Sg+3SgPoss+Orth/Alt:ingerlarngani K ;
 ingerla+Gram/IV+QQIP+Der/vv+Gram/IV+UTE+Der/vn:ingerlaqqissut tptmorf ;
 ingerlaaq Z1Zmorf ;
@@ -3027,7 +3046,7 @@ inisimmavik Z2_Zmorf ;
 inisimmavikitsoq Z1Zmorf ;
 inisisoq Z1Zmorf ;
 inisivik Z2_Zmorf ;
-inissaaleqineq Z2Zmorf ;
+!inissaaleqineq Z2Zmorf ;
 inissaannaasoq Z1Zmorf ;
 inissaannaq Z2_qZmorf ;
 inissaaq Z1Zmorf ;
@@ -3217,6 +3236,7 @@ inualik:inua Z2_lZmorf ;
 inualuk Z2_Zmorf ;
 inuaq Z1_ssZmorf ;
 inuaq Z1Zmorf ;
+inuaqi+Gram/IV+PALAAQ+Der/vn:inuaqerpalaaq Z1Zmorf ; !inuaqerpalaaq piss. 20260716 OD, Taseralik.
 inuaqerpaluk Z2_Zmorf ;
 inuaraarannguaq Z1nnguaqZmorf ;
 inuaraasoq Z1Zmorf ;
@@ -3250,7 +3270,7 @@ inugititaq Z1Zmorf ;
 inuiaasoq Z1Zmorf ;
 inuiaassuseq SEQgemin ;
 inuiak Z2_Zmorf ;
-inuiaqat tptmorf ;
+inuiaqat@P.giitnn.ON@ tptmorf ;
 inuiaqatigiissuseq SEQgemin ;
 inuilaaq Z1Zmorf ;
 inuilaq Z1Zmorf ;
@@ -3999,6 +4019,7 @@ isullutakitsoq Z1Zmorf ;
 isullutaq Z1Zmorf ;
 isullutartooq Z1Zmorf ;
 isuma Z1_maZmorf ;
+isumakkeer+Gram/TV+HTR+Der/vv+Gram/IV+Orth/Arch+Use/-Spell+NIQ+Der/vn+SSAQ+Der/nn:isumakkiinissaq tp_infl ;
 isuma+Gram/IV+LLIUR+Der/vv+UTE+Der/vn:isumalliuut tptmorf ; !Fari aallaavigalugu
 isuma+Gram/IV+LLUAR+Der/vv+Gram/IV+NAR+Der/vv+Gram/IV+UTE+Der/vn:isumalluarnaat tptmorf ;
 isuma+LIR+Der/nv+Gram/IV+UTE+Der/vn+Orth/Arch:isummiut tptmorf ; !isumaliut ca. 10 gange hyppigere end isummiut
@@ -4074,6 +4095,7 @@ isumassarsiarisaq Z1Zmorf ;
 isumassarsisitaaneq Z2Zmorf ;
 isumassarsisitaasoq Z1Zmorf ;
 isumassarsisoq Z1Zmorf ;
+isuma+SSAQ+Der/nn+SI+Der/nv+Gram/IV+VIK+Der/vn:isumassarsivik Z2_Zmorf ; !isumassarsiviugaluaqaaq piss. 20260718 OD, Taseralik.
 isumassuisoq Z1Zmorf ;
 isumassuut tptmorf ;
 isumataaqqu+Gram/TV+HTR+Der/vv+Gram/IV+UTE+Der/vn:isumataaqqusissut tptmorf ;
@@ -4604,7 +4626,7 @@ kamajasorsuusoq Z1Zmorf ;
 kamajuillisoq Z1Zmorf ;
 kamajuissoq Z1Zmorf ;
 kamajuitsoq Z1Zmorf ;
-kamak Z2_Zmorf ;
+kamak@U.pasipnv.OFF@ Z2_Zmorf ;
 kamalersoq Z1Zmorf ;
 kamanaatsoq Z1Zmorf ;
 kamannertusoq Z1Zmorf ;
@@ -4834,6 +4856,7 @@ karngalatserut tptmorf ;
 karngalatsigaq Z1_kaZmorf ;
 karpuuli Z1VZmorf ;
 karraqqutsisoq Z1Zmorf ;
+kangeq+N+Rel+Sg+3SgPoss:karrata Krestr ; !karrata piss. 20260723 OD, Taseralik.
 karratunge poss_noun_schwa ;
 karrertaq Z1Zmorf ;
 karri Z1VZmorf ; !NY PL 20180524
@@ -4898,8 +4921,7 @@ katersi+Gram/IV+VIK+Der/vn:katersivik Z2_Zmorf ;
 katersorfik Z2_Zmorf ;
 katersortarfik Z2_Zmorf ;
 katersueqat tptmorf ;
-katersugaasifik Z2_Zmorf ;
-katersugaasivik Z2_Zmorf ;
+katersugaasivik+Sem/inst:katersugaasivik Z2_Zmorf ;
 katersugaat tptmorf ;
 katersuukkiartortoq@U.Num.Pl@ Z1Zmorf ;
 katersuussivik Z2_Zmorf ;
@@ -4957,7 +4979,7 @@ katsuartooq Z1Zmorf ;
 katsungaasersoq Z1Zmorf ;
 katsungaatsoq Z1Zmorf ;
 kattaku Z1VZmorf ;
-kattuffik Z2_Zmorf ;
+kattuffik+Sem/HH:kattuffik Z2_Zmorf ;
 kattusimassut tptmorf ;
 kattussaq Z1Zmorf ;
 kattut tptmorf ;
@@ -5236,10 +5258,11 @@ killikkuminaatsoq Z1Zmorf ;
 killiligagaq Z1_kaZmorf ;
 !killiligaq Z1_kaZmorf ;
 killiliineq Z2Zmorf ;
-killilik:killi Z2_lZmorf ;
+!killilik:killi Z2_lZmorf ;
 killineq Z2_rZmorf ;
 killineq+N+Abs+Sg+3Sg:killinia Krestr ;
 killingersoq Z1Zmorf ;
+killingiusaaq Z1Zmorf ; !Killingiusaaq piss. 20260720 OD, Taseralik.
 killingiussaarissisoq Z1Zmorf ;
 killingiussaarissoq Z1Zmorf ;
 killingusaaq Z1Zmorf ;
@@ -5400,7 +5423,7 @@ kingornuttaqattaagaq Z1_kaZmorf ;
 kingu Z1VZmorf ;
 kingu+LLIQ+Der/nn+PAAQ+Der/nn:kingullerpaaq Z1Zmorf ;
 kingu+LLIQ+Der/nn+TAQ+Der/nn:kingullersaq Z1Zmorf ;
-kinguaaq@U.giitnn.ON@ Z1Zmorf ;
+kinguaaq@P.giitnn.ON@ Z1Zmorf ;
 kinguaaq+N+Abs+Pl+3Sg:kinguai K_plur ;
 kinguaaq+SSAQ+Der/nn+LIUR+Der/nv+Gram/IV+UTE+Der/vn:kinguaassiuut tptmorf ;
 kinguaariiaaq@U.Num.Pl@ Z1Zmorf ;
@@ -5439,7 +5462,7 @@ kinguliitsoq Z1Zmorf ;
 kingulissaq Z1Zmorf ;
 kingulleeq Z1Zmorf ;
 kingulleersooq Z1Zmorf ;
-kingulleq Z2_qZmorf ;
+kingulleq@U.pak.OFF@ Z2_qZmorf ;
 kingulleqqiut tptmorf ;
 kingullermeersoq Z1Zmorf ;
 kingullersaasoq Z1Zmorf ;
@@ -5456,6 +5479,7 @@ kinguneq+N+Abs+Sg+3SgPoss:kingunera Krestr ; !PL20231019 i betydningen dens kons
 kinguneq+N+Via+Sg+1Sg:kingunnakkut Krestr ;
 kinguneq+QAR+Der/nv+Gram/IV+UTE+Der/vn:kinguneqaat tptmorf ;
 kingunerivik Z2_Zmorf ;
+kingunerlup+Gram/IV+UTE+Der/vn:kingunerluut tptmorf ;
 kingunertooq Z1Zmorf ;
 kingunerut tptmorf ;
 kingunikoq Z1Zmorf ;
@@ -5956,6 +5980,7 @@ kutsuaq Z2aqZmorf ;
 kutsuk Z2_Zmorf ;
 kutsuusiaq Z1Zmorf ;
 kuttaatsoq Z1Zmorf ;
+kuuaartoq Z1Zmorf ; !kuuaartuinnannguakkuluuvoq piss. 20260723 OD, Taseralik.
 kuueersuusoq Z1Zmorf ;
 kuuersariaq Z1_ssZmorf ;
 kuuerussartaq Z1Zmorf ;
@@ -5966,7 +5991,7 @@ kuugasaartuinnaasoq Z1Zmorf ;
 kuugiaq Z1Zmorf ;
 kuuguaaq Z1Zmorf ;
 kuugussaasoq Z1Zmorf ;
-kuuk Z2-uukZmorf ;
+kuuk Z2_uukZmorf ;
 kuukillisoq Z1Zmorf ;
 kuukillivissoq Z1Zmorf ;
 kuukkooriaasarsuaq Z2aqZmorf ;
@@ -6587,7 +6612,7 @@ meqqerfissusoq Z1Zmorf ;
 meqqi Z1VZmorf ;
 meqqiliisoq Z1Zmorf ;
 meqqoq@U.assibileretT.OFF@ Z1Zmorf ;
-meqqoq+GIP+Der/nv+Gram/IV+Gram/IV+NIQ+Der/vn+SIUR+Der/nv+Gram/IV+TAQ+Der/vn:meqqorinnersiugaq Z1_kaZmorf;
+meqqoq+GIP+Der/nv+Gram/IV+Gram/IV+NIQ+Der/vn+SIUR+Der/nv+Gram/IV+TAQ+Der/vn:meqqorinnersiugaq Z1_kaZmorf ;
 meqqorissaasoq Z1Zmorf ;
 meqqorissisoq Z1Zmorf ;
 meqqorissoq Z1Zmorf ;
@@ -6925,7 +6950,7 @@ mobil+N+Gram/Abbr+Abs+Sg:mob. # ; !PL20250725 kun til forkortelsen mob. nn
 molybdæn N_Loan ;
 moreersisaasaq Z1Zmorf ;
 moreersisoq Z1Zmorf ;
-moreersit ZkkutZmorf ; !PL 20171127
+moreersit ZtiZmorf ; !20260728 !PL 20171127: ZkkutZmorf
 moreersivik Z2_Zmorf ;
 moreersoq Z1Zmorf ;
 morersoq Z1Zmorf ;
@@ -7058,7 +7083,7 @@ naasaasoq Z1Zmorf ;
 naasaq Z1Zmorf ;
 naasisoq Z1Zmorf ;
 naasoq Z1Zmorf ;
-naasoq+TAQ+Der/nn+LIK+Der/nn+Orth/Alt:naasuta Z2+lZ ;
+naasoq+TAQ+Der/nn+LIK+Der/nn+Orth/Alt:naasuta Z2_lZ ;
 naasorsiooq Z1Zmorf ;
 naasorsunnissoq Z1Zmorf ;
 naasortaaq Z1Zmorf ;
@@ -7314,7 +7339,7 @@ nalleriikkuutaaq@U.Num.Pl@ Z1Zmorf ;
 nalleriissoq@U.Num.Pl@ Z1Zmorf ;
 nalleriit GIIT ; !PL20171127 
 nallersiisaq Z1Zmorf ;
-nallik Z2kZmorf ;
+nallik@U.nnap.OFF@ Z2kZmorf ;
 nallineq Z2Zmorf ;
 nallinertusoq Z1Zmorf ;
 nallinikitsoq Z1Zmorf ;
@@ -7973,6 +7998,7 @@ neriniartarfiutilik:neriniartarfiuti Z2_lZmorf ;
 neriniutit tptmorf ;
 nerinnaallak Z2_Zmorf ;
 nerinnajaqisoq Z1Zmorf ;
+nerinnap+Gram/IV+KULLAK+Der/vn:nerinnakullak Z2_Zmorf ;
 nerinnarsisoq Z1Zmorf ;
 neriorsor+Gram/TV+UTE+Der/vn:neriorsuut tptmorf ;
 neriorsugaasoq Z1Zmorf ;
@@ -8656,9 +8682,10 @@ novembari+N+Abs+Sg+Err/Sub+Orth/Arch:nuvimpari Z1VZmorf ; !liv 170403 der mangle
 novembari+N+Abs+Sg+Err/Sub+Orth/Arch:nuvimperi Z1VZmorf ; !liv 170405 PL20170407 done!
 november+N+Abs+Sg:november Krestr ; !ved dateringer
 normu+N+Abs+Sg+Err/Sub:nr'mu # ;
+nuaarluk Z2_Zmorf ; !nuaarluit piss. 20260716 OD, Taseralik.
 nuaarsaat tptmorf ;
 nuaarsarfik Z2_Zmorf ;
-nuak Z2_Zmorf ;
+nuak@U.nnap.OFF@ Z2_Zmorf ;
 nuakoorfik Z2_Zmorf ;
 nuakoorfilersuisoq Z1Zmorf ;
 nualluk Z2_Zmorf ;
@@ -8938,12 +8965,13 @@ nunap% inoqqaavi@U.Num.Pl@:nunap% inoqqaaq@U.Num.Pl@ Z1Zmorf ;
 nunap% qaanit% imeq Z2_rZmorf ; !ustyrlig oversættelse af 'overfladevand'
 nunaqarfiugaluaq Z2aqZmorf ;
 nunaqavissoq Z1Zmorf ;
-nunaqqat tptmorf ;
+nunaqqat@P.giitnn.ON@ tptmorf ;
 nunarlualik:nunarlua Z2_lZmorf ;
 nunarpasissoq Z1Zmorf ;
 nunarsaq Z1Zmorf ;
 nunasarnaaq Z1Zmorf ; !anori
 nunasarneq Z2Zmorf ;
+nunaseqqaaq Z1Zmorf ;
 nunasiaq Z1Zmorf ;
 nunasisoq Z1Zmorf ;
 nunasunni Z1VZmorf ;
@@ -9077,7 +9105,7 @@ nuugaarsunnguaq Z1nnguaqZmorf ;
 nuugaasannguaq Z1nnguaqZmorf ;
 nuugaasaq Z1Zmorf ;
 nuugaatsiaq Z2Zmorf ;
-nuuk Z2-uukZmorf ; !nyt katalog til nuuk+kuuk
+nuuk Z2_uukZmorf ; !nyt katalog til nuuk+kuuk
 nuuk+GIP+Der/nv+Gram/IV+TUQ+Der/vn+Gram/lex+Sem/jshape:nuugissoq Z1Zmorf ;
 nuuk+LLIQ+Der/nn+TAQ+Der/nn:nuulersaq Z1Zmorf ;
 nuukkumasoq Z1Zmorf ;
@@ -9202,6 +9230,7 @@ oqalualaattoq@U.Num.Pl@ Z1Zmorf ;
 oqalualuppaluk Z2_Zmorf ;
 oqalualuuttoq@U.Num.Pl@ Z1Zmorf ;
 oqaluaneq Z2Zmorf ;
+oqalua+Gram/IV+PALAAQ+Der/vn:oqaluarpalaaq Z1Zmorf ; !Oqaluarpalaarsuaq piss. 20260717 OD, Taseralik.
 oqaluarpaluk Z2_Zmorf ;
 oqaluasaalik:oqaluasaa Z2_lZmorf ;
 oqaluasaallaqqissoq Z1Zmorf ;
@@ -9256,12 +9285,12 @@ oqaluusissiorneq Z2Zmorf ;
 oqaluusiusoq Z1Zmorf ;
 oqaluussaasoq Z1Zmorf ;
 oqaluussiartorfik Z2_Zmorf ;
-oqaluussineq Z2Zmorf ;
-oqaluussisoq Z1Zmorf ;
+!oqaluussineq Z2Zmorf ;
+!oqaluussisoq Z1Zmorf ;
 oqaluut tptmorf ;
 !oqaq
-< o q a q "@U.copula.OFF@" "@U.irsir.OFF@" "@U.qatenn.OFF@" "@U.sinv.OFF@" "@U.utenn.OFF@" > Z1_qaZmorf ;
-< o q a q "@U.copula.OFF@" "@U.sinv.OFF@" "@U.qatenn.OFF@" "@U.utenn.OFF@" > Z1Zmorf ;
+< o q a q "@P.oqaq.ON@" "@U.copula.OFF@" "@U.irsir.OFF@" "@U.qatenn.OFF@" "@U.sinv.OFF@" "@U.utenn.OFF@" > Z1_qaZ_inflections_singular_geminerede_former ; !begrænset fra Z1_qaZmorf, så der ikke kommer dobbeltanalyser som oqaq+N+Abs+Sg+1PlPoss 2 gange
+< o q a q "@P.oqaq.ON@" "@U.copula.OFF@" "@U.sinv.OFF@" "@U.qatenn.OFF@" "@U.utenn.OFF@" > Z1Zmorf ;
 oqarasuaat tptmorf ;
 oqarasuartaat tptmorf ;
 oqarasuartarfik Z2_Zmorf ;
@@ -9409,7 +9438,7 @@ ornavaat tptmorf ;
 orngavaat tptmorf ;
 orngavaffik Z2_Zmorf ;
 orngavaffilik:orngavaffi Z2_lZmorf ;
-orngilisit ZkkutZmorf ; !PL 20171127
+orngilisi+N+Abs+Pl:orngilisit # ; !unermi meqqut !PL 20171127: ZkkutZmorf
 ornigalik:orniga Z2_lZmorf ;
 ornigaq Z1_kaZmorf ;
 ornigup+Gram/IV+Gram/IV+SINNAAQ+Der/vn+NNGUR+Der/nv+Gram/IV+UTE+Der/vn:ornigussinnaannguut tptmorf ;
@@ -10033,6 +10062,7 @@ peqitassaq Z1Zmorf ;
 peqitsisoq Z1Zmorf ;
 peqitsivik Z2_Zmorf ;
 peqqaat tptmorf ;
+pi+QQAAQ+Der/nn:peqqaaq Z1Zmorf ;
 peqqaataasoq Z1Zmorf ;
 peqqammersoq Z1Zmorf ;
 peqqarniisaarneq Z2Zmorf ;
@@ -10402,6 +10432,7 @@ pikkunaat tptmorf ;
 pikkunaataasoq Z1Zmorf ;
 pikkunaatsoq Z1Zmorf ;
 pikkunarsisoq Z1Zmorf ;
+pikkunar+Gram/IV+UTE+Der/vn:pikkunaqut tptmorf ;
 pikkusersoq Z1Zmorf ;
 pikkusuttorujussuusoq Z1Zmorf ;
 pikkut tptmorf ;
@@ -10666,6 +10697,7 @@ pinguttannguaq Z1nnguaqZmorf ;
 piniaaq Z1Zmorf ;
 piniaarisaasoq Z1Zmorf ;
 piniaaseq SEQgemin ;
+pinialeritooq Z1Zmorf ; !pinialerituujuvoq piss. 20260720 OD, Taseralik.
 piniaqqusaanngitsoq Z1Zmorf ;
 piniaqqusinnginneq Z2Zmorf ;
 piniaqqusinngitsoq Z1Zmorf ;
@@ -10735,7 +10767,7 @@ pinniigisaasoq Z1Zmorf ;
 pinniillisitsisoq Z1Zmorf ;
 pinniillisoq Z1Zmorf ;
 pinniissisoq Z1Zmorf ;
-pioq Z1Zmorf ;
+!pioq Z1Zmorf ;
 pioqquersoq Z1Zmorf ;
 piorartoq@U.Num.Pl@ Z1Zmorf ;
 piorfissaq Z1Zmorf ;
@@ -10864,7 +10896,7 @@ pissarsiorti:pissarsiorti3 Z1eZmorf ;
 pissassaat tptmorf ;
 pissataq Z1Zmorf ;
 pissatsitaasoq Z1Zmorf ;
-pissiaq@U.giitnn.ON@ Z1Zmorf ;
+pissiaq@P.giitnn.ON@ Z1Zmorf ;
 pissiariilerneq Z2Zmorf ;
 pissikaalasoq Z1Zmorf ;
 pissikaasoq Z1Zmorf ;
@@ -11383,6 +11415,7 @@ putsuarik Z2_Zmorf ;
 putsuarissisoq Z1Zmorf ;
 putsuarissoq Z1Zmorf ;
 putsuarivissoq Z1Zmorf ;
+putta+Gram/IV+NIQ+Der/vn+N+Abs+Sg+1SgPoss:puttarnga Krestr ; !puttarnga piss. 20260723 OD,Taseralik.
 putta+Gram/IV+VIK+Der/vn:puttavik Z2_Zmorf ;
 puttaannguaq Z1nnguaqZmorf ;
 puttaaq Z1Zmorf ;
@@ -11506,6 +11539,7 @@ qaalluitsisoq Z1Zmorf ;
 qaama+Gram/IV+NIQ+Der/vn+N+Abs+Sg+3SgPoss:qaamarna Krestr ;
 qaama+Gram/IV+NIQ+Der/vn+N+Abs+Sg+3SgPoss:qaamarnga Krestr ;
 qaama+Gram/IV+NIQ+Der/vn+N+Rel+Sg:qaamarngup K ;
+qaama+Gram/IV+NIQ+Der/vn+N+Rel+Sg:qaamarnup K ; !qaamarnup piss. 20260723 OD, Taseralik.
 qaamaalunnerinnaq Z2_qZmorf ;
 qaamaavattuinnaasoq Z1Zmorf ;
 qaamaliaq Z1Zmorf ;
@@ -11645,8 +11679,8 @@ qaarusuk Z2_Zmorf ;
 qaarusuliaq Z1Zmorf ;
 qaarusummiu Z1VZmorf ;
 qaarut tptmorf ;
-qaasaaneq Z2Zmorf ;
-qaasaasoq Z1Zmorf ;
+!qaasaaneq Z2Zmorf ;
+!qaasaasoq Z1Zmorf ;
 qaasersoq Z1Zmorf ;
 qaasiisoq Z1Zmorf ;
 qaasiut tptmorf ;
@@ -12428,7 +12462,7 @@ qataallisoq Z1Zmorf ;
 qataanneq Z2Zmorf ;
 qataatsoq Z1Zmorf ;
 qatangiinnarnissaq Z1Zmorf ;
-qatanngut tptmorf ;
+qatanngut@P.giitnn.ON@ tptmorf ;
 qatanngutaasoq Z1Zmorf ;
 qatanngutigiinniaq Z1Zmorf ;
 qatanngutisiaq Z1Zmorf ;
@@ -12477,6 +12511,7 @@ qatsorissoq Z1Zmorf ;
 qatsulersoq Z1Zmorf ;
 qatsumiittoq Z1Zmorf ;
 qatsunganeq Z2Zmorf ;
+qatsor+Gram/IV+NGA+Der/vv+NIQ+Der/vn+N+Rel+Sg:qatsungarngup K ; !qatsungarngup piss. 20260720 OD, Taseralik.
 qatsungasoq Z1Zmorf ;
 qatsunnarsisitsineq Z2Zmorf ;
 qatsunngarik Z2_Zmorf ;
@@ -12776,7 +12811,7 @@ qilasoq Z1Zmorf ;
 qilattaasoq Z1Zmorf ;
 qilattaat tptmorf ;
 qilattagassiaq Z1Zmorf ;
-qileq Z2-eqZmorf ; !ingerlariaqqiffia allanngugassaappat naqqikkisiuk
+qileq Z2_eqZmorf ; !ingerlariaqqiffia allanngugassaappat naqqikkisiuk
 qileqqersoq Z1Zmorf ;
 qileqqingasoq Z1Zmorf ;
 qilermittoq@U.Num.Pl@ Z1Zmorf ;
@@ -12905,7 +12940,7 @@ qiluttagaq Z1_kaZmorf ;
 qiluttuusaq@U.Num.Pl@ Z1Zmorf ;
 qimaaffissiaq Z1Zmorf ;
 qimaanasuartoq Z1Zmorf ;
-qimaaneq Z2Zmorf ;
+!qimaaneq Z2Zmorf ;
 qimaaneq+N+Abs+Sg+3Sg:qimarraa Krestr ;
 qimaanerinnaq+N+Abs+Sg+3Sg:qimarraannaa Krestr ;
 qimaaniarneq Z2Zmorf ;
@@ -12979,7 +13014,7 @@ qimmorissoq Z1Zmorf ;
 qimmuutilersoq Z1Zmorf ;
 qimoriarsaaneq Z2Zmorf ;
 qimoriarsaasoq Z1Zmorf ;
-qimup+Gram/IV+TUQ+Der/vn+SSAMAATE+Der/nn:qimuttussamaat tptmorf ;
+qimuttussamaat tptmorf ;
 qimusseq Z1Zmorf ;
 qimusseq+TAQ+Der/nn:qimussersaq Z1Zmorf ; !30042020 panie
 qimusserarneq Z2Zmorf ;
@@ -13280,7 +13315,7 @@ qiteraasaq Z1Zmorf ;
 qiteralik:qitera Z2_lZmorf ;
 qiteraq Z1_qaZmorf ;
 qiterartalik:qiterarta Z2_lZmorf ;
-qiterleq Z2-eqZmorf ;
+qiterleq Z2_eqZmorf ;
 qiterlequt tptmorf ;
 qiterlerminneq Z2Zmorf ;
 qiterlerpaaq Z1Zmorf ;
@@ -13761,7 +13796,7 @@ qungorlusaq Z1Zmorf ;
 qungujoqqajaasoq Z1Zmorf ;
 qungujoruunneq Z2Zmorf ;
 qungujoruuttoq@U.Num.Pl@ Z1Zmorf ;
-qungujuk Z2_Zmorf ;
+qungujuk@U.nngir.OFF@ Z2_Zmorf ;
 qungujunnertooq Z1Zmorf ;
 qungujussimaaq+Orth/Alt:qungujussimaaq Z1Zmorf ;
 qunguleq Z2Zmorf ; !PL20200803 bør elaboreres til et lex der tillader metatese
@@ -14105,6 +14140,7 @@ saarullernaq Z1Zmorf ;
 saarulligaaraq Z1_qaZmorf ;
 saarulligaq Z1_kaZmorf ;
 saarullik Z2_Zmorf ;
+saarullik+TAQ+Der/nn+SSAQ+Der/nn+LIR+Der/nv+HTR+Der/vv+UTE+Der/vn@U.Num.Pl@:saarullittassiissut@U.Num.Pl@ tptmorf ; !PL20260825
 saarullilerineq Z2Zmorf ;
 saarullinniaq Z1Zmorf ;
 saarullittassaq@U.Num.Pl@ Z1Zmorf ;
@@ -14202,7 +14238,7 @@ sakkortusineq Z2Zmorf ;
 sakkortusisoq Z1Zmorf ;
 sakkortusoq Z1Zmorf ;
 sakku+TU+Der/nv+Gram/IV+NAAR+Der/vv+Gram/TV+UTE+Der/vn:sakkortunaarut tptmorf ;
-sakku@U.Boole.On@ Z1VZmorf ; !TUUQ blokeret, da både sakkutooq og sakkortooq medtaget som fuldform
+sakku@U.tuuq.OFF@ Z1VZmorf ; !TUUQ blokeret, da både sakkutooq og sakkortooq medtaget som fuldform
 sakkuaaneq Z2Zmorf ;
 sakkuaanneq Z2Zmorf ;
 sakkuaasoq Z1Zmorf ;
@@ -14504,7 +14540,7 @@ sapiuttartuusoq Z1Zmorf ;
 sapusiaq Z1Zmorf ;
 saput tptmorf ;
 saqigiikkoq Z1Zmorf ;
-saqigiikkut ZkkutZmorf ; !PL 20171127
+saqigiikkut tptmorf ; !20260728 ute stamme, !PL 20171127: ZkkutZmorf
 saqi+Gram/IV+NAVIIR+Der/vv+Orth/Arch+UTE+Der/vn:saqigiikkut tptmorf ; !oqaasitoqaq -naveeqqut = -giikkut, Orth Arch ilannguppara, allatut aaqqitassaappat aaqqikkisiuk OD, Taseraq Pingajuallu.
 saqisaaq Z1Zmorf ;
 saqisaarrattoq@U.Num.Pl@ Z1Zmorf ;
@@ -14831,7 +14867,7 @@ sernissorti Z1VZmorf ;
 sernissuineq Z2Zmorf ;
 serpalinneq Z2Zmorf ;
 serpalittuinnaasoq Z1Zmorf ;
-serparneq Z2Zmorf ;
+!serparneq Z2Zmorf ;
 serpartaasoq Z1Zmorf ;
 serpartaat tptmorf ;
 serpartaavik Z2_Zmorf ;
@@ -14853,6 +14889,7 @@ siaaneq Z2Zmorf ;
 siaangasoortoq Z1Zmorf ;
 siaangasoq Z1Zmorf ;
 siaarsisoq Z1Zmorf ;
+siaar+Gram/TV+HTR+Der/vv+VIK+Der/vn:siaarsivik Z2_Zmorf ;
 siaartiterisoq Z1Zmorf ;
 siaartiterneq Z2Zmorf ;
 siakataasoq Z1Zmorf ;
@@ -15525,7 +15562,7 @@ siulittuutigisaasoq Z1Zmorf ;
 siuliut tptmorf ;
 siulleeq Z1Zmorf ;
 siulleersooq Z1Zmorf ;
-siulleq Z2_qZmorf ;
+siulleq@U.pak.OFF@ Z2_qZmorf ;
 siulleq+N+Ins+Sg+Abl:siullermernit Krestr ;
 siullersaasoq Z1Zmorf ;
 siulliarsuk Z2_Zmorf ;
@@ -15607,7 +15644,7 @@ sivikitsuusoq Z1Zmorf ;
 sivinngarissoq Z1Zmorf ;
 sivisooq Z1Zmorf ;
 sivisu+Gram/IV+ATSIAQ+Der/vn:sivisuatsiaq Z1Zmorf ;
-sivisu+Gram/IV+VALLAAQ+Der/vn:sisvisuallaaq Z1Zmorf ;
+sivisu+Gram/IV+VALLAAQ+Der/vn:sivisuallaaq Z1Zmorf ;
 sivisujaaq Z1Zmorf ;
 sivisunerumaaq Z1Zmorf ;
 sivisusoq Z1Zmorf ;
@@ -15719,6 +15756,7 @@ suaartartarfik Z2_Zmorf ;
 suaarutaasoq Z1Zmorf ;
 suaasaaraq Z1_qaZmorf ;
 suaasaat tptmorf ;
+suaasaq Z1Zmorf ; !Suaasalissuarnik piss. 20260722 OD, Taseralik.
 suaasarujussuaq Z2aqZmorf ;
 suaasiassaq Z1Zmorf ;
 suak Z2_Zmorf ;
@@ -15879,7 +15917,7 @@ suliffissaaleqineq Z2Zmorf ;
 suliffissaaruttoorneq Z2Zmorf ;
 suliffissarsiuussiffik Z2_Zmorf ;
 suliffissarsiuussisarfik Z2_Zmorf ;
-suliffissuaatilik:suliffissuaati Z2_lZmorf ;
+!suliffissuaatilik:suliffissuaati Z2_lZmorf ;
 suliffiuteqaqatigiiaat@U.Num.Pl@ Z1Zmorf ;
 sulilerfik Z2_Zmorf ;
 sulillaqqissoq Z1Zmorf ;
@@ -15987,7 +16025,7 @@ sungiilliseq Z1Zmorf ;
 sungillisaarsersoq Z1Zmorf ;
 sungilliseq Z1Zmorf ;
 sungiusaajuartoq Z1Zmorf ;
-sungiusaasoq Z1Zmorf ;
+!sungiusaasoq Z1Zmorf ;
 sungiusar+Gram/TV+UTE+Der/vn:sungiusaat tptmorf ;
 sungiusaatissaq Z1Zmorf ;
 sungiusagaaneq Z2Zmorf ;
@@ -17152,7 +17190,7 @@ timmiarsiut tptmorf ;
 timmiaruaq Z1_ssZmorf ;
 timmiarujooq Z1Zmorf ;
 timmiarujuut tptmorf ;
-timmik Z2_Zmorf ;
+timmik@U.liri.OFF@@U.liriv.OFF@ Z2_Zmorf ;
 timmineq Z2Zmorf ;
 timminikitsoq Z1Zmorf ;
 timminneq Z2Zmorf ;
@@ -17525,7 +17563,7 @@ torsummiuttaq@U.Num.Pl@ Z1Zmorf ;
 torsuneq Z2Zmorf ;
 torsusooq Z1Zmorf ;
 torsutsivissoq Z1Zmorf ;
-torsuuk Z2-uukZmorf ;
+torsuuk Z2_uukZmorf ;
 torsuuk+N+Rel+Sg:torsuup Krestr ;
 torsuusaq Z1Zmorf ;
 toruffi Z1VZmorf ;
@@ -17659,9 +17697,10 @@ tullaarisassaq Z1Zmorf ;
 tullagaq Z1_kaZmorf ;
 tullagassaq Z1Zmorf ;
 tulleersoq Z1Zmorf ;
-tulleq Z2-eqZmorf ;
+tulleq@P.giitnn.ON@ Z2_eqZmorf ;
 tulleq+N+Abs+Sg+Orth/Arch:tulli Krestr ; !kun tulleq på moderne grønlandsk
 tulleq+N+Du+1SgPoss+Orth/Arch:tulliikka Krestr ;
+tulleq+GIIT+Der/nn+ARAQ+Der/nn:tulleriiaraq Z1_qaZ_inflections_plural ; !Z1_qaZ
 tulleqqersoq Z1Zmorf ;
 tulleraq Z1_qaZmorf ;
 tulleriiaarineq Z2Zmorf ;
@@ -17801,7 +17840,7 @@ tunillagaattoq Z1Zmorf ;
 tunillatsinneq Z2Zmorf ;
 tunillatsinnissaq Z1Zmorf ;
 tuniniaassut tptmorf ;
-tuniniagaq Z1_kaZmorf ;
+!tuniniagaq Z1_kaZmorf ;
 tunioraasoq Z1Zmorf ;
 tunioraattoq@U.Num.Pl@ Z1Zmorf ;
 tunisassiassaq Z1Zmorf ;
@@ -17850,7 +17889,7 @@ tunuar+SIMAAR+Der/vv+UTE+Der/vn:tunuarsimaarut tptmorf ; !NN20240606 tunuarsimaa
 tunuarniut tptmorf ;
 tunuartiinnarneq Z2Zmorf ;
 tunuartitaasoq Z1Zmorf ;
-tunuartitsineq Z2Zmorf ;
+!tunuartitsineq Z2Zmorf ;
 tunuatigoorfik Z2_Zmorf ;
 tunuatunge poss_noun_schwa ;
 tunuk+N+Trm+Sg:tunummut TrmVb ;
@@ -17911,7 +17950,7 @@ tupap+Gram/IV+ALLAP+Der/vv+Gram/IV+UTE+Der/vn:tupaallaat tptmorf ;
 tuparujussuarneq Z2Zmorf ;
 tupasisoq Z1Zmorf ;
 tupassaangasoq Z1Zmorf ;
-tupassaarineq Z2Zmorf ;
+!tupassaarineq Z2Zmorf ;
 tupassaarisoq Z1Zmorf ;
 tupassimaaq+Orth/Alt:tupassimaaq Z1Zmorf ;
 tupassivik Z2_Zmorf ;
@@ -18278,7 +18317,7 @@ uinnarivissoq Z1Zmorf ;
 uinnerusoq Z1Zmorf ;
 uinngialasoq Z1Zmorf ;
 uinngialasorujussuusoq Z1Zmorf ;
-uinngiar+Gram/IV+PALLAK+Der/vn+NNGUAQ+Der/nn:uinngiarpallannguaq Z1nnguaqZ ;
+uinngiar+Gram/IV+PALLAK+Der/vn+NNGUAQ+Der/nn:uinngiarpallannguaq Z1nnguaqZmorf ;
 uinnginnaasoq Z1Zmorf ;
 uinngiulaartorsuusoq Z1Zmorf ;
 uinngiulasoq Z1Zmorf ;
@@ -19024,6 +19063,7 @@ unnisaqattaartoq Z1Zmorf ;
 unnisoq@U.Num.Pl@ Z1Zmorf ;
 unnuaasoq Z1Zmorf ;
 unnuaq Z1Zmorf ;
+unnuaq+NISAQ+Der/nn:unnuarnisaq ZsaqZmorf ;
 unnuaqeqqa Zappellativ_possessumZ ;
 unnuaqeqqa+Orth/Alt:unnua'qeqqa Zappellativ_possessumZ ;
 unnuaqeqqa+Orth/Alt:unnuap-qeqqa Zappellativ_possessumZ ;
@@ -19078,7 +19118,7 @@ upassarissoq Z1Zmorf ;
 upatsisoq Z1Zmorf ;
 upattor+Gram/IV+SAAR+Der/vv+Gram/TV+UTE+Der/vn:upattorsaarut tptmorf ;
 upernaaq Z1Zmorf ;
-upernaarnisaq Z1Zmorf ;
+upernaaq+NISAQ+Der/nn:upernaarnisaq ZsaqZmorf ;
 upernaarsiorneq Z2Zmorf ;
 upernaasoq Z1Zmorf ;
 upernaassaq Z1Zmorf ;
@@ -20471,7 +20511,7 @@ truck N_Loan ;
 trumf N_Loan ;
 trækprocent N_Loan ;
 tugtupit N_Loan_GEM ;
-tun N_Loan ;
+tun@P.Loan.noti@ N_Loan ;
 tunfisk N_Loan ;
 tungspat N_Loan_GEM ;
 turist+Sem/Hprof:turist N_Loan ;
@@ -21086,7 +21126,8 @@ goter N_Loan ;
 GPS N_Loan ;
 grad N_Loan_GEM ;
 grad N_Loan_Unit ;
-grad+OLang/DAN+Sem/Unit+N+Abs+Pl:grader Krestr ; !PL20250113 ofte anvendt låneord i plur
+!grad+OLang/DAN+Sem/Unit+N+Abs+Pl:grader Krestr ; !PL20250113 ofte anvendt låneord i plur
+grader@U.Num.Pl@ N_Loan ;
 grafem N_Loan ;
 grafiker N_Loan ;
 grafit N_Loan_GEM ;
@@ -21148,6 +21189,7 @@ hip-hop N_Loan_GEM ;
 hockey N_Loan_V ;
 hold N_Loan ;
 holdfrikamp N_Loan ;
+homo N_Loan_o ;
 honning N_Loan ;
 hormon N_Loan ;
 hotel N_Loan ;
@@ -21351,6 +21393,7 @@ lektiecafé N_Loan_é ; !PL20210906 nyt lexicon
 leifit N_Loan_GEM ;
 leksikon N_Loan ;
 lektor N_Loan ;
+lexicon N_Loan ; !ZoqsZmorf
 licens N_Loan ;
 linjefag N_Loan ; !06112020
 link N_Loan ;
@@ -21606,7 +21649,7 @@ jakke+OLang/DAN+Orth/Alt:jakkeq Z1Zmorf ;
 januaari Z1VZmorf ;
 januaari+Orth/Arch+Use/-Spell:jannuaari Z1VZmorf ;
 januar+N+Abs+Sg+Use/-Spell:januar Krestr ; !ved dateringer
-jogurti ZoqsZmorf ;
+jogurti Z1VZmorf ;
 jordskok+Orth/Alt:jordskokki Z1VZmorf ;
 jormortaat tptmorf ;
 jorngoq Z1Zmorf ;
@@ -21663,8 +21706,7 @@ landskarsi Z1VZmorf ;
 landsråd+Orth/Alt:landsrådeq Z1Zmorf ;
 lastbiili Z1VZmorf ;
 latiinerisooq Z1Zmorf ;
-latiner+OLang/DAN+Err/Sub:latiineri Z1iZmorf; !Nyt LEX isf Z1VZmorf for at håndtere latiinerisut
-lexicon ZoqsZmorf ;
+latiner+OLang/DAN+Err/Sub:latiineri Z1iZmorf ; !Nyt LEX isf Z1VZmorf for at håndtere latiinerisut
 lim+OLang/DAN+Err/Sub:liimmi Z1VZmorf ;
 liiveq Z1Zmorf ;
 liiveq+N+Aeq+Sg+Orth/Arch:liivisut K ;
@@ -21945,6 +21987,7 @@ the N_Loan_e ;
 tuberkulose N_Loan_e ;
 tuberkulosemærke N_Loan_e ;
 turbine N_Loan_e ;
+turkis N_Loan_GEM ; !turkis piss. 20260720 OD, Taseralik.
 type N_Loan_e ;
 tæppe N_Loan_e ;
 tærte N_Loan_e ;

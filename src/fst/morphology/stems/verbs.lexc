@@ -1,3 +1,4 @@
+
 ! =========== !
 ! Verbstammer !
 ! =========== !
@@ -6,18 +7,17 @@
 
 ! Suffix          ! Dokumentation
 ! =============== ! =============
-! flex-iv	  !
-! flex-iv_voq	  !
-! flex-iv_nngit   !
-! flex-iv_longV	  !
-! flex-iv_schwa   !
-! flex-tv	  !
-! flex-tv_nngit   !
+! flex_iv	  !
+! flex_iv_voq	  !
+! flex_iv_nngit   !
+! flex_iv_longV	  !
+! flex_iv_schwa   !
+! flex_tv	  !
+! flex_tv_nngit   !
 ! gallar-iv	  !
 ! IV		  ! Intransitiver
 ! IV_long	  !
 ! IVschwa	  !
-! IV_voq_stem	  !
 ! K		  ! Klitika
 ! K_plur	  !
 ! TV		  ! Transitiver
@@ -31,7 +31,7 @@
 ! XIitX_stem		  !
 ! XIi_voqXmorf_stem    !
 ! XIi_voqX_agentiv  ! utaqqivoq
-! XIiXmorf_stem	  !
+! XIiXmorf_stem	  !				intransitiv stamme, ender på iC
 ! XIirXmorf_stem !
 ! XIPX_nngit      !
 ! XItsXmorf_stem	  !
@@ -190,7 +190,7 @@ aalitsap IV_k_stem ;
 aalisaq+LIR+Der/nv:aalitser HTR_ir_GAQ_i ;
 aalisaq+LIR+Der/nv+Gram/TV+TUR+Der/vv:aalitsersor HTR_r_GAQ_i ;
 aalisaq+LIR+Der/nv+Gram/TV+UTE+Der/vv:aalitsiup HTR_UTE_SSAQ_ssi ;
-aallar+Gram/IV+A+Der/vv@U.Num.Pl@:aallaa@U.Num.Pl@ IV_voq2 ;
+aallar+Gram/IV+A+Der/vv@U.Num.Pl@:aallaa@U.Num.Pl@ IV_voq ;
 aallar+Gram/IV+KAR+Der/vv+A+Der/vv@U.Num.Pl@:aallakaa@U.Num.Pl@ IV_voq ;
 aallaraap XIuteXmorf ;
 aallaqatisere:aallaqatiser UDEN_HTR_schwa_SAQ ;
@@ -391,7 +391,7 @@ aarsaarusior IV_r ;
 aarsaarutitaar IV_long ;
 aasaap HTR_UTE_SSAQ_ssi ;
 aasaq+GIP+Der/nv+SI+Der/vv:aasarissi XIi_voqXmorf_stem ;
-aasaq+GIP+Der/nv+SI+Der/vv+RUTTUR+Der/vv:aasarisseruttor TV-mod_r ;
+aasaq+GIP+Der/nv+SI+Der/vv+RUTTUR+Der/vv:aasarisseruttor TV_mod_r ;
 aasaq+GIP+Der/nv+Gram/IV+Gram/IV+TUQ+Der/vn+U+Der/nv+Gram/IV+GE+Der/vv:aasarissuugi2 HTR_schwa_SAQ_nnip ;
 !De to følgende medtaget som upper-under, da ingen andre ex med aasakkut+U PL 20180422
 aasaq+N+Via+Sg+U+Der/nv+Gram/IV+NNGIT+Der/vv+Gram/IV+V+Par+3Sg:aasakkuunngitsoq K ;
@@ -546,7 +546,7 @@ ajaqqisip HTR_C_TAQ_tsi ;
 ajaraap XItsXmorf_stem ;
 ajaraar IV_long ;
 ajasoor IV_long ;
-ajasoortip HTR_C_TAQ_tsi ;
+!ajasoortip HTR_C_TAQ_tsi ;
 ajassar IV_r ;
 ajassar HTR_r_GAQ_i ;
 ajasser HTR_ir_GAQ_i ;
@@ -633,7 +633,7 @@ ajulisaannar IV_r ;
 ajulisoor IV_long ; ! Farersuaq aallaavigalugu
 ajunngiginar IV_r ;
 ajunngige:ajunngig UDEN_HTR_schwa_SAQ ;
-ajor+Gram/IV+NNGIT+Der/vv+Gram/IV+NNGIT+Der/vv:ajunnginngi flex-iv_nngit ;
+ajor+Gram/IV+NNGIT+Der/vv+Gram/IV+NNGIT+Der/vv:ajunnginngi flex_iv_nngit ;
 ajunnginaar HTR_longV_GAQ_addi ;
 ajor+Gram/IV+NNGIT+Der/vv+NIQ+Der/vn+SIUR+Der/nv:ajunnginnersior HTR_r_GAQ_i ; !ajunnginnersiukkanillu piss. 20260406 OD, Taseralik.
 ajunngissi XIi_voqXmorf_stem ;
@@ -891,7 +891,7 @@ akusseri XIi_voqXmorf_stem ;
 akuttarip XIiXmorf ;
 akuttatsip XIiXmorf ;
 akuttoqatigiissaar@U.ObjNum.Pl@ HTR_longV_GAQ_addi ;
-!akuttor IV_r ; !akuttoriartorlutik piss. 20260331 OD, Taseralik.
+akuttor IV_r ; !akuttoriartorlutik piss. 20260331 OD, Taseralik. 20260720 atuutilerseqqillungu misilippara. Suna ajoqutingineraa paasiniarlungu.
 akuttu IV_voq ;
 akuttusi XIi_voqXmorf_stem ;
 akuttu+Gram/IV+T(S)IP+Der/vv+Gram/inchoative:akuttutsip XIiXmorf ;
@@ -964,7 +964,7 @@ alima IV_voq ;
 alimaar IV_r ;
 alimaar HTR_r_GAQ_i ;
 alimasiar IV_r ;
-alimasige:alimasig flex_tv_schwa2_inflections ; !UDEN_HTR_schwa_SAQ
+alimasige:alimasigi2 transitive_inflections ; !UDEN_HTR_schwa_SAQ flex_tv_schwa2_inflections
 alimasip XIiXmorf_stem ;
 alinnar IV_r ;
 alinnare:alinnar UDEN_HTR_schwa_SAQ ;
@@ -1015,6 +1015,7 @@ allarter HTR_longV_GAQ_addi ;
 allarter XIirXmorf_stem ;
 allassar IV_r ;
 allattor HTR_r_GAQ_i ;
+allequtser HTR_ir_GAQ_i ; !allequtserlugu piss. 20260720 OD, Taseralik.
 aller+Orth/Arch+Use/-Spell:aller HTR_ir_GAQ_i ;
 allerula IV_voq ;
 allerulaar IV_long ;
@@ -1119,7 +1120,7 @@ amerla@U.Num.Pl@ IV_voq ;
 amerlage:amerlag UDEN_HTR_schwa_SAQ ;
 amerlaneqqisaap XIuteXmorf ;
 amerla+Gram/IV+SI+Der/vv:amerlasi HTR_i_SAQ_si ; ! amerlasillugit pissutigalugu Ondi 20240527
-amerlasooq@U.Num.Pl@+RIAR+Der/nv:amerlasooriar@U.Num.Pl@ IV_r_stem ;
+amerlasooq+RIAR+Der/nv:amerlasooriar IV_r_stem ;
 amerlasoor HTR_longV_GAQ_addi ;
 amerlasoor IV_long ;
 amerli@U.ObjNum.Pl@ HTR_V_SAQ_nnip  ;
@@ -1147,6 +1148,7 @@ amii XIi_voqXmorf_stem ;
 amikkip HTR_C_TAQ_tsi ;
 amikkip XItsXmorf_stem ;
 amikkisar IV_r ; !amikkisanngikkaluarunik
+amikkisaar IV_long ;
 amili HTR_i_SAQ_nnip ;
 amilima HTR_V_SAQ_nnip  ;
 amilima IV_voq ;
@@ -1286,13 +1288,13 @@ angalaar HTR_longV_GAQ_i ; ! HTR ikke dokumenteret
 angarlisar IV_r ;
 angassaar IV_long ;
 angerlar+Gram/IV+KAR+Der/vv+A+Der/vv@U.Num.Pl@:angerlakaa@U.Num.Pl@ IV_voq ;
-angi+Gram/IV+QE+Der/vv:ange^Tq IVschwa_stem ;
+angi+Gram/IV+QE+Der/vv:ange^Tq IV_schwa_stem ;
 angi@U.Boole.Off@ IV_voq_stem ; ! Boole'sk blokering af *angitooq
 angi+Gram/IV+NIQ+Der/vn+SIUR+Der/nv:anginersior HTR_r_GAQ_i ; !anginersiornagit piss. 20250601 OD, Taseraq Pingajuallu.
 angi+Gram/IV+NIQ+Der/vn+TU+Der/nv+Gram/IV+SI+Der/vv:annertusi XIi_voqXmorf ;
 angi+Gram/IV+NIQ+Der/vn+TU+Der/nv+Gram/IV+SI+Der/vv:annertusi UDEN_HTR_V_SAQ ;
-angi+Gram/IV+NIRPAAQ+Der/vn+U+Der/nv:annerpaa flex-iv ;
-angi+Gram/IV+NIRU+Der/vv:anneru IV_voq2 ; ! OBS vil kunne generere anneruneruxx
+angi+Gram/IV+NIRPAAQ+Der/vn+U+Der/nv:annerpaa flex_iv ;
+angi+Gram/IV+NIRU+Der/vv:anneru IV_voq ; ! OBS vil kunne generere anneruneruxx
 angeqqip XIiXmorf_stem ; ! sendt til stem for at få mulighed for exclm angeqqik
 angeqqisaap XIuteXmorf ;
 anger HTR_ir_GAQ_i ;
@@ -1319,8 +1321,8 @@ angip XIitX ;
 angisor IV_r ;
 angiuaar IV_long ;
 angivissorsuu IV_voq ;
-angi+Gram/IV+TIGE+Der/vv:atsig IV-mod_schwa ;
-angi+Gram/IV+TIGE+Der/vv+GALUAR+Der/vv:atsigigaluar IV-mod_C ; !atsigigaluarpat piss. 20260114 OD, Allaqqitat.
+angi+Gram/IV+TIGE+Der/vv:atsig IV_mod_schwa ;
+angi+Gram/IV+TIGE+Der/vv+GALUAR+Der/vv:atsigigaluar IV_mod_C ; !atsigigaluarpat piss. 20260114 OD, Allaqqitat.
 angi+Gram/IV+TIGE+Der/vv+GUNNAIR+Der/vv:atsigiunnaar IV_long ; !!atsigiunnaartoq piss. 20260105 OD, Allaqqitat.
 angi+Gram/IV+TIGE+Der/vv+V+Int+3Sg:%>atsigiva K ;
 angi+Gram/IV+TIGE+Der/vv+V+Int+3Sg:%>angitigiva K ;
@@ -1390,9 +1392,9 @@ ania@U.1pS.OFF@ IV_voq ;
 aniar IV_r ;
 anigor HTR_r_GAQ_i ;
 anigorsar HTR_r_GAQ_i ;
-anigor+Gram/TV+GUSUP+Der/vv+NAR+Der/vv+Gram/IV+TIGE+Der/vv:anigorusunnartig IV-mod_schwa ;
+anigor+Gram/TV+GUSUP+Der/vv+NAR+Der/vv+Gram/IV+TIGE+Der/vv:anigorusunnartig IV_mod_schwa ;
 aniguisar HTR_r_GAQ_i ;
-anigor+Gram/TV+SSA+Der/vv+NGA+Der/vv+NAR+Der/vv+Gram/IV+NNGIT+Der/vv:anigussangananngi IV-mod_nngit ;
+anigor+Gram/TV+SSA+Der/vv+NGA+Der/vv+NAR+Der/vv+Gram/IV+NNGIT+Der/vv:anigussangananngi IV_mod_nngit ;
 aniguup HTR_UTE_SSAQ_ssi ;
 aniguup XIuteXmorf ;
 aniinga IV_voq ;
@@ -1421,16 +1423,16 @@ anioqillap+Orth/Arch+Use/-Spell:anioqillap IV_k_stem ;
 anior IV_r ;
 anip HTR_C_TAQ_tsi ;
 anip+V+Ind+Sg+3SgO+Orth/Arch+Use/-Spell:appaa K ;
-anip+Gram/TV+SAAR+Der/vv+TAR+Der/vv+Gram/Refl+GALUAR+Der/vv+MI+Der/vv+Orth/Arch+Use/-Spell:anisaartaraluarmi flex-tv_vaa2 ;
+anip+Gram/TV+SAAR+Der/vv+TAR+Der/vv+Gram/Refl+GALUAR+Der/vv+MI+Der/vv+Orth/Arch+Use/-Spell:anisaartaraluarmi flex_tv_vaa2 ;
 anisarnaar IV_long_stem ; !anori pineqarpoq, anisarnaartartorsuanngorpoq piss. 20260210 OD, Kulunnguaq.
 anisarner XIirXmorf_stem ;
 aniser XIirXmorf_stem ;
-ani+Gram/IV+SIMAAR+Der/vv+Gram/IV+USAAR+Der/vv:anisimaajusaar flex-iv ;
+ani+Gram/IV+SIMAAR+Der/vv+Gram/IV+USAAR+Der/vv:anisimaajusaar flex_iv ;
 anisi HTR_i_SAQ_si ;
 anisi XIi_voqXmorf_stem ;
 anisoor IV_long ;
 anissup HTR_UTE_SSAQ_ssi ;
-ani+Gram/IV+TUSSAA+Der/vv+Gram/IV+GUNNAIR+Der/vv:anisussaajunnaar flex-tv_KunCont ; !  Lexicon nutaaq atorneqarpoq
+ani+Gram/IV+TUSSAA+Der/vv+Gram/IV+GUNNAIR+Der/vv:anisussaajunnaar flex_tv_KunCont ; !  Lexicon nutaaq atorneqarpoq
 anitsii HTR_i_SAQ_si ; ! Fari aallaavigalugu
 aniui XIi_voqXmorf_stem ;
 aniula IV_voq ;
@@ -1450,7 +1452,7 @@ annaser XIirXmorf_stem ;
 annassangajunnaar IV_long_stem ;
 annassangatsap IV_k_stem ;
 anner XIirXmorf_stem ;
-anner+Gram/IV+NAR+Der/vv+TUSSAA+Der/vv+Gram/IV+GUNNAIR+Der/vv:annernartussaajunnaar flex-tv_KunCont ;
+anner+Gram/IV+NAR+Der/vv+TUSSAA+Der/vv+Gram/IV+GUNNAIR+Der/vv:annernartussaajunnaar flex_tv_KunCont ;
 annerpaa IV_voq ;
 annertuge:annertug UDEN_HTR_schwa_SAQ ;
 annertu+Gram/IV+SAR+Der/vv:annertusar HTR_r_GAQ_i ;
@@ -1478,7 +1480,7 @@ annikige:annikig UDEN_HTR_schwa_SAQ ;
 annikilli HTR_V_SAQ_i ;
 annikilli+Gram/TV+LIR+Der/vv:annikilliler HTR_r_GAQ_i ;
 annikillileri XIi_voqXmorf_stem ;
-annilaar+Gram/IV+UMI+Der/vv:annilaami flex-iv_voq ;
+annilaar+Gram/IV+UMI+Der/vv:annilaami flex_iv_voq ;
 annilaangage:annilaangagi2 HTR_schwa_SAQ_nnip ;
 annilaar+Gram/IV+NGA+Der/vv+Gram/IV+PALUP+Der/vv+V+ContNeg+2Sg+Orth/Arch+Use/-Spell:annilaangarpalugatit K ;
 annilaar+Gram/IV+NGA+Der/vv+Gram/IV+PALUP+Der/vv+V+ContNeg+4Sg+Orth/Arch+Use/-Spell:annilaangarpalugatik K_plur ;
@@ -1924,7 +1926,7 @@ assammip HTR_iC_TAQ_i ;
 assammip@U.Num.Pl@ XIiXmorf ;
 assammissaap@U.Num.Pl@ XIuteXmorf ;
 assammoor HTR_longV_GAQ_i ;
-assak+N+Trm+Pl+U+Der/nv+NNGIT+Der/vv:assannuunngi flex-iv_nngit ; ! 20241114 +U fjernet fra TrmVb pga.: malinnaavinuuneqarlutik
+assak+N+Trm+Pl+U+Der/nv+NNGIT+Der/vv:assannuunngi flex_iv_nngit ; ! 20241114 +U fjernet fra TrmVb pga.: malinnaavinuuneqarlutik
 assapalip XIitX ;
 assap HTR_C_TAQ_i ;
 assap IV_k_stem ;
@@ -2108,14 +2110,14 @@ ator IV_r_agentiv ;
 ator@U.nga.OFF@ IV_r ;
 ator+Gram/TV+LLUAR+Der/vv+HTR+Der/vv:atorluaa XIi_voqXmorf ;
 ator+Gram/TV+NIRLUP+Der/vv:atornerlup HTR_r_GAQ_i ; ! atornerlugaanerup
-ator+LIR+Der/vv+NIAR+Der/vv+LIR+Der/vv+SIMA+Der/vv:atulernialersima flex-tv_vaa ;
+ator+LIR+Der/vv+NIAR+Der/vv+LIR+Der/vv+SIMA+Der/vv:atulernialersima flex_tv_vaa ;
 atorsaror IV_r_stem ;
 atorsarorsiigaluar HTR_r_GAQ_i ;
 atorsarorsii XIi_voqXmorf_stem ;
 atorsaruup HTR_UTE_SSAQ_ssi ;
 atorsup IV_k_stem ;
 atorsaa IV_voq ;
-ator+TUAR+Der/vv+TARIAQAR+Der/vv:atortuariaqar flex-tv ;
+ator+TUAR+Der/vv+TARIAQAR+Der/vv:atortuariaqar flex_tv ;
 atoruminarsar HTR_r_GAQ_i ;
 ator+Gram/TV+Gram/Refl+VIK+Der/vn+SSAQ+Der/nn+QAR+Der/nv+Gram/IV+TIP+Der/vv+Gram/TV+RATAAR+Der/vv:atorfissaqarterataar HTR_longV_GAQ_addi ;
 atsakkuminar IV_r ;
@@ -2221,7 +2223,7 @@ atuaasere:atuaaseri2 HTR_schwa_SAQ_nnip ;
 atuaatige:atuaatigi2 HTR_schwa_SAQ_nnip ;
 avaaginnitar IV_r ;
 avaage:avaagi2 HTR_schwa_SAQ_nnip ;
-avaakallap IV_k_stem ;
+avaakallap XIuteXmorf ;
 avaakallaap HTR_UTE_SSAQ_ssi ;
 avaakallaatige:avaakallaatig UDEN_HTR_schwa_SAQ ;
 avaakallaatsip HTR_C_TAQ_tsi ;
@@ -2229,7 +2231,7 @@ avaala HTR_V_SAQ_nnip  ;
 avaala IV_voq ;
 avaalaqissiar IV_r ;
 avaallap HTR_C_TAQ_tsi ;
-avaallap IV_k_stem ;
+avaallap XIuteXmorf ;
 avaalaar IV_long ;
 avaalaartor IV_r ;
 avaalaartor HTR_r_GAQ_i ;
@@ -2404,7 +2406,6 @@ avissaami IV_voq ;
 avissaaqqup XIuteXmorf ;
 avissaartip HTR_C_TAQ_tsi ;
 avissaartiter HTR_longV_GAQ_addi ;
-!avissaartuup@U.Num.Pl@ XIi_uteXmorf ;
 avissaarutige:avissaarutig UDEN_HTR_schwa_SAQ ;
 avissaarutaa IV_voq ;
 avissaar IV_long ;
@@ -2550,6 +2551,7 @@ eqiatsaap HTR_UTE_SSAQ_ssi ;
 eqiattortu IV_voq ;
 eqige:eqig IVschwa ;
 eqiiallaatige:eqiiallaatig UDEN_HTR_schwa_SAQ ;
+eqiimmisaar IV_long_stem ;
 eqiinga IV_voq_stem ;
 eqiingasoor IV_long ;
 eqiingasaar IV_long ;
@@ -2572,6 +2574,7 @@ eqinnaasaar IV_long ;
 eqip HTR_C_TAQ_tsi ;
 eqip XIiXmorf ;
 eqip+Gram/Reci@U.Num.Pl@:eqip@U.Num.Pl@ XItX ;
+eqip+UTE+Der/vv:eqigup HTR_UTE_SSAQ_ssi ;
 eqisalunniiartip XIitX ;
 eqisalup IV_k_stem ;
 eqisalutsip XIitX ;
@@ -2971,7 +2974,7 @@ erser XIirXmorf_stem ;
 ersia IV_voq ;
 ersiarsup IV_k_stem ;
 ersi+GE+Der/vv+LLUINNAR+Der/vv+TUQ+Der/vn+U+Der/nv:ersigilluinnartuu TV_vaa ;
-ersigunnaar IV-mod_iC ; ! ændrede fra IV_long. pga. ersigunnaarsinneqarniassammata 211019 PN.
+ersigunnaar IV_mod_iC ; ! ændrede fra IV_long. pga. ersigunnaarsinneqarniassammata 211019 PN.
 ersige:ersigi2 HTR_schwa_SAQ_nnip ;
 ersinarsi XIi_voqXmorf_stem ;
 ersinartulersaar IV_long ;
@@ -2991,7 +2994,7 @@ ersisaarutige:ersisaarutig UDEN_HTR_schwa_SAQ ;
 ersitoorsuu IV_voq ;
 ersitsaap HTR_UTE_SSAQ_ssi ;
 ersitsaap XIuteXmorf ;
-erinitsaap+Gram/TV+TAR+Der/vv+MI+Der/vv+Orth/Arch+Use/-Spell:erinitsaattarmi flex-tv_vaa2 ; ! erinitsaattarmigiga piss. 20240816
+erinitsaap+Gram/TV+TAR+Der/vv+MI+Der/vv+Orth/Arch+Use/-Spell:erinitsaattarmi flex_tv_vaa2 ; ! erinitsaattarmigiga piss. 20240816
 ersituallaar IV_long ;
 ersituar IV_r ;
 ersitu IV_voq ;
@@ -3587,11 +3590,12 @@ ilarfallattaar IV_long_stem ;
 ilarfallattaar HTR_longV_GAQ_addi ;
 ilar@U.nga.OFF@ HTR_r_GAQ_i ;
 ilar@U.nga.OFF@ IV_r_stem ;
+!ilar@U.nga.OFF@ UDEN_HTR_r_GAQ ; !sooruna marlunnut inissinneqarsimasoq?
 ilarnaveeqquser HTR_ir_GAQ_i ;
-ilar@U.nga.OFF@ UDEN_HTR_r_GAQ ;
 ilarpaaneer HTR_longi_GAQ_nnip ;
 ilarrallattaar IV_long_stem ;
 ilarrallattaar HTR_longV_GAQ_addi ;
+ilarup XIuteXmorf ; !ilaruteriarami piss. 20260722 OD, Taseralik.
 ilasar HTR_r_GAQ_i ;
 ilaser HTR_ir_GAQ_i ; ! HTR ikke dokumenteret
 ilasertuaannar IV_r_stem ;
@@ -3610,8 +3614,8 @@ ilasseraar IV_long_stem ;
 ilassinneqqussutaa IV_voq_stem ;
 ilassior IV_r_stem ;
 ilassior HTR_r_GAQ_i ;
-ilassior+Gram/TV+UTE+Der/vv@U.Num.Pl@+Gram/Reci+UAAR+Der/vv:ilassiuutiuaar@U.Num.Pl@ flex-iv ; ! Et eneste hit hos Knud Rasmussen med UAAR ud over de medtagne stammer  
-ilassior+Gram/TV+UTE+Der/vv@U.Num.Pl@+Gram/Reci+UAAR+Der/vv+TIP+Der/vv:ilassiuutiuaartip@U.Num.Pl@ flex-iv ; ! Et eneste hit hos Knud Rasmussen med UAAR ud over de medtagne stammer  
+ilassior+Gram/TV+UTE+Der/vv@U.Num.Pl@+Gram/Reci+UAAR+Der/vv:ilassiuutiuaar@U.Num.Pl@ flex_iv ; ! Et eneste hit hos Knud Rasmussen med UAAR ud over de medtagne stammer  
+ilassior+Gram/TV+UTE+Der/vv@U.Num.Pl@+Gram/Reci+UAAR+Der/vv+TIP+Der/vv:ilassiuutiuaartip@U.Num.Pl@ flex_iv ; ! Et eneste hit hos Knud Rasmussen med UAAR ud over de medtagne stammer  
 ilassiortikkuma IV_voq_stem ;
 ilassissaar IV_long_stem ;
 ilassi HTR_i_SAQ_nnip ;
@@ -3697,6 +3701,7 @@ iliip XIiXmorf_stem ;
 iliip XItsXmorf_stem ;
 ilikkaja IV_voq_stem ;
 ilikkajortor@U.ObjNum.Pl@ HTR_r_GAQ_i ;
+ilikkar+Gram/IV+LAAR+Der/vv+SIMA+Der/vv+TUQ+Der/vn+SUAQ+Der/nn+U+Der/nv:ilikkalaarsimasorsuu TV_vaa ; !ilikkalaarsimasorsuullugit piss. 20260713 OD, Taseralik.
 ilikkapallap HTR_C_TAQ_tsi ;
 ilikkapallap IV_k_stem ;
 ilikkar IV_r_stem ;
@@ -3746,7 +3751,7 @@ ilioqqaa IV_voq_stem ;
 ilior IV_r_stem ;
 iliorar HTR_r_GAQ_i ;
 ilior+VIK+Der/vn+GE+Der/nv+NIQAR+Der/vv+UTE+Der/vn+GE+Der/nv:iliorfigineqaatigi2 HTR_schwa_SAQ_nnip ;
-ilior+Gram/IV+Gram/IV+USIQ+Der/vn+U+Der/nv:iliuusaa IV_voq2 ; ! PL20210726
+ilior+Gram/IV+Gram/IV+USIQ+Der/vn+U+Der/nv:iliuusaa IV_voq ; ! PL20210726
 isior IV_r_stem ;
 iliorner TV ; ! Skal ikke til HTR-kataloger ;
 ilior UDEN_HTR_r_GAQ ; ! Skal ikke til HTR-kataloger ;
@@ -3882,6 +3887,7 @@ isi XIi_voqXmorf_stem ;
 illaaq+LIP+Der/nv+Orth/Arch+Use/-Spell:illaalip XIiXmorf_stem ;
 illar+KULUP+Der/vv+UTE+Der/vn+GE+Der/nv:illakuluutigi2 HTR_schwa_SAQ_nnip ;
 illakusup IV_k_stem ;
+illar+Gram/IV+LAAR+Der/vv+TAR+Der/vv+UTE+Der/vv:illalaartaap XIuteXmorf ; !Illalaartaatta piss. 20260723 OD, Taseralik.
 illar IV_r_stem ;
 illarasaar IV_long_stem ;
 illarfige:illarfigi2 HTR_schwa_SAQ_nnip ;
@@ -4280,7 +4286,7 @@ ilaannakor+Gram/IV+V+Cont+4Sg:ilaannakorluni Krestr ;
 ilaannakor+Gram/IV+V+Cont+4Pl:ilaannakorlutik Krestr ;
 ilaannakuu IV_voq_stem ;
 ilaannarsior IV_r_stem ;
-ilaanneeriar flex-iv_ledsagemaade ;
+ilaanneeriar+Gram/IV:ilaanneeriar Cont_itr ; !flex_iv_ledsagemaade
 ilaannaa IV_voq_stem ;
 ilaaqqup XIuteXmorf ;
 ilaaqqutillariar IV_r_stem ;
@@ -4554,8 +4560,8 @@ immugip XIiXmorf_stem ;
 immugissi XIi_voqXmorf_stem ;
 immuge:immugi2 HTR_schwa_SAQ_nnip ;
 immuisor IV_r_stem ;
-immuler HTR_r_GAQ_i ;
-immuler XIirXmorf_stem ;
+!immuler HTR_r_GAQ_i ;
+!immuler XIirXmorf_stem ;
 immulior IV_r_stem ;
 immullar IV_r_stem ;
 immuller XIirXmorf_stem ;
@@ -4937,6 +4943,7 @@ inoorsaar HTR_longV_GAQ_addi ; ! HTR ikke dokumenteret
 inoqallar IV_r_stem ;
 inoqanngivip XIiXmorf_stem ;
 inoqarissaa IV_voq_stem ;
+inuk+QAR+Der/nv+Gram/IV+NAR+Der/vv:inoqarnar IV_r_stem ; !inoqarnanngitsumi piss. 20260723 OD, Taseralik.
 inoqasiup HTR_UTE_SSAQ_ssi ;
 inoqataa IV_voq_stem ;
 inoqqiu IV_voq_stem ;
@@ -4972,6 +4979,7 @@ inortuup HTR_UTE_SSAQ_ssi ;
 inortuutiler XIirXmorf_stem ;
 inoruutitor IV_r_stem ;
 installerer HTR_r_GAQ_i ;
+!inuaqi+Gram/IV+PALAAR+Der/vv+Gram/Exclm:inuaqerpalaaq K_plur ; !inuaqerpalaaq piss. 20260713 OD, Taseralik. FINITO.
 inuaqi XIi_voqXmorf_stem ;
 inuar IV_r_stem ;
 inuaraa IV_voq_stem ;
@@ -4997,6 +5005,7 @@ inuilatsi XIi_voqXmorf_stem ;
 inuilli XIi_voqXmorf_stem ;
 inuisap IV_k_stem ;
 inukinaar HTR_longV_GAQ_addi ;
+inukissi XIi_voqXmorf_stem ; !inukissigaluarsimaqisut piss. 20260723 OD, Taseralik.
 inukkutigisaa IV_voq_stem ;
 inukkutige:inukkutigi2 HTR_schwa_SAQ_nnip ;
 inukkutillii XIi_voqXmorf_stem ;
@@ -5119,9 +5128,10 @@ inuussutissarsiutitaar IV_long_stem ;
 inuussutissare:inuussutissari2 HTR_schwa_SAQ_nnip ;
 inuussutaa IV_voq_stem ;
 inuusuge:inuusugi2 HTR_schwa_SAQ_nnip ;
+inuusukaaju IV_voq_stem ;
+inuusukaaq+SI+Der/vn:inuusukaassi XIi_voqXmorf_stem ;
 inuusukanner XIirXmorf_stem ;
 inuusukkallar IV_r_stem ;
-inuusukaaju IV_voq_stem ;
 inuusunnerugallar IV_r_stem ;
 inuusunneru IV_voq_stem ;
 inuusup IV_k_stem ;
@@ -5163,7 +5173,7 @@ inaarsar HTR_r_GAQ_i ;
 inaarsaatip HTR_C_TAQ_tsi ;
 inaasar IV_r_stem ;
 inaasua IV_voq_stem ;
-IP@U.JA.ON@+Use/Hybrid:ip@U.JA.ON@ XItX;
+IP@U.JA.ON@+Use/Hybrid:ip@U.JA.ON@ XItX ;
 iPad+R+Der/nv:iPader IV_r ;
 ipagip XIiXmorf_stem ;
 ipagissaar IV_long_stem ;
@@ -5270,7 +5280,7 @@ ip IV_ip_morf ; ! Nyt lexicon 20180718 PL
 ip+Gram/IV+LIR+Der/vv+TARE+Der/vv+V+Ind+3Sg:ilersaraaq K ; ! Er archaisk, men må ikke slettes til fordel for ilersaq+GE, så ikke tagget Orth/Arch bevidst
 ipivip XIiXmorf_stem ;
 ipi XIi_voqXmorf_stem ;
-ipitannguaq+QAR+Der/nv+NNGIT+Der/vv:ipitannguaqanngi flex-iv_nngit ;
+ipitannguaq+QAR+Der/nv+NNGIT+Der/vv:ipitannguaqanngi flex_iv_nngit ;
 iporsuup HTR_UTE_SSAQ_ssi ; ! PL 20180726
 iporsuuttorsuu@U.Num.Pl@ IV_voq ;
 ippaja IV_voq_stem ;
@@ -5337,16 +5347,16 @@ ipputtuu IV_voq_stem ;
 ippaakkaluttuinnar IV_r_stem ;
 ippaap HTR_C_TAQ_tsi ;
 ippaap XItsX ;
-ip flex-tv ; ! nyt lexicon 20180718 PL
-ip+Gram/TV+INNAR+Der/vv:iinnar flex-tv ; ! Ny 20180718
-ip+Gram/TV+INNAR+Der/vv+LIR+Der/vv:iinnaler flex-tv ; ! Ny 20180718
-ip+Gram/TV+LIR+Der/vv:iler flex-tv ; ! Ny 20180718
-ip+Gram/TV+LIR+Der/vv+TAR+Der/vv:ilersar flex-tv ; ! Ny 20180720
-ip+Gram/TV+LIR+Der/vv+TAR+Der/vv:ilertar flex-tv ; ! Ny 20180720
-ip+Gram/TV+NNGIT+Der/vv+GALUAR+Der/vv:inngikkaluar flex-tv ; ! Ny 20180720
-ip+Gram/TV+SIMA+Der/vv:issima TV-mod_V ; ! Ny 20180718
-ip+Gram/TV+SSA+Der/vv:issa TV-mod_ssa ; ! Ny 20180718
-ip+Gram/TV+TAR+Der/vv:ittar flex-tv ; ! Ny 20180718
+ip flex_tv ; ! nyt lexicon 20180718 PL
+ip+Gram/TV+INNAR+Der/vv:iinnar flex_tv ; ! Ny 20180718
+ip+Gram/TV+INNAR+Der/vv+LIR+Der/vv:iinnaler flex_tv ; ! Ny 20180718
+ip+Gram/TV+LIR+Der/vv:iler flex_tv ; ! Ny 20180718
+ip+Gram/TV+LIR+Der/vv+TAR+Der/vv:ilersar flex_tv ; ! Ny 20180720
+ip+Gram/TV+LIR+Der/vv+TAR+Der/vv:ilertar flex_tv ; ! Ny 20180720
+ip+Gram/TV+NNGIT+Der/vv+GALUAR+Der/vv:inngikkaluar flex_tv ; ! Ny 20180720
+ip+Gram/TV+SIMA+Der/vv:issima TV_mod_V ; ! Ny 20180718
+ip+Gram/TV+SSA+Der/vv:issa TV_mod_ssa ; ! Ny 20180718
+ip+Gram/TV+TAR+Der/vv:ittar flex_tv ; ! Ny 20180718
 ipuarip XIiXmorf_stem ;
 ipuerup XIuteXmorf ;
 ipuerutivip XIiXmorf_stem ;
@@ -5433,7 +5443,7 @@ isattaap XIuteXmorf ;
 iser+Gram/IV+QATE+Der/vn+SI+Der/nv+GE+Der/vv:iseqatiseri2 HTR_schwa_SAQ_nnip ; !iseqatiserimmanni piss. 20251227 OD, Allaqqitat.
 iseqqa IV_voq_stem ;
 iseqqimisaar IV_long_stem ;
-iseqqi UDEN_HTR_V_SAQ ;
+iseqqi@U.Refl.Off@ UDEN_HTR_V_SAQ ;
 iseqqiusaar IV_long_stem ;
 iseqqortu IV_voq_stem ;
 iseqqumisaar IV_long_stem ;
@@ -5443,7 +5453,7 @@ iserasuar IV_r_stem ;
 iserasuge:iserasugi2 HTR_schwa_SAQ_nnip ;
 iseratannguar IV_r_stem ;
 iser+Gram/TV+RIIR+Der/vv+SIR+Der/vv:isereerser HTR_r_GAQ_i ; ! isereerserlugit piss. 20240930 OD
-iser+Gram/IV+Gram/IV+VIK+Der/vn+GE+Der/nv+Gram/TV+Gram/Refl+Gram/IV+NIQ+Der/vn+QAR+Der/nv+Gram/IV+TUSSAA+Der/vv+Gram/IV+GUNNAIR+Der/vv:iserfigineqartussaajunnaar flex-tv_KunCont ;
+iser+Gram/IV+Gram/IV+VIK+Der/vn+GE+Der/nv+Gram/TV+Gram/Refl+Gram/IV+NIQ+Der/vn+QAR+Der/nv+Gram/IV+TUSSAA+Der/vv+Gram/IV+GUNNAIR+Der/vv:iserfigineqartussaajunnaar flex_tv_KunCont ;
 iserfikip XItsXmorf_stem ;
 iserialaar IV_long_stem ;
 iserianip XIiXmorf_stem ;
@@ -5814,6 +5824,7 @@ isulip XIiXmorf_stem ;
 isullutakip XItsXmorf_stem ;
 isulluttaar IV_long_stem ;
 isullutaar IV_long_stem ;
+isuma+GE+Der/nv+Gram/TV+TAQ+Der/vn+SSAQ+Der/nn+QAR+Der/nv+Gram/IV+NAR+Der/vv:isumagisassaqarnar IV_r_stem ; !isumagisassaqarnartoq piss. 20260720 OD, Taseralik.
 isuma+GE+Der/nv+Gram/TV+TAQ+Der/vn+SSIP+Der/nv:isumagisassip HTR_iC_TAQ_i ; !isumagisassittarlutalu piss. 20260114 OD, Allaqqitat.
 isumagissi XIi_voqXmorf_stem ;
 isumagissi+Gram/IV+GIARTUAAR+Der/vv+Gram/IV+V+Ind+3Sg+Gram/Exclm:isumagissiartuaaq K_plur ;
@@ -5825,7 +5836,9 @@ isumakip XItsXmorf_stem ;
 isumakkeer HTR_longV_GAQ_addi ;
 isumakkerfige:isumakkerfigi2 HTR_schwa_SAQ_nnip ;
 isumakker XIirXmorf_stem ;
-isumakkii+Orth/Arch+Use/-Spell:isumakkii XIi_voqXmorf_stem ; ! Imaluunniit isumakker+Gram/TV+HTR??? Ondi 20240906, isumakkiisinnaatitaasoq piss.
+!isumakkii+Orth/Arch+Use/-Spell:isumakkii XIi_voqXmorf_stem ; ! Imaluunniit isumakker+Gram/TV+HTR??? Ondi 20240906, isumakkiisinnaatitaasoq piss.
+isumakkeer+Gram/TV+HTR+Der/vv+Gram/IV+Orth/Arch+Use/-Spell+SINNAA+Der/vv+TIP+Der/vv+Gram/TV+TAQ+Der/vn+U+Der/nv+Gram/IV+V+Par+3Sg:isumakkiisinnaatitaasoq # ; !20261005 se linjen ovenfor
+isumakkeer+Gram/TV+HTR+Der/vv+Gram/IV+Orth/Arch+Use/-Spell+SINNAA+Der/vv+V+Ind+3Sg:isumakkiisinnaavoq # ;
 isumakkisser XIirXmorf_stem ;
 isumakkissiup HTR_UTE_SSAQ_ssi ;
 isumakuller XIirXmorf_stem ;
@@ -5882,7 +5895,7 @@ isumaqatigilipallanniar HTR_r_GAQ_i ;
 isumarujup IV_k_stem ;
 isumasi HTR_i_SAQ_si ;
 isumasi XIi_voqXmorf_stem ;
-isuma+SSAQ+Der/nn+SIUR+Der/vn:isumassarsior HTR_r_GAQ_i ; !isumassarsiortarlugit piss. 20260313 OD, SPK.
+isuma+SSAQ+Der/nn+SIUR+Der/nv:isumassarsior HTR_r_GAQ_i ; !isumassarsiortarlugit piss. 20260313 OD, SPK.
 isumassarsisitaa IV_voq_stem ;
 isumassarsiui XIi_voqXmorf_stem ;
 isumassor HTR_r_GAQ_i ;
@@ -6204,7 +6217,7 @@ kaapajaar IV_long_stem ;
 kaaperaar IV_long_stem ;
 kaap HTR_C_TAQ_tsi ;
 kaappatsap IV_k_stem ;
-kaap+Gram/IV+SSA+Der/vv:kaassa IV-mod_ssa ; ! NN20211026 kaassappat allami kaatissappat pinngortarami
+kaap+Gram/IV+SSA+Der/vv:kaassa IV_mod_ssa ; ! NN20211026 kaassappat allami kaatissappat pinngortarami
 kaap XIuteXmorf ;
 kaaqqip HTR_C_TAQ_i ;
 kaaqquar HTR_r_GAQ_i ;
@@ -6296,6 +6309,7 @@ kajorujuttuinnaa IV_voq_stem ;
 kajorutsikkaluttuinnar IV_r_stem ;
 kajorutsip XIitX_stem ;
 kajoraammer XIirXmorf_stem ;
+kajuala IV_voq_stem ; !kajualasut piss. 20260722 OD, Taseralik.
 kajualaar IV_long_stem ;
 kajuar IV_r_stem ;
 kajujuummisip HTR_C_TAQ_tsi ;
@@ -6730,7 +6744,7 @@ kapuusersuup HTR_UTE_SSAQ_ssi ;
 kapuuser XIirXmorf_stem ;
 kapuusiup HTR_UTE_SSAQ_ssi ;
 karakter+OLang/DAN+Err/Sub+GE+Der/nv+Err/Sub:karakteererii2 HTR_schwa_SAQ_nnip ; ! 20211205
-kar+Use/Hybrid:kar IV_r ;
+!kar+Use/Hybrid:kar IV_r ;
 karater IV_r_stem ;
 karnala IV_voq_stem ;
 karnalatseri XIi_voqXmorf_stem ;
@@ -6821,7 +6835,7 @@ katissamarrap@U.Num.Pl@ XIuteXmorf ;
 katissamaar IV_long_stem ;
 katissutige:katissutigi2 HTR_schwa_SAQ_nnip ;
 katiter HTR_longV_GAQ_addi ;
-katiter+Gram/TV+HTR+Der/vv+Err/Sub:katitera flex-iv_ledsagemaade ;
+katiter+Gram/TV+HTR+Der/vv+Gram/IV+Err/Sub:katiteri2 Cont_itr ; !flex_iv_ledsagemaade
 katitip HTR_C_TAQ_tsi ;
 katitsillaqqip XIiXmorf_stem ;
 katitaa IV_voq_stem ;
@@ -7449,7 +7463,7 @@ kinitsip HTR_C_TAQ_tsi ;
 kini HTR_i_SAQ_si ;
 kinitaarup XIuteXmorf ;
 kinnallaa IV_voq_stem ;
-kinneqqiiminngi@U.Num.Pl@ flex-iv_nngit ;
+kinneqqiiminngi@U.Num.Pl@ flex_iv_nngit ;
 kinnertatannguerup XIuteXmorf ;
 kinner XIirXmorf_stem ;
 kinnganeq+SIUR+Der/nv:kinnganersior HTR_r_GAQ_i ; 
@@ -7481,7 +7495,7 @@ kipilerfige:kipilerfigi2 HTR_schwa_SAQ_nnip ;
 kipiler XIirXmorf_stem ;
 kipiluttor+Err/Sub:kipiluttor IV_r_stem ; ! PL20221218 skulle måske være Orth/Arch??
 kipiluttu IV_voq_stem ;
-kipiluttu+Gram/IV+NAR+Der/vv+SI+Der/vv:kipiluttunarsi IV_voq2 ; ! PL20221218 genaktiveret Judithes udkommentering
+kipiluttu+Gram/IV+NAR+Der/vv+SI+Der/vv:kipiluttunarsi IV_voq ; ! PL20221218 genaktiveret Judithes udkommentering
 kipiluttussutige:kipiluttussutigi2 HTR_schwa_SAQ_nnip ;
 kipiluttuutige:kipiluttuutigi2 HTR_schwa_SAQ_nnip ;
 kipinar IV_r_stem ;
@@ -7668,7 +7682,6 @@ kissaammersip HTR_C_TAQ_tsi ;
 kissaammersoor IV_long_stem ;
 kissaammer XIirXmorf_stem ;
 kissaammia IV_voq_stem ;
-kissaap HTR_UTE_SSAQ_ssi ;
 kissaap HTR_UTE_SSAQ_ssi ;
 kissaaqqip XIiXmorf_stem ;
 kissaateqarfige:kissaateqarfigi2 HTR_schwa_SAQ_nnip ;
@@ -7996,11 +8009,11 @@ kuppilersip XIiXmorf_stem ;
 kuppiler XIirXmorf_stem ;
 kursuser XIirXmorf_stem ;
 kusage:kusagi2 HTR_schwa_SAQ_nnip ;
-kusagiinngit:kusagiinngi IV-mod_nngit ;
+kusagiinngit:kusagiinngi IV_mod_nngit ;
 kusakkeer HTR_longi_GAQ_nnip ;
 kusakkeer XIirXmorf_stem ;
 kusakkiivip TV ;
-kusakkisaanngi flex-iv_nngit ;
+kusakkisaanngi flex_iv_nngit ;
 kusanaffaarip XIiXmorf_stem ;
 kusanar IV_r_stem ;
 kusanarsar IV_r_stem ;
@@ -8227,7 +8240,7 @@ maanaannar IV_r_stem ;
 maanaannartip HTR_C_TAQ_tsi ;
 maap+Orth/Arch+Use/-Spell:maap XItsXmorf_stem ; ! maatsoq = blødagtig
 maap+Orth/Arch+Use/-Spell:maap XIuteXmorf ; ! maattoq = fanger på lurefanst
-maaqanngi flex-iv_nngit ;
+maaqanngi flex_iv_nngit ;
 maaqaasige:maaqaasigi2 HTR_schwa_SAQ_nnip ;
 maar IV_long_stem ;
 maare:maari2 HTR_schwa_SAQ_nnip ;
@@ -8236,7 +8249,7 @@ maasoor IV_long_stem ;
 maassakip XItsXmorf_stem ;
 maassattu IV_voq_stem ;
 maasunnar IV_r_stem ;
-maatsoq IVschwa;
+maatsoq IVschwa ;
 maattu IV_voq_stem ;
 maattunersaa IV_voq_stem ;
 maattusaar IV_long_stem ;
@@ -8285,7 +8298,7 @@ majuussor@U.ObjNum.Pl@ HTR_r_GAQ_i ;
 majuaa@U.Num.Pl@ IV_voq ;
 majuaatip HTR_C_TAQ_tsi ;
 makeqqip XIiXmorf_stem ;
-make+OLang/ENG:maker flex_tv2_inflections ; !HTR_longV_GAQ_addi vores interne 'make'
+make+OLang/ENG:maker transitive_inflections ; !flex_tv2_inflections !HTR_longV_GAQ_addi vores interne 'make'
 makiala HTR_V_SAQ_nnip  ;
 makiala IV_voq_stem ;
 makialip XIiXmorf_stem ;
@@ -8492,7 +8505,7 @@ mamarsisoortip HTR_C_TAQ_tsi ;
 mamarsi XIi_voqXmorf_stem ;
 mamarsaatige:mamarsaatigi2 HTR_schwa_SAQ_nnip ;
 mamartugup IV_k_stem ;
-mamar+Gram/IV+SI+Der/vv+Orth/Arch+Use/-Spell:mamasi IV_voq2 ; ! mamasigaluaannartunit
+mamar+Gram/IV+SI+Der/vv+Orth/Arch+Use/-Spell:mamasi IV_voq ; ! mamasigaluaannartunit
 mamerartaar IV_long_stem ;
 mamiage:mamiagi2 HTR_schwa_SAQ_nnip ;
 mamia IV_voq_stem ;
@@ -8625,7 +8638,7 @@ manngertorner XIirXmorf_stem ;
 manngertorniiar HTR_r_GAQ_i ;
 manngertorniiaa IV_voq_stem ;
 mannger XIirXmorf_stem ; ! ingerlariaqqiffia allanngortippara manngersumut pilersissinnaaqqullungu 20241210 OD
-mannger+Gram/IV+TIP+Der/vv+Gram/Refl+SIMA+Der/vv:manngertisima IV-mod_V ; !20250506 uden +Orth/Arch, så den kan genereres til Katersat
+mannger+Gram/IV+TIP+Der/vv+Gram/Refl+SIMA+Der/vv:manngertisima IV_mod_V ; !20250506 uden +Orth/Arch, så den kan genereres til Katersat
 manngalup IV_k_stem ;
 manngaalup IV_k_stem ;
 manngoqqup@U.TruncTip.On@ HTR_UTE_SSAQ_ssi ;
@@ -9034,7 +9047,7 @@ mersullaqqissuu IV_voq_stem ;
 mersuulluar UDEN_HTR_r_GAQ ;
 mersuup HTR_UTE_SSAQ_ssi ;
 miaggoor IV_long_stem ;
-miaggoortaannar IV_r_stem ;
+!miaggoortaannar IV_r_stem ;
 mianerinnip XIiXmorf_stem ;
 mianernar IV_r_stem ;
 mianernar+Gram/IV+GE+Der/vv:mianernari2 HTR_schwa_SAQ_nnip ;
@@ -9299,8 +9312,9 @@ misigissaa IV_voq ;
 misigittar IV_r_stem ;
 misigittar+Gram/IV+IT+Der/vv:misigittaap XItsXmorf_stem ;
 misige+Gram/TV+TSAP+Der/vv+UTE+Der/vv:misigitsaap XIuteXmorf ; !misigitsaannerulerlunga piss. 20260105 OD, Allaqqitat.
-misige:misigi2 HTR_schwa_SAQ_nnip ;
-misige+Gram/TV+SIMA+Der/vv+Gram/IV+SIMA+Der/vv:misigisimasima IV-mod_V ;
+misige:misigi2 HTR_schwa_SAQ_nnip ; !PL20260811 agentativ kan ikke behandles i transitivt lex så fjernet Gram/HV
+misige:misig IVschwa_agentiv ; !PL20260811 nyt lexicon
+misige+Gram/TV+SIMA+Der/vv+Gram/IV+SIMA+Der/vv:misigisimasima IV_mod_V ;
 misige+Gram/TV+TAQ+Der/vn+TU+Der/nv+Gram/IV+SI+Der/vv:misigisartusi XIi_voqXmorf ;
 misikkarip XIiXmorf_stem ;
 misikkeer HTR_longi_GAQ_nnip ;
@@ -9568,7 +9582,7 @@ naalagiakittar IV_r_stem ;
 naalagiar IV_r_stem ;
 naalagiarrap@U.Num.Pl@ XIuteXmorf ;
 naalagiarsii XIi_voqXmorf_stem ;
-naalagiartip HTR_C_TAQ_tsi ;
+!naalagiartip HTR_C_TAQ_tsi ;
 naalagiartaannar IV_r_stem ;
 naalagissap@U.Num.Pl@ XIuteXmorf ;
 naalagissattorpassuu@U.Num.Pl@ IV_voq ;
@@ -9609,6 +9623,7 @@ naalannaaser HTR_r_GAQ_i ;
 naalannaatige:naalannaatigi2 HTR_schwa_SAQ_nnip ;
 naalap HTR_C_TAQ_tsi ;
 naalap IV_k_stem ;
+naalap+NNGIT+Der/vv:naalanngip XItsXmorf_stem ; !20261021 sat ind for at bypasse, at negationen normalt ikke har de almindelige Ind -nngippoq
 naalaqqissaar IV_long_stem ;
 naalaqqutoorsuu IV_voq_stem ;
 naalaqqutuu IV_voq_stem ;
@@ -9662,7 +9677,7 @@ naallorsui XIi_voqXmorf_stem ;
 naalluma@U.Num.Pl@+Orth/Arch+Use/-Spell:naalluma@U.Num.Pl@ HTR_V_SAQ_nnip  ;
 naalluma IV_voq_stem ;
 naallumasorsuu IV_voq_stem ;
-naalluma+Gram/IV+SSA+Der/vv+Gram/TV:naallumassa TV-mod_ssa ;
+naalluma+Gram/IV+SSA+Der/vv+Gram/TV:naallumassa TV_mod_ssa ;
 naallup+Gram/-schwa:naallup IV_k_stem ;
 naallup+Gram/schwa:naallup XIuteXmorf ;
 naallup HTR_UTE_SSAQ_ssi ; ! naallukkamikku
@@ -9705,7 +9720,7 @@ naameer+TUR+Der/vv:naameertor UDEN_HTR_r_GAQ ;
 naammage+Gram/TV+HTR+Der/vv+Gram/IV+SIMAAR+Der/vv:naammaginnisimaar IV_long_stem ;
 naammagisimaare:naammagisimaari2 HTR_schwa_SAQ_nnip ;
 naammagisaa IV_voq_stem ;
-naammage+SIMAAR+Der/vv+NNGIT+Der/vv:naammagisimaanngi IV-mod_nngit ;
+naammage+SIMAAR+Der/vv+NNGIT+Der/vv:naammagisimaanngi IV_mod_nngit ;
 naammagittar IV_r_stem ;
 naammagittaallior IV_r_stem ;
 naammagittaalliortar IV_r_stem ;
@@ -10005,7 +10020,7 @@ nakkaja IV_voq_stem ;
 nakkajasup IV_k_stem ;
 nakkakattar IV_r_stem ;
 nakkakattartip HTR_C_TAQ_tsi ;
-nakkar+Gram/IV+KAA+Der/vv:nakkakaa IV_voq2 ;
+nakkar+Gram/IV+KAA+Der/vv:nakkakaa IV_voq ;
 nakkala IV_voq_stem ;
 nakkalatser HTR_longV_GAQ_addi ;
 nakkalatseruser XIirXmorf_stem ;
@@ -10273,7 +10288,7 @@ nalugasuge:nalugasugi2 HTR_schwa_SAQ_nnip ;
 nalu HTR_V_SAQ_si ;
 nalu+Gram/TV+NNGIT+Der/vv+HTR+Der/vv:nalunnginnip IV_k ; ! PL20230807
 nalu IV_voq_stem ;
-nalu+VIP+Der/vv+Orth/Youth:naluuip TV-mod_iC ;
+nalu+VIP+Der/vv+Orth/Youth:naluuip TV_mod_iC ;
 nalujunnaarsip HTR_C_TAQ_tsi ;
 nalujunnaarutige:nalujunnaarutigi2 HTR_schwa_SAQ_nnip ;
 nalukkiar IV_r_stem ;
@@ -10318,7 +10333,7 @@ nalunaarsip HTR_C_TAQ_tsi ;
 nalunaarsor HTR_r_GAQ_i ;
 nalunaarsor+Gram/TV+SIMA+Der/vv+Gram/Pass:nalunaarsorsima IV_voq ; ! PL20210201 jf. også allassima
 nalunaarup HTR_UTE_SSAQ_ssi ;
-nalunatannguaq+QAR+Der/nv+NNGIT+Der/vv:nalunatannguaqanngi flex-iv_nngit ;
+nalunatannguaq+QAR+Der/nv+NNGIT+Der/vv:nalunatannguaqanngi flex_iv_nngit ;
 nalup HTR_C_TAQ_si ;
 nalup IV_k_stem ;
 nalusoor IV_long_stem ;
@@ -10395,7 +10410,7 @@ nanerli HTR_i_SAQ_si ;
 nanerlivallaar IV_long_stem ;
 nanerli XIi_voqXmorf_stem ;
 !nanertip XIitX_stem ;
-naner+Gram/IV+TIP+Der/vv+Gram/Refl+SIMA+Der/vv:nanertisima IV-mod_V ; !20250506 uden +Orth/Arch, så den kan genereres til Katersat
+naner+Gram/IV+TIP+Der/vv+Gram/Refl+SIMA+Der/vv:nanertisima IV_mod_V ; !20250506 uden +Orth/Arch, så den kan genereres til Katersat
 nanertor HTR_r_GAQ_i ;
 nanertugaa IV_voq_stem ;
 nanertuup XIuteXmorf ;
@@ -10435,7 +10450,7 @@ nangertaar IV_long_stem ;
 nangiajuip XItsXmorf_stem ;
 nangialer XIirXmorf_stem ;
 nangiar IV_r_stem ;
-nangiare:nangiar HTR_schwa_SAQ_nnip;
+nangiare:nangiar HTR_schwa_SAQ_nnip ;
 nangiarrap@U.Num.Pl@ XIuteXmorf ;
 nangiarrattorsuu@U.Num.Pl@ IV_voq ;
 nangiartaannar IV_r_stem ;
@@ -10500,7 +10515,7 @@ nannip XIiXmorf_stem ;
 nannitseqqissar IV_r_stem ;
 nannuma IV_voq ;
 nannup IV_k_stem ;
-nannup+Gram/IV+NIAR+Der/vv+Gram/IV+VIK+Der/vn+SSAQQIP+Der/nv+Gram/IV+GE+Der/vv+TAR+Der/vv:nannunniarfissaqqigisar flex-tv ;
+nannup+Gram/IV+NIAR+Der/vv+Gram/IV+VIK+Der/vn+SSAQQIP+Der/nv+Gram/IV+GE+Der/vv+TAR+Der/vv:nannunniarfissaqqigisar flex_tv ;
 nannaamisaar IV_long_stem ;
 nannaar IV_long_stem ;
 nanorluar IV_r_stem ;
@@ -10825,7 +10840,7 @@ nassuersip HTR_C_TAQ_tsi ;
 nassuerutige:nassuerutigi2 HTR_schwa_SAQ_nnip ;
 nassuer+Gram/HV:nassuer XIirXmorf2 ;
 nassuiar@U.iar.OFF@ HTR_r_GAQ_i ;
-nassuiar+Gram/TV+HTR+Der/vv+UTIGE+Der/vv+Gram/IV:nassuiaajutig flex-iv_schwa ; ! nassuiaajutigaluni 20200825 NN
+nassuiar+Gram/TV+HTR+Der/vv+UTIGE+Der/vv+Gram/IV:nassuiaajutig flex_iv_schwa ; ! nassuiaajutigaluni 20200825 NN
 nassuiar+Gram/TV+UTE+Der/vv+Gram/Db:nassuiaap HTR_UTE_SSAQ_ssi ;
 nassuiar+Gram/TV+UTE+Der/vn+SSAQ+Der/nn+SI+Der/nv:nassuiaatissarsi HTR_i_SAQ_si ;
 nassuip XItsXmorf_stem ;
@@ -10837,7 +10852,7 @@ nassummigar HTR_r_GAQ_i ;
 nassummigaa IV_voq_stem ;
 nassummip HTR_iC_TAQ_i ;
 nassummissaa IV_voq_stem ;
-nasummip+SAR+Der/vv+UTE+Der/vv@U.Num.Pl@:nassummissaap@U.Num.Pl@ IV-mod_ute ;
+nasummip+SAR+Der/vv+UTE+Der/vv@U.Num.Pl@:nassummissaap@U.Num.Pl@ IV_mod_ute ;
 nassutannguerup XIuteXmorf ;
 nassuu IV_voq_stem ;
 nassuusaa IV_voq_stem ;
@@ -10863,6 +10878,7 @@ nataqquartortip XIitX_stem ;
 nataqquinnaa IV_voq_stem ;
 nataaq+LIR+Der/nv:natasser HTR_ir_GAQ_i ;
 nataaq+LIRSUR+Der/nv:natassersor HTR_r_GAQ_i ;
+nataarnama IV_voq ; !Nataarnamasorsuanngoreersimasut piss. 20260718 OD, Taseralik.
 nataarnaq+IR+Der/nv:nataarnaar XIirXmorf ;
 nataaq+LIR+Der/vv+Gram/TV+UTE+Der/vv+Gram/Db:natassiup HTR_UTE_SSAQ_ssi ;
 naterip XIiXmorf_stem ;
@@ -11003,7 +11019,7 @@ neqaasi XIi_voqXmorf_stem ;
 neqaasor IV_r_stem ;
 neqaatige:neqaatigi2 HTR_schwa_SAQ_nnip ;
 neqaataarup XIuteXmorf ;
-nereqanngi flex-iv_nngit ;
+nereqanngi flex_iv_nngit ;
 nerersuar@U.Num.Pl@ IV_r_stem ;
 nererulup IV_k_stem ;
 nerfajartor IV_r_stem ;
@@ -11018,7 +11034,7 @@ nerfalaannar IV_r_stem ;
 nerfup HTR_C_TAQ_tsi ;
 neria IV_voq_stem ;
 neriartoqqussap IV_k_stem ;
-neri+Gram/IV+GIARTUR+Der/vv+KAR+Der/vv+A+Der/vv@U.Num.Pl@:neriartukaa@U.Num.Pl@ IV_voq2 ;
+neri+Gram/IV+GIARTUR+Der/vv+KAR+Der/vv+A+Der/vv@U.Num.Pl@:neriartukaa@U.Num.Pl@ IV_voq ;
 nerigasuar IV_r_stem ;
 neriguge:nerigugi2 HTR_schwa_SAQ_nnip ;
 nerigup IV_k_stem ;
@@ -11040,7 +11056,6 @@ nerinialup IV_k_stem ;
 neri+Gram/HV+NIAR+Der/vv+Gram/IV+VIK+Der/vn+SSAQ+Der/nn+SIUR+Der/nv:neriniarfissarsior HTR_r_GAQ_i ;
 nerinikip XItsXmorf_stem ;
 nerinnajaqi XIi_voqXmorf_stem ;
-nerinnap+Gram/IV+KULLAK+Der/vn:nerinnakullak Z2-Zmorf ;
 nerinnakulup IV_k_stem ;
 nerinnap XItX ;
 nerinnar IV_r_stem ;
@@ -11326,9 +11341,9 @@ nikeqqusaap@U.Num.Pl@ XIuteXmorf ;
 nikerar IV_r_stem ;
 nikiimi XIi_voqXmorf_stem ;
 nikinga IV_voq_stem ;
-nikingalaar IV_long_stem ;
-nikingasoor IV_long_stem ;
-nikingavip XIiXmorf_stem ;
+!nikingalaar IV_long_stem ;
+!nikingasoor IV_long_stem ;
+!nikingavip XIiXmorf_stem ;
 nikip HTR_C_TAQ_tsi ;
 nikip XIiXmorf_stem ;
 nikisar IV_r_stem ;
@@ -12194,7 +12209,7 @@ nunguussaatip XIitX_stem ;
 nunguutsisoor IV_long_stem ;
 nunguutsi XIi_voqXmorf_stem ;
 nuniagiar IV_r_stem ;
-nuniagiar+Gram/IV+KULLAP+Der/vv+T(S)IP++Der/vv:nuniagiakullatsip XIitX ; !nuniagiakullatsippoq piss. 20250917 OD, Taseraq Pingajuallu.
+nuniagiar+Gram/IV+KULLAP+Der/vv+T(S)IP+Der/vv:nuniagiakullatsip XIitX ; !nuniagiakullatsippoq piss. 20250917 OD, Taseraq Pingajuallu.
 !nuniagiassamaar IV_long_stem ;
 nuniakkusup IV_k_stem ;
 nuniap HTR_UTE_SSAQ_ssi ;
@@ -12209,6 +12224,7 @@ nuniaasior IV_r_stem ;
 nunngarusser XIirXmorf_stem ;
 nunngersip HTR_C_TAQ_tsi ;
 nunnger XIirXmorf_stem ;
+nunnguissaarup XIuteXmorf ;
 nunngutaar HTR_longV_GAQ_addi ;
 nunngutaarsi XIi_voqXmorf_stem ;
 nunngaalup IV_k_stem ;
@@ -12336,7 +12352,7 @@ nuup+SUR+Der/vv:nuussor HTR_r_GAQ_i ; ! 10062020 panie
 nuussup HTR_UTE_SSAQ_ssi ;
 nuutersor IV_r_stem ;
 nuutilior IV_r_stem ;
-nuutilior UDEN_HTR_r_GAQ;
+nuutilior UDEN_HTR_r_GAQ ;
 nuutip HTR_C_TAQ_tsi ;
 nuutsip HTR_C_TAQ_tsi ;
 nuutaarup XIuteXmorf ;
@@ -12411,7 +12427,7 @@ oqallatsiartar IV_r_stem ;
 oqallattaaler XIirXmorf_stem ;
 oqallattaar IV_long_stem ;
 oqallippallaar@U.Num.Pl@ HTR_longV_GAQ_addi ;
-oqallip@U.Num.Pl@ XIi_uteXmorf ;
+oqallip XIi_uteXmorf ;
 oqallit+GE+Der/nv+Err/Sub:oqalliseri2 HTR_schwa_SAQ_nnip ; ! oqalliserinngilaat piss. 20240916 OD
 oqallissaari XIi_voqXmorf_stem ;
 oqallittorsuu@U.Num.Pl@ IV_voq ;
@@ -12537,7 +12553,7 @@ oqarnikkumatu IV_voq_stem ;
 oqarnip XIiXmorf_stem ;
 oqarniaarsup IV_k_stem ;
 oqarsii HTR_i_SAQ_si ;
-oqarsinnar gallar-iv ;
+oqarsinnar gallar_iv ;
 oqarsorfige:oqarsorfigi2 HTR_schwa_SAQ_nnip ;
 oqarsor IV_r_stem ;
 oqarsaar HTR_longV_GAQ_addi ;
@@ -12546,14 +12562,15 @@ oqarusernerinnaa IV_voq_stem ;
 oqaruser XIirXmorf_stem ;
 oqarusiutige:oqarusiutigi2 HTR_schwa_SAQ_nnip ;
 oqarusiutaa IV_voq_stem ;
-oqaraanngi flex-iv_nngit ;
+oqaraanngi flex_iv_nngit ;
 oqasisar IV_r_stem ;
 oqasisartaannar IV_r_stem ;
 oqassarlerser HTR_r_GAQ_i ;
 oqassarler XIirXmorf_stem ;
 oqassarliup HTR_UTE_SSAQ_ssi ;
+oqassarlup IV_k_stem ; !oqassarluttuinnaavoq piss. 20260723 OD, Taseralik.
 oqassatannguerup XIuteXmorf ;
-oqassaanngi flex-iv_nngit ;
+oqassaanngi flex_iv_nngit ;
 oqatsiaatige:oqatsiaatigi2 HTR_schwa_SAQ_nnip ;
 oqersar IV_r_stem ;
 oqiginaar HTR_longV_GAQ_addi ;
@@ -13018,6 +13035,7 @@ paasi XIi_voqXmorf_stem ; ! kun til brug for SPROG-tut paasi-. Alt andet slettes
 paasi HTR_i_SAQ_nnip ;
 paasileratallar HTR_r_GAQ_si ;
 paasiluuser UDEN_HTR_r_GAQ ;
+!paasi+Gram/TV+NIAR+Der/vv+Gram/Refl+TUQ+Der/vn+RUJUK+Der/nn+SUAQ+Der/nn+U+Der/nv:paasiniartorujussuu TV_vaa ;!paasiniartorujussuullugit piss. 20260714 OD, Taseralik. FINITO.
 paasinerlui XIi_voqXmorf_stem ;
 paasinerlup HTR_C_TAQ_tsi ;
 paasiniaqqissaar UDEN_HTR_r_GAQ ;
@@ -13561,6 +13579,7 @@ pequliatsip HTR_C_TAQ_tsi ;
 pequsap IV_k_stem ;
 pequsar IV_r_stem ;
 pequsior IV_r_stem ;
+pequut+SI+Der/nv:pequusi XIi_voqXmorf_stem ; !pequusisarami piss. 20260721 OD, Taseralik.
 pequusior IV_r_stem ;
 !perajup IV_k_stem ; !perajuk piss. 20260203 OD, Kulunnguaq.
 perasaar IV_long_stem ;
@@ -13741,6 +13760,7 @@ perullulior IV_r_stem ;
 perulup IV_k_stem ;
 peruluutige:peruluutigi2 HTR_schwa_SAQ_nnip ;
 perusar IV_r_stem ;
+perusartuu TV_vaa ; !perusartuugamiuk piss. 20260721 OD, Taseralik.
 perusi XIi_voqXmorf_stem ;
 perusoqar IV_r_stem ;
 perusuersar IV_r_stem ;
@@ -13756,7 +13776,7 @@ peruugaa IV_voq_stem ;
 peruu IV_voq_stem ;
 peruui XIi_voqXmorf_stem ;
 peruusar IV_r_stem ;
-pi+Gram/IV+QE+Der/vv:pe^Tq IV-mod_qe ; !  Fari aallaavigalugu
+pi+Gram/IV+QE+Der/vv:pe^Tq IV_mod_qe ; !  Fari aallaavigalugu
 pianersaa IV_voq_stem ;
 piaqqior IV_r_stem ;
 piaqqeri XIi_voqXmorf_stem ;
@@ -13789,6 +13809,7 @@ piggap HTR_UTE_SSAQ_ssi ; ! Nyt lexicon PL 20180413
 piggartuallaar IV_long_stem ;
 piggartu IV_voq_stem ;
 piggartunersaa IV_voq_stem ;
+piggasior IV_r_stem ; !piggasiorlutik piss. 20260723 OD, Taseralik.
 piggatige:piggatigi2 HTR_schwa_SAQ_nnip ;
 pi+Gram/IV+GI+Der/vv:pigi XIgujoqX ;
 pi+GIIP@U.Num.Pl@+Der/nv:pigiip@U.Num.Pl@ XIiXmorf ;
@@ -13864,6 +13885,7 @@ pikataap HTR_UTE_SSAQ_ssi ;
 pikataassi XIi_voqXmorf_stem ;
 pikataavallaar IV_long_stem ;
 pikeriar IV_r_stem ;
+pikersar IV_r_stem ; !pikersalerlutik piss. 20260713 OD, Taseralik.
 pikialaar IV_long_stem ;
 pikiala IV_voq_stem ;
 pikiar IV_r_stem ;
@@ -14114,7 +14136,7 @@ pillukar IV_r_stem ;
 pillukar HTR_r_GAQ_i ;
 pillukaaffige:pillukaaffigi2 HTR_schwa_SAQ_nnip ;
 pillukaa HTR_V_SAQ_nnip  ;
-pillukar+Gram/IV+A+Der/vv@U.Num.Pl@:pillukaa@U.Num.Pl@ IV_voq2 ;
+pillukar+Gram/IV+A+Der/vv@U.Num.Pl@:pillukaa@U.Num.Pl@ IV_voq ;
 pillukaassi HTR_i_SAQ_si ;
 pillup HTR_UTE_SSAQ_ssi ;
 pillup IV_k_stem ;
@@ -14128,7 +14150,7 @@ pilluaatsuiviu IV_voq_stem ;
 pilluaatsuu IV_voq_stem ;
 pilluaataa IV_voq_stem ;
 pi+LLAATAA+Adv:pillaataa K ;
-pi+Gram/TV+LLUAR+Der/vv:pilluar TV-mod_r ; 
+pi+Gram/TV+LLUAR+Der/vv:pilluar TV_mod_r ; 
 pillaataa IV_voq_stem ;
 piloor HTR_longV_GAQ_i ;
 piloqutser HTR_r_GAQ_i ;
@@ -14188,7 +14210,7 @@ pinattorlup IV_k_stem ;
 pi+NAVIIR+Der/vv+Gram/IV:pinaveer XIirXmorf_stem ;
 pi+NAVIIRSAAR+Der/vv+Gram/IV:pinaveersaar IV_long_stem ;
 pi+NAVIIRSAAR+Der/vv+Gram/TV:pinaveersaar HTR_longV_GAQ_addi ;
-pi+Gram/TV+NAVIAR+Der/vv+NNGIT+Der/vv:pinavianngi flex-tv_nngit ; !pinavianngilassi piss. 20260307 OD, Kulunnguaq.
+pi+Gram/TV+NAVIAR+Der/vv+NNGIT+Der/vv:pinavianngi flex_tv_nngit ; !pinavianngilassi piss. 20260307 OD, Kulunnguaq.
 pinaviar IV_r_stem ;
 pineer HTR_longi_GAQ_nnip ;
 pineerup HTR_UTE_SSAQ_ssi ;
@@ -14291,6 +14313,7 @@ piniartiu IV_voq_stem ;
 piniartaa IV_voq_stem ;
 piniataar IV_long_stem ;
 pinikkaluttuinnar IV_r_stem ;
+pi+Gram/TV+NIKUU+Der/vv:pinikuu TV_vaa ;
 piniler HTR_r_GAQ_i ;
 pinissarsi XIi_voqXmorf_stem ;
 pinissartar IV_r_stem ;
@@ -14332,17 +14355,17 @@ pinner XIirXmorf_stem ;
 pinngannap IV_k_stem ;
 pinngarsor IV_r_stem ;
 pinngisip HTR_C_TAQ_tsi ;
-pi+Gram/IV+NNGISAANNAR+Der/vv+SIMA+Der/vv:pinngisaannarsima flex-iv_voq ;
+pi+Gram/IV+NNGISAANNAR+Der/vv+SIMA+Der/vv:pinngisaannarsima flex_iv_voq ;
 pinngisaap+Gram/-schwa:pinngisaap XItsXmorf_stem ;
 pinngisaap+Gram/schwa:pinngisaap XIuteXmorf ;
-pi+Gram/IV+NNGIT+Der/vv+GALLAR+Der/vv:pinngikkallar flex-iv ;
-pi+Gram/IV+NNGIT+Der/vv+GALUAR+Der/vv:pinngikkaluar flex-iv ;
+pi+Gram/IV+NNGIT+Der/vv+GALLAR+Der/vv:pinngikkallar flex_iv ;
+pi+Gram/IV+NNGIT+Der/vv+GALUAR+Der/vv:pinngikkaluar flex_iv ;
 pinngitsoor HTR_r_GAQ_i ;
 pinngitsoor IV_long_stem ;
 pinngitsaali HTR_V_SAQ_i ;
-pi+Gram/IV+NNGIT+Der/vv:pinngi IV-mod_nngit ; !pinngilluinnartugut piss. 20251104 OD, Taseraq Pingajuallu.
+pi+Gram/IV+NNGIT+Der/vv:pinngi IV_mod_nngit ; !pinngilluinnartugut piss. 20251104 OD, Taseraq Pingajuallu.
 pi+Gram/TV+NNGIT+Der/vv:pinngi nngisaq ;
-pi+Gram/TV+NNGIT+Der/vv+GALUAR+Der/vv:pinngikkaluar flex-tv ;
+pi+Gram/TV+NNGIT+Der/vv+GALUAR+Der/vv:pinngikkaluar flex_tv ;
 pinngorfige:pinngorfigi2 HTR_schwa_SAQ_nnip ;
 pinngor IV_r_stem ;
 pinngorsarfige:pinngorsarfigi2 HTR_schwa_SAQ_nnip ;
@@ -14405,8 +14428,8 @@ piortor IV_r_stem ;
 pipallap HTR_C_TAQ_tsi ;
 pipallap IV_k_stem ;
 pi+Gram/IV+PALLAP+Der/vv:perpallap IV_k_stem ;
-pi+Gram/IV:pi pi_flex-iv_voq ;
-pi+Gram/TV:pi pi_flex-tv_vaa ;
+@P.vowelstem.ON@pi+Gram/IV:@P.vowelstem.ON@pi pi_flex_iv_voq ;
+@P.vowelstem.ON@pi+Gram/TV:@P.vowelstem.ON@pi pi_flex_tv_vaa ;
 pipip UDEN_HTR_k_TAQ ;
 pipip XIiXmorf_stem ;
 pipiter UDEN_HTR_r_GAQ ; ! HTR ikke dokumenteret
@@ -14432,7 +14455,7 @@ pisarialissuu IV_voq_stem ;
 pisariaqage:pisariaqagi2 HTR_schwa_SAQ_nnip ;
 pi+Gram/IV+TARIAQAR+Der/vv:pisariaqar IV_r_stem ;
 pi+Gram/TV+TARIAQAR+Der/vv:pisariaqar UDEN_HTR_r_GAQ ;
-pi+Gram/TV+TASSAA+Der/vv+GUNNAIR+Der/vv:pisassaajunnaar flex-tv_KunCont ; ! PL20210424 nyt morfem og nyt lexicon
+pi+Gram/TV+TASSAA+Der/vv+GUNNAIR+Der/vv:pisassaajunnaar flex_tv_KunCont ; ! PL20210424 nyt morfem og nyt lexicon
 pisariaqartitsiuar IV_r_stem ;
 pisariartu IV_voq_stem ;
 pisariilli XIi_voqXmorf_stem ;
@@ -14535,7 +14558,7 @@ pissamaar IV_long_stem ;
 pissamaarnertu IV_voq_stem ;
 pissamaartip HTR_C_TAQ_tsi ;
 pissamaarutige:pissamaarutigi2 HTR_schwa_SAQ_nnip ;
-pi+Gram/IV+SSAMAAR+Der/vv:pissamaar flex-iv ;
+pi+Gram/IV+SSAMAAR+Der/vv:pissamaar flex_iv ;
 pissamaaser XIirXmorf_stem ;
 pissamaatige:pissamaatigi2 HTR_schwa_SAQ_nnip ;
 pissanga IV_voq_stem ; ! pissanganaq
@@ -14552,6 +14575,7 @@ pissap HTR_C_TAQ_i ; ! rettet fra tsi
 pissap IV_k_stem ;
 pissaqqaar IV_long_stem ;
 pissaqaatige:pissaqaatigi2 HTR_schwa_SAQ_nnip ;
+pissaq+QAR+Der/nv+Gram/IV+NAR+Der/vv:pissaqarnar IV_r_stem ; !pissaqarnartoq piss. 20260722 OD, Taseralik.
 pissarip XIiXmorf_stem ;
 pissarissuu IV_voq_stem ;
 pissarissaar IV_long_stem ;
@@ -14571,12 +14595,12 @@ pissatsip HTR_C_TAQ_tsi ;
 pissatsip XIitX_stem ;
 pissatsissutige:pissatsissutigi2 HTR_schwa_SAQ_nnip ;
 pissatsitaa IV_voq_stem ;
-pi+Gram/IV+SSA+Der/vv:pissa IV-mod_ssa ;
-pi+Gram/TV+SSA+Der/vv:pissa TV-mod_ssa ;
-pi+Gram/TV+SSA+Der/vv+GALUAR+Der/vv:pissagaluar flex-tv ; !pissagaluaramiuk piss. 20260409 OD, Taseralik.
+pi+Gram/IV+SSA+Der/vv:pissa IV_mod_ssa ;
+pi+Gram/TV+SSA+Der/vv:pissa TV_mod_ssa ;
+pi+Gram/TV+SSA+Der/vv+GALUAR+Der/vv:pissagaluar flex_tv ; !pissagaluaramiuk piss. 20260409 OD, Taseralik.
 pi+Gram/TV+SSA+Der/vv+NGA+Der/vv:pissanga UDEN_HTR_V_SAQ ; !  pissangalluinnarpaa pissutigalugu
-pi+Gram/IV+SSA+Der/vv+NNGIT+Der/vv:pissanngi IV-mod_nngit ;
-pi+Gram/TV+SSA+Der/vv+NNGIT+Der/vv:pissanngi TV-mod_nngit ;
+pi+Gram/IV+SSA+Der/vv+NNGIT+Der/vv:pissanngi IV_mod_nngit ;
+pi+Gram/TV+SSA+Der/vv+NNGIT+Der/vv:pissanngi TV_mod_nngit ;
 pisseqattaar IV_long_stem ;
 pissere+Orth/Arch+Use/-Spell:pisser UDEN_HTR_schwa_SAQ ; ! Ilissi Tassa Nunassarsi tunngavingalungu 20240820 Ondi
 pisseriar IV_r_stem ;
@@ -14612,7 +14636,7 @@ pissussaa IV_voq_stem ;
 pissutigivip UDEN_HTR_k_TAQ ;
 pissutissarsior IV_r_stem ;
 pissaaleqi XIi_voqXmorf_stem ;
-pissaaneqaler XIirXmorf_stem ;
+!pissaaneqaler XIirXmorf_stem ;
 pissaaneqqusaap XIuteXmorf ;
 pissaanersaa IV_voq_stem ;
 pissaaneruler XIirXmorf_stem ;
@@ -14642,7 +14666,7 @@ pisup@U.saar.OFF@@U.sar.OFF@@U.taar.OFF@ IV_k_stem ;
 pisupalaar IV_long_stem ;
 pisussaqar IV_r_stem ;
 !pisussaaffige:pisussaaffigi2 HTR_schwa_SAQ_nnip ;
-pi+Gram/IV+TUSSAA+Der/vv:pisussaa IV_voq2 ; !PL20250625 ikke IV_voq_stem for at undgå Gram/IV to gange
+pi+Gram/IV+TUSSAA+Der/vv:pisussaa IV_voq ; !PL20250625 ikke IV_voq_stem for at undgå Gram/IV to gange
 pisussaarup XIuteXmorf ;
 pisussaatip HTR_C_TAQ_tsi ;
 pisussaatitaa IV_voq_stem ;
@@ -14772,7 +14796,7 @@ piukkup HTR_UTE_SSAQ_ssi ;
 piukkup IV_k_stem ;
 piukkup+Gram/TV+NAR+Der/vv+NIQ+Der/vn+SIUR+Der/nv:piukkunnarnersior HTR_r_GAQ_i ;
 piukkuuinnar IV_r_stem ;
-piulluanngi flex-iv_nngit ;
+piulluanngi flex_iv_nngit ;
 pi+Gram/TV+GUMA+Der/vv:piuma HTR_V_SAQ_nnip  ;
 pi+Gram/IV+GUMA+Der/vv:piuma IV_voq_stem ;
 pi+Gram/IV+GUMA+Der/vv+Gram/IV+SSUSIQ+Der/vn+QQURTU+Der/nv:piumassuseqqortu IV_voq_stem ;
@@ -14824,7 +14848,7 @@ piumaataar IV_long_stem ;
 piumaataarup HTR_UTE_SSAQ_ssi ;
 piuneerussaa IV_voq_stem ;
 piunnaler XIirXmorf_stem ;
-piunnanngi flex-iv_nngit ;
+piunnanngi flex_iv_nngit ;
 piunnanngi nngisaq ;
 piunngitsulior IV_r_stem ;
 piunngitsuu IV_voq_stem ;
@@ -14972,7 +14996,7 @@ puiartip HTR_C_TAQ_tsi ;
 puiartu IV_voq_stem ;
 puigor HTR_r_GAQ_i ;
 puigor+Gram/TV+VIP+Der/vv+Orth/Alt:puiguuip flex-itv ;
-puigor+Gram/TV+VIP+Der/vv+Orth/Alt+SIMA+Der/vv:puiguuissima flex-tv_vaa ;
+puigor+Gram/TV+VIP+Der/vv+Orth/Alt+SIMA+Der/vv:puiguuissima flex_tv_vaa ;
 puigor+Err/Sub:puujor HTR_r_GAQ_i ;
 puigor+Err/Sub:puujor IV_r_stem ;
 puigor IV_r_stem ;
@@ -14994,7 +15018,7 @@ puigujuip XItsXmorf_stem ;
 puigullanngi nngisaq ;
 puigunaalli XIi_voqXmorf_stem ; !puigunaallisaataalluinnartarput piss. 20250515 OD, Taseraq Pingajuallu.
 puigunaap XItsXmorf_stem ;
-puigunaatsoqe+Gram/IV:puigunaatso^Tq flex-iv_schwa ;
+puigunaatsoqe+Gram/IV:puigunaatso^Tq flex_iv_schwa ;
 puigunaatsorsiare:puigunaatsorsiari2 HTR_schwa_SAQ_nnip ;
 puigusi HTR_i_SAQ_si ;
 puigussaar IV_long_stem ;
@@ -15044,6 +15068,7 @@ puisaarup XIuteXmorf ;
 puisaarussi HTR_i_SAQ_si ;
 puisaasap IV_k_stem ;
 puitip HTR_C_TAQ_tsi ;
+pui+SII+Der/vv:puitsii UDEN_HTR_V_SAQ ;
 puiugaa IV_voq_stem ;
 puiugaavip XIiXmorf_stem ;
 puiuikkiup HTR_UTE_SSAQ_ssi ;
@@ -15126,7 +15151,7 @@ pujuar IV_r_stem ;
 pujuarpalup XIiXmorf_stem ;
 pujuarpaluttuinnaa IV_voq_stem ;
 pujoq+IR+Der/nv:pujuer XIirXmorf_stem ;
-pujoq+IR+Der/nv+Gram/IV+TIP+Der/vv+Gram/TV+UTE+Der/vv+Gram/Db:pujuersissup TV-mod_ute ;
+pujoq+IR+Der/nv+Gram/IV+TIP+Der/vv+Gram/TV+UTE+Der/vv+Gram/Db:pujuersissup TV_mod_ute ;
 pujuinnaa IV_voq_stem ;
 pujunip XIiXmorf_stem ;
 pujunngap IV_k_stem ;
@@ -15146,6 +15171,7 @@ pukerip XIiXmorf_stem ;
 pukip HTR_C_TAQ_tsi ;
 pukitsi XIi_voqXmorf_stem ;
 pukkiliallap IV_k_stem ;
+pukkiliarsaar IV_long_stem ; !pukkiliarsaarluni piss. 20260713 OD, Taseralik.
 pukkiliorsima IV_voq_stem ;
 pukkilisip HTR_C_TAQ_tsi ;
 pukkili XIi_voqXmorf_stem ;
@@ -15232,10 +15258,11 @@ pullaarup XIuteXmorf ;
 pullaaserar IV_r_stem ;
 pulaaffige:pulaaffigi2 HTR_schwa_SAQ_nnip ;
 pulaa+Orth/Arch+Use/-Spell:pulaa IV_voq_stem ;
+pulaaq+LIRI+Der/nv+TUUQ+Der/vn+U+Der/nv+Orth/Arch:pulaalerituu IV_voq_stem ; !pulaalerituugami piss. 20260722 OD, Taseralik.
 pulaallap IV_k_stem ;
 pulaar IV_long_stem ;
 pulaar UDEN_HTR_r_GAQ ;
-pulaarumaller XIirXmorf_stem ;
+!pulaarumaller XIirXmorf_stem ;
 pulaarup HTR_UTE_SSAQ_ssi ;
 pumper UDEN_HTR_r_GAQ ;
 punner HTR_longV_GAQ_addi ;
@@ -15381,6 +15408,7 @@ puugutsiup HTR_UTE_SSAQ_ssi ;
 puugutsi XIi_voqXmorf_stem ;
 puugutaajaa IV_voq_stem ;
 puugaa IV_voq_stem ;
+puuiaajuar IV_r_stem ; !puuiaajuartariaqarput piss. 20260720 OD, Taseralik.
 puuiar HTR_r_GAQ_i ;
 puukkaluttuinnar IV_r_stem ;
 puuler XIirXmorf_stem ;
@@ -15443,7 +15471,7 @@ qaalersor HTR_r_GAQ_i ;
 qaalertage:qaalertagi2 HTR_schwa_SAQ_nnip ;
 qaalerta IV_voq_stem ;
 qaalertanar IV_r_stem ;
-qaaler XIirXmorf_stem ;
+!qaaler XIirXmorf_stem ;
 qaaliup HTR_UTE_SSAQ_ssi ;
 qaalivip XIiXmorf_stem ;
 qaalligaar IV_long_stem ;
@@ -16137,7 +16165,7 @@ qaqu HTR_V_SAQ_si ;
 qaquisaarser XIirXmorf_stem ;
 qaqunnap IV_k_stem ;
 qaqutigoor IV_long_stem ;
-qaqutigut+U+Der/nv+GALUAR+Der/vv:qaqutiguugaluar flex-iv ; ! PL 20170425
+qaqutigut+U+Der/nv+GALUAR+Der/vv:qaqutiguugaluar flex_iv ; ! PL 20170425
 qaquummap IV_k_stem ;
 qaquaar IV_long_stem ;
 qarajallii HTR_i_SAQ_si ;
@@ -16308,7 +16336,7 @@ qassutsip HTR_C_TAQ_tsi ;
 qassutaarser XIirXmorf_stem ;
 qassutaasior IV_r_stem ;
 qassuumigallar UDEN_HTR_r_GAQ ;
-qassuumi+TIP+V:qassuumisip flex-iv ;
+qassuumi+TIP+V:qassuumisip flex_iv ;
 qassuumi XIi_voqXmorf_stem ;
 qassaa IV_voq_stem ;
 qassaakkuma HTR_V_SAQ_nnip  ;
@@ -16439,7 +16467,7 @@ qeqar IV_r_stem ;
 qeqar+Gram/IV+INNAR+Der/vv+KISAR+Der/vv+Dial/Ngr+Gram/IV+V+Cont+2Sg:qeqaannakisarlutit # ;
 Qeqertarsuatsiaat+LIAR+Der/nv:Qeqertarsuatsiaaliar IV_r_stem ; !Qeqertarsuatsiaaliassanerlutik piss. 20260313 OD, SPK.
 qeqor HTR_r_GAQ_i ;
-qiteq+N+Sg+3SgPoss+KKUUTAAR+Der/nv:qeqqakkuutaar flex-iv ; ! liv 170403 til 'qeqqakkuutaartumik'
+qiteq+N+Sg+3SgPoss+KKUUTAAR+Der/nv:qeqqakkuutaar flex_iv ; ! liv 170403 til 'qeqqakkuutaartumik'
 qeqqap@U.Num.Pl@ XIuteXmorf ;
 qeqqarip XIiXmorf_stem ;
 qeqqarip+Gram/IV+SSAAR+Der/vv:qeqqarissaar IV_long_stem ;
@@ -17444,7 +17472,7 @@ quilertassutige:quilertassutigi2 HTR_schwa_SAQ_nnip ;
 quilior IV_r_stem ;
 quilior HTR_r_GAQ_i ;
 quiliup HTR_UTE_SSAQ_ssi ;
-quilivip XIiXmorf_stem ;
+!quilivip XIiXmorf_stem ;
 quinage:quinagi2 HTR_schwa_SAQ_nnip ;
 quinap IV_k_stem ;
 quinap+Gram/IV+UMMIR+Der/vv+Gram/IV+TIP+Der/vv:quinaammertip HTR_C_TAQ_tsi ;
@@ -17565,6 +17593,7 @@ qullor IV_r_stem ;
 qullor HTR_r_GAQ_i ;
 qulluatser HTR_r_GAQ_i ;
 qullugiar IV_r_stem ; !  qullugiarsimaallarami pissutingalungu
+qullugiaq+SUNNIP+Der/nv:qullugiarsunnip XItsXmorf_stem ; !qullugiarsunnersuaq piss. 20260716 OD, Taseralik.
 qulluatser XIirXmorf_stem ;
 qulluisip HTR_C_TAQ_tsi ;
 qullukkior IV_r_stem ;
@@ -18015,9 +18044,9 @@ sakku+IR+Der/nv:sakkuer XIirXmorf_stem ;
 sakku+SSAQ+Der/nn+U+Der/nv+Gram/IV+TUR+Der/vv:sakkussaasor HTR_r_GAQ_i ; ! Fari aallaavigalugu
 sakku+TAAR+Der/nv+TUR+Der/vv:sakkutaartor IV_r_stem ;  
 sakku+TU+Der/nv:sakkortu IV_voq_stem ;
-sakku+TU+Der/nv+Gram/IV+NIRU+Der/vv+TAR+Der/vv+SINNAA+Der/vv+TAR+Der/vv+SSA+Der/vv:sakkortunerusarsinnaasassa flex-iv_ssa ; ! PL20220709 tvivlsom wordform sakkortunerusarsinnaasassalluni
+sakku+TU+Der/nv+Gram/IV+NIRU+Der/vv+TAR+Der/vv+SINNAA+Der/vv+TAR+Der/vv+SSA+Der/vv:sakkortunerusarsinnaasassa flex_iv_ssa ; ! PL20220709 tvivlsom wordform sakkortunerusarsinnaasassalluni
 sakku+TU+Der/nv+Gram/IV+SAR+Der/vv:sakkortusar HTR_r_GAQ_i ;
-sakku+TU+Der/nv+Gram/IV+TUUSI+Der/vv:sakkortusuusi IV_voq2 ;
+sakku+TU+Der/nv+Gram/IV+TUUSI+Der/vv:sakkortusuusi IV_voq ;
 sakku+Orth/Alt+GE+Der/nv:sakkori2 HTR_schwa_SAQ_nnip ; ! PL20210927 ny for at tillade både sakkugalugu og sakkoralugu
 sakkuar IV_r_stem ;
 sakkuar HTR_r_GAQ_i ;
@@ -18334,16 +18363,17 @@ sapusior HTR_r_GAQ_i ;
 saputtar HTR_r_GAQ_i ;
 saputtaap@U.Num.Pl@ XIuteXmorf ;
 saputaar HTR_longV_GAQ_si ;
-sapaatip% akunneraanngi+Gram/IV+Err/Sub:sapaatip% akunneraanngi IV-mod_nngit ;
+sapaatip% akunneraanngi+Gram/IV+Err/Sub:sapaatip% akunneraanngi IV_mod_nngit ;
 sapaatisior IV_r_stem ;
 sapaatiu IV_voq_stem ;
 sapaatiuge:sapaatiugi2 HTR_schwa_SAQ_nnip ;
+saqima IV_voq_stem ;
 saqioqilaar IV_long_stem ;
 saqip HTR_C_TAQ_tsi ;
 saqip XIiXmorf_stem ;
 saqiser XIirXmorf_stem ;
 saqissup HTR_C_TAQ_tsi ;
-saqissaanngi flex-iv_nngit ;
+saqissaanngi flex_iv_nngit ;
 saqisaap HTR_UTE_SSAQ_ssi ;
 saqisaar IV_long_stem ;
 saqisaarrap@U.Num.Pl@ XIuteXmorf ;
@@ -18365,6 +18395,7 @@ saqqangiup HTR_UTE_SSAQ_ssi ;
 saqqangiup XIuteXmorf ;
 saqqannip XItsXmorf_stem ;
 saqqap IV_k_stem ;
+saqqaqqup HTR_UTE_SSAQ_ssi ; !saqqaqqukkiartuinnarpaat piss. 20260717 OD, Taseralik.
 saqqarip XIiXmorf_stem ;
 saqqar IV_r_stem ;
 saqqarmiortaar IV_long_stem ;
@@ -18481,6 +18512,7 @@ savequsior IV_r_stem ;
 saveror IV_r_stem ;
 saveror HTR_r_GAQ_i ;
 saverortip HTR_C_TAQ_tsi ;
+saverualaar HTR_longV_GAQ_addi ; !saverualaarneqarsimapput piss. 20260717 OD, Taseralik.
 saviarpalup IV_k_stem ;
 savikkaarpalup IV_k_stem ;
 saviminaarpalup IV_k_stem ;
@@ -18569,6 +18601,7 @@ seqorner XIirXmorf_stem ; ! Farersuaq aallaavigalugu
 seqqor IV_r_stem ;
 seqqor HTR_r_GAQ_si ;
 seqqortaaser HTR_r_GAQ_i ;
+seqquar IV_r_stem ; !seqquarpaluttannguarsi piss. 20260716 OD, Taseralik.
 seqquivige:seqquivigi2 HTR_schwa_SAQ_nnip ;
 seqqulup IV_k_stem ;
 sequmip+Gram/IV+JA+Der/vv:sequmia IV_voq_stem ;
@@ -18825,7 +18858,7 @@ silanngaar IV_long_stem ;
 silannisaar IV_long_stem ;
 silannaare:silannaari2 HTR_schwa_SAQ_nnip ;
 silapiller XIirXmorf_stem ;
-sila+PILUK+Der/nn+SSIP+Der/nv+Gram/TV+HTR+Der/vv+Gram/IV+RIAR+Der/vv+Gram/IV:silapilusseeriar flex-tv_KunCont ;
+sila+PILUK+Der/nn+SSIP+Der/nv+Gram/TV+HTR+Der/vv+Gram/IV+RIAR+Der/vv+Gram/IV:silapilusseeriar flex_tv_KunCont ;
 silapilup IV_k_stem ;
 silapparip XIiXmorf_stem ;
 silapparissaar IV_long_stem ;
@@ -19033,6 +19066,7 @@ sinnattori UDEN_HTR_V_SAQ ;
 sinnattua IV_voq_stem ;
 sinnattuaqi XIi_voqXmorf_stem ;
 sinnattuge:sinnattugi2 HTR_schwa_SAQ_nnip ;
+sinneqartoor+Sem/have+Sem/mon:sinneqartoor  IV_long_stem ;
 sinnequtarsi XIi_voqXmorf_stem ;
 sinner HTR_ir_GAQ_i ;
 sinneritu IV_voq_stem ;
@@ -19260,6 +19294,7 @@ siuar IV_r_stem ;
 siuar UDEN_HTR_r_GAQ ;
 siukkuar IV_r_stem ;
 siukkuar HTR_r_GAQ_i ;
+siulequtser HTR_ir_GAQ_i ; !Siulequtsiinermini piss. 20260720 OD, Taseralik.
 siuleriiaar@U.Num.Pl@ IV_long ;
 siulersor HTR_r_GAQ_i ;
 siulersor IV_r_stem ;
@@ -19483,19 +19518,19 @@ su+Gram/IV+GUMA+Der/vv:sujuma IV_voq ;
 sugup XIuteXmorf ;
 sugaa+Gram/IV+GI+Der/vv:sugaag XIgujoqX ;
 suge:sugi2 HTR_schwa_SAQ_nnip ;
-su+Gram/IV+Sem/do:su su_flex-iv_voq ;
-su+Gram/IV+Sem/do+QQAAR+Der/vv:soqqaar IV-mod_longC ;
+@P.vowelstem.ON@su+Gram/IV+Sem/do:@P.vowelstem.ON@su su_flex_iv_voq ;
+su+Gram/IV+Sem/do+QQAAR+Der/vv:soqqaar IV_mod_longC ;
 su+Gram/IV+GUSUP+Der/vv:sorusup IV_k_stem ;
 su+Gram/IV+INNAR+Der/vv:suinnar IV_r ;
 su+RIAR+Der/vv:soriar IV_r ;
-su+Gram/IV+SINNAA+Der/vv:susinnaa IV-mod_V ;
-su+Gram/IV+SINNAA+Der/vv+LLUAR+Der/vv+NNGIT+Der/vv:susinnaalluanngi IV-mod_nngit ;
-su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv:susinnaanngi IV-mod_nngit ;
-su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv:susinnaanngi TV-mod_nngit ;
-su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv+GALLAR+Der/vv:susinnaanngikkallar IV-mod_gallar ;
-su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv+Gram/TV+GALUAR+Der/vv:susinnaanngikkaluar flex-tv ;
+su+Gram/IV+SINNAA+Der/vv:susinnaa IV_mod_V ;
+su+Gram/IV+SINNAA+Der/vv+LLUAR+Der/vv+NNGIT+Der/vv:susinnaalluanngi IV_mod_nngit ;
+su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv:susinnaanngi IV_mod_nngit ;
+su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv:susinnaanngi TV_mod_nngit ;
+su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv+GALLAR+Der/vv:susinnaanngikkallar IV_mod_gallar ;
+su+Gram/IV+SINNAA+Der/vv+NNGIT+Der/vv+Gram/TV+GALUAR+Der/vv:susinnaanngikkaluar flex_tv ;
 su+Gram/IV+SIMA+Der/vv:susima IV_voq_stem ;
-su su_flex-tv_vaa ;
+su+Gram/TV:su transitive_inflections ; !su_flex_tv_vaa
 su+Gram/TV+GUSUP+Der/vv:sorusup HTR_C_TAQ_si ;
 su+Gram/TV+NIQAR+Der/vv:suneqar IV_r ;
 suialaar IV_long_stem ;
@@ -19612,8 +19647,9 @@ suliakkersor HTR_r_GAQ_i ;
 suliakkersor IV_r_stem ;
 suliakker XIirXmorf_stem ;
 suliakker+Gram/TV+UTE+Der/vv:suliakkiup HTR_UTE_SSAQ_ssi ;
+suliaq+QAR+Der/nv+Gram/IV+NAR+Der/vv:suliaqarnar IV_r_stem ; !suliaqarnartaqaluni piss. 20260719 OD, Taseralik.
 suli+Gram/IV+ARSUP+Der/vv:suliarsup IV_k_stem ; !suliarsussinnaavoq piss. 20260207 OD, Kulunnguaq.
-suli+Gram/IV+GIARTUR+Der/vv+KAR+Der/vv+A+Der/vv@U.Num.Pl@:suliartukaa@U.Num.Pl@ IV_voq2 ;
+suli+Gram/IV+GIARTUR+Der/vv+KAR+Der/vv+A+Der/vv@U.Num.Pl@:suliartukaa@U.Num.Pl@ IV_voq ;
 suliassersor HTR_r_GAQ_i ;
 suliaq+SSIP+Der/nv@U.Pass.OFF@:suliassip@U.Pass.OFF@ HTR_iC_TAQ_i ; !20251209 lagt ind da +SSIP+Der/nv ikke er produktiv, ellers bliver der genereret forkerte forslag i Kukkuniiaat: oqaq+SSIP+Der/nv
 suliassissutige:suliassissutigi2 HTR_schwa_SAQ_nnip ;
@@ -19628,7 +19664,7 @@ sulissup IV_k_stem ;
 sulissaar IV_long_stem ;
 suli+Gram/IV+GUMA+Der/vv+TUUQ+Der/vn+U+Der/nv+Orth/Arch+Use/-Spell:suliumatuu IV_voq_stem ;
 suli XIi_voqXmorf ;
-suli+Gram/IV+NIRLUP+Der/vv:sullerlup IV-mod_C ;
+suli+Gram/IV+NIRLUP+Der/vv:sullerlup IV_mod_C ;
 sulisinnaassusikilli IV_voq ;
 sullannguar IV_r_stem ;
 sullanniiar HTR_r_GAQ_i ;
@@ -19702,7 +19738,7 @@ sumunnar+Gram/IV+UTE+Der/vv:sumunnaap HTR_UTE_SSAQ_ssi ;
 sumunngar IV_r_stem ;
 sumunngar+Gram/IV+UTE+Der/vv:sumunngaap HTR_UTE_SSAQ_ssi ;
 sunamer UDEN_HTR_r_GAQ ;
-sunavianngi flex-tv_nngit ;
+sunavianngi flex_tv_nngit ;
 su+Gram/TV+NIQAR+Der/vv+Gram/IV+NAVIIR+Der/vv:suneqarnaveer HTR_longV_GAQ_addi ; ! suneqarnaveerlugit piss. 20251014 OD, Taseraq Pingajuallu.
 su+Gram/IV+NIR+Der/vv:suner XIirXmorf_stem ;
 sungarnialaar IV_long_stem ;
@@ -19735,7 +19771,7 @@ sunner HTR_ir_GAQ_i ;
 sunnerneqaatige:sunnerneqaatigi2 HTR_schwa_SAQ_nnip ;
 sunnertia IV_voq ;
 sunnger XIirXmorf_stem ;
-su+Gram/IV+NNGIT+Der/vv:sunngi flex-iv_nngit ;
+su+Gram/IV+NNGIT+Der/vv:sunngi flex_iv_nngit ;
 su+Gram/IV+NNGIT+Der/vv+TUUR+Der/vv:sunngitsoor IV_long_stem ;
 sunngor IV_r_stem ;
 sunniup XIuteXmorf ;
@@ -19795,10 +19831,10 @@ sussaasoor IV_long_stem ;
 susunneqar IV_r_stem ;
 susunnip XIiXmorf_stem ;
 susaar IV_long_stem ;
-su+Gram/TV+SSA+Der/vv:sussa TV-mod_ssa ;
-su+Gram/IV+SSA+Der/vv:sussa IV-mod_ssa ;
-su+Gram/TV+SSA+Der/vv+GALUAR+Der/vv:sussagaluar TV-mod_C ;
-su+Gram/IV+SSA+Der/vv+GALUAR+Der/vv:sussagaluar IV-mod_C ;
+su+Gram/TV+SSA+Der/vv:sussa TV_mod_ssa ;
+su+Gram/IV+SSA+Der/vv:sussa IV_mod_ssa ;
+su+Gram/TV+SSA+Der/vv+GALUAR+Der/vv:sussagaluar TV_mod_C ;
+su+Gram/IV+SSA+Der/vv+GALUAR+Der/vv:sussagaluar IV_mod_C ;
 su+TAAR+Der/nv:sutaar IV_long_stem ;
 sutannguerup HTR_UTE_SSAQ_ssi ;
 sutannguerup XIuteXmorf ;
@@ -19879,14 +19915,14 @@ taalutaar IV_long_stem ;
 taalutaare:taalutaari2 HTR_schwa_SAQ_nnip ;
 taama+IP+Der/nv:taamaap XItX ;
 taama+IP+Der/nv:taamaap HTR_C_TAQ_tsi ; ! PL20230801 Nyt LEX
-taama+IP+Der/nv+QQU+Der/vv+NAR+Der/vv+QE+Der/vv:taamaaqquna^Tq flex-iv_schwa ;
+taama+IP+Der/nv+QQU+Der/vv+NAR+Der/vv+QE+Der/vv:taamaaqquna^Tq flex_iv_schwa ;
 taama+IP+Der/nv+Gram/IV+TUAR+Der/vv+IT+Der/vv:taamaajuip XItsXmorf_stem ;
 taama+IP+Der/nv+Gram/IV+UTE+Der/vn+GE+Der/nv:taamaassutigi2 HTR_schwa_SAQ_nnip ;
 taamisaar HTR_longV_GAQ_addi ;
 taamungaannar UDEN_HTR_r_GAQ ; !NN20250722 taamungaannariartussaallugit 'Ilissi tassa nunassarsi' Fr. Nielsen
 taamaaja IV_voq_stem ;
 taamaaliorare:taamaaliorar IVschwa ;
-taamaalior+TUAR+Der/vv+TARIAQAR+Der/vv:taamaaliortuariaqar flex-iv ;
+taamaalior+TUAR+Der/vv+TARIAQAR+Der/vv:taamaaliortuariaqar flex_iv ;
 taamaalior HTR_r_GAQ_i ;
 taamaalior IV_r_stem ;
 taamaalisar IV_r_stem ;
@@ -19991,10 +20027,10 @@ taggissi XIi_voqXmorf_stem ;
 taggisaa IV_voq_stem ;
 tagiarlaar HTR_longV_GAQ_addi ; ! HTR ikke dokumenteret
 tagiar HTR_r_GAQ_i ;
-tagiar+HTR+Der/vv+VIK+Der/vn+SSAQ+Der/nn+LIR+Der/nv+LAAR+Der/vv:tagiaaffissilaar flex-tv ;
+tagiar+HTR+Der/vv+VIK+Der/vn+SSAQ+Der/nn+LIR+Der/nv+LAAR+Der/vv:tagiaaffissilaar flex_tv ;
 tagiartor HTR_r_GAQ_i ;
 tagiartor IV_r_stem ;
-tagiartor+LLUAR+Der/vv+NNGIT+Der/vv+SIMA+Der/vv+NIAR+Der/vv+LIR+Der/vv+QE+Der/vv:tagiartorluanngissimaniale^Tq TV-mod_qe ;
+tagiartor+LLUAR+Der/vv+NNGIT+Der/vv+SIMA+Der/vv+NIAR+Der/vv+LIR+Der/vv+QE+Der/vv:tagiartorluanngissimaniale^Tq TV_mod_qe ;
 tagiartor+Gram/TV+UTE+Der/vv@U.Num.Pl@:tagiartuup@U.Num.Pl@ XIuteXmorf ;
 tagiartaasior IV_r_stem ;
 tagiartuup HTR_UTE_SSAQ_ssi ;
@@ -20024,7 +20060,7 @@ takinersaa IV_voq_stem ;
 taki+Gram/IV+NIQ+Der/vn+SIUR+Der/nv:takinersior HTR_r_GAQ_i ;
 takivip XIiXmorf_stem ;
 taki@U.Boole.Off@ XIi_voqXmorf_stem ;
-taki+Gram/IV+NIRU+Der/vv:tanneru IV_voq2 ; ! PL20210520 SKAL til IV_voq2 for ikke at få overtallige Gram/IV-tags
+taki+Gram/IV+NIRU+Der/vv:tanneru IV_voq ; ! PL20210520 SKAL til IV_voq2 for ikke at få overtallige Gram/IV-tags
 takkajaar IV_long_stem ;
 takkiganngar IV_r_stem ;
 takkorler HTR_r_GAQ_i ;
@@ -20110,7 +20146,7 @@ taku@U.tirtv.OFF@ HTR_V_SAQ_nnip ;
 taku+V+Imp+2Sg+3SgO+Orth/Alt:%>takuguk K_TUQ ;
 taku+Gram/TV+HTR+Der/vv+Gram/IV+Orth/Arch+Use/-Spell:takusi IV_voq ;
 taku IV_voq_agentiv ; ! agentiv
-taku+Gram/TV+TAR+Der/vv+GALUAR+Der/vv+MI+Der/vv+Orth/Arch+Use/-Spell:takusaraluarmi flex-tv_vaa2 ;
+taku+Gram/TV+TAR+Der/vv+GALUAR+Der/vv+MI+Der/vv+Orth/Arch+Use/-Spell:takusaraluarmi flex_tv_vaa2 ;
 taku+Gram/TV+SSA+Der/vv+Gram/Refl+V+Ind+Gram/Exclm:takus #  ; ! skal måske automatiseres i stedet for at stå i verbs
 taku+Gram/TV+SSA+Der/vv+Gram/Refl+V+Ind+Gram/Exclm:takuss #  ;
 taku+Gram/IV+SAR+Der/vv:takusar HTR_r_GAQ_i ; ! Ikke til DOTR, da totalt leksikaliseret PL 20180430
@@ -20159,8 +20195,9 @@ takussuge:takussugi2 HTR_schwa_SAQ_nnip ;
 takussunar IV_r_stem ;
 takussusaarallar IV_r_stem ;
 takussusaar IV_long_stem ;
-takussutissaa IV_voq_stem ;
+!takussutissaa IV_voq_stem ;
 taku+UTE+Der/vn+SSAQ+Der/nn+LIUR+Der/nv:takussutissior HTR_r_GAQ_i ;
+takussutissip HTR_iC_TAQ_i ;
 takussutaa IV_voq_stem ;
 takussaa IV_voq_stem ;
 takusup HTR_C_TAQ_tsi ;
@@ -20270,7 +20307,7 @@ tamaloqisaar IV_long_stem ;
 tamalaar IV_long_stem ;
 tamannguaar IV_long_stem ;
 tamap@U.JA.ON@+Orth/Arch+Use/-Spell:tamap@U.JA.ON@ IV_k_stem ;
-tamaqanngi flex-iv_nngit ;
+tamaqanngi flex_iv_nngit ;
 tamaqar IV_r_stem ;
 tamaqqa IV_voq_stem ;
 tamarlisissaa IV_voq_stem ;
@@ -20285,6 +20322,7 @@ tamataq+IRUTE+Der/nv:tamataarup XIuteXmorf ;
 tamataq+NNGUAQ+Der/nn+QAR+Der/nv:tamatannguaqar IV_r ;
 tamataq+QAR+Der/nv:tamataqar IV_r ;
 tamatigoor IV_long_stem ;
+tamatigoor+Gram/IV+TUQ+Der/vn+KULAK+Der/nn+SUAQ+Der/nn+U+Der/nv:tamatigoortukulassuu IV_voq_stem ; !tamatigoortukulassuusimagami piss. 20260722 OD, Taseralik.
 tamatigoortuu IV_voq_stem ;
 tamatikkar@U.ObjNum.Pl@ HTR_r_GAQ_i ;
 tamatikkar IV_r_stem ;
@@ -20428,7 +20466,6 @@ tapersersor HTR_r_GAQ_i ;
 tapersiup HTR_UTE_SSAQ_ssi ;
 tapersi XIi_voqXmorf_stem ;
 tapertaleriip@U.Num.Pl@ XIiXmorf ;
-tapertaleriissip TaqP ;
 tapertaleriissitaar@U.Num.Pl@ IV_long ;
 tapertaleriissaar@U.Num.Pl@ IV_long ;
 tapertaleriiu@U.Num.Pl@ IV_voq ;
@@ -20940,7 +20977,7 @@ tigorloqqutaar IV_long_stem ;
 tigorulup HTR_C_TAQ_tsi ;
 tigu HTR_V_SAQ_si ;
 tiguar HTR_r_GAQ_i ;
-tigu+Gram/TV+GUMINAR+Der/vv+Gram/IV+IT+Der/vv+LLI+Der/vv:tigujuminaalli flex-iv_voq ; ! Lana Hansen p. 6
+tigu+Gram/TV+GUMINAR+Der/vv+Gram/IV+IT+Der/vv+LLI+Der/vv:tigujuminaalli flex_iv_voq ; ! Lana Hansen p. 6
 tigu+Gram/TV+GUMA+Der/vv+RATAR+Der/vv+Orth/Alt:tigujumaratar HTR_r_GAQ_i ;
 tigulertu IV_voq_stem ;
 tigu+Gram/TV+LLAATAA+Adv:tigullaataa K ;
@@ -21153,6 +21190,7 @@ tiluttuui XIi_voqXmorf_stem ;
 tiluttuuser XIirXmorf_stem ;
 timaa+LIAR+Der/nv:timaaliar IV_r_stem ;
 timaa+SIUR+Der/nv:timaasior IV_r_stem ;
+timanersor HTR_r_GAQ_i ; !timanersoraluassavakka piss. 20260723 OD, Taseralik.
 timanger UDEN_HTR_r_GAQ ;
 timangersor HTR_r_GAQ_i ;
 timangiup XIuteXmorf ;
@@ -21394,7 +21432,7 @@ tissisaarisar IV_r_stem ;
 tissisaarisartuu IV_voq_stem ;
 tissisaar IV_long_stem ;
 tissisaar HTR_longV_GAQ_addi ;
-tissitsap IV_k_stem ;
+!tissitsap IV_k_stem ;
 tissitsarujussuar IV_r_stem ;
 tissitsaap HTR_UTE_SSAQ_ssi ;
 tissi HTR_i_SAQ_si ;
@@ -21558,6 +21596,7 @@ toqunartuler HTR_r_GAQ_i ;
 toqunertar IV_r_stem ;
 toqunertaajaa IV_voq_stem ;
 toquniiar HTR_r_GAQ_i ;
+toqunngajaar IV_long ;
 toqunngarmeersimaqqoor IV_long_stem ;
 toqunngarmeer XIirXmorf_stem ;
 toqunngasige:toqunngasigi2 HTR_schwa_SAQ_nnip ;
@@ -21991,6 +22030,7 @@ tunior+Gram/TV+RAR+Der/vv+HTR+Der/vv:tunioraa IV_voq_stem ;
 tunioraap HTR_UTE_SSAQ_ssi ;
 tunioraatige:tunioraatigi2 HTR_schwa_SAQ_nnip ;
 tuni+TAQ+Der/vn+KIP+Der/nv+LI+Der/vv:tunisakilli XIi_voqXmorf_stem ;
+tunitsii XIi_voqXmorf_stem ;
 tunisorsuu IV_voq_stem ;
 tuni HTR_i_SAQ_si ;
 tuniusar IV_r_stem ;
@@ -22105,8 +22145,6 @@ tupermiu IV_voq_stem ;
 tupernasuar IV_r_stem ;
 tupernukaap@U.Num.Pl@ XIuteXmorf ;
 tupertaar IV_long_stem ;
-tuper+Gram/IV+TIP+Der/vv+Orth/Alt+Gram/TV+TIP+Der/vv+LLAR+Der/vv+Gram/IV:tupertitillar IV-mod_C ;
-tuper+Gram/IV+TIP+Der/vv+Orth/Alt+Gram/TV+TIP+Der/vv+INNAR+Der/vv+GALLAR+Der/vv:tupertitiinnarallar gallar-iv ;
 tup+Use/-Spell:tup0 HTR_C_TAQ_si ;
 tupigivip UDEN_HTR_k_TAQ ;
 tupigusoriilip XIiXmorf_stem ;
@@ -22137,7 +22175,7 @@ tupitip HTR_C_TAQ_tsi ;
 tupiusalior IV_r_stem ;
 tup@U.nga.OFF@ IV_k_stem ;
 tuppallap IV_k_stem ;
-tuppallersar+UTIGE+Der/vv+TARE+Der/vv+Orth/Arch+Use/-Spell:tuppallersaatigiinnaar flex-iv_schwa ;
+tuppallersar+UTIGE+Der/vv+TARE+Der/vv+Orth/Arch+Use/-Spell:tuppallersaatigiinnaar flex_iv_schwa ;
 tuppallersip HTR_C_TAQ_tsi ;
 tuppallersaaser HTR_r_GAQ_i ;
 tuppallersaatige:tuppallersaatigi2 HTR_schwa_SAQ_nnip ;
@@ -22724,6 +22762,7 @@ ujallii XIi_voqXmorf_stem ;
 ujallisaannar IV_r_stem ;
 ujalli XIi_voqXmorf_stem ;
 ujalorip XIiXmorf_stem ;
+ujaloror HTR_r_GAQ_i ; !ujalororiarlugu piss. 20260714 OD, Taseralik.
 ujaluerup XIuteXmorf ;
 ujaluerusi HTR_i_SAQ_si ;
 ujalugip XIiXmorf_stem ;
@@ -22810,6 +22849,7 @@ ujaareqqissaar HTR_longV_GAQ_addi ;
 ujaarip XIiXmorf_stem ;
 ujaarisaa IV_voq_stem ;
 ujaare:ujaari2 HTR_schwa_SAQ_nnip ;
+ujar+Gram/TV+Orth/Alt+HTR+Der/vv+Gram/IV:ujaarler XIirXmorf_stem ; !ujaarlerlutillu piss. 20260722 OD, Taseralik.
 ukaler XIirXmorf_stem ;
 ukalilior IV_r_stem ;
 ukalingajap IV_k_stem ;
@@ -23310,7 +23350,6 @@ ungage:ungagi2 HTR_schwa_SAQ_nnip ;
 unga IV_voq_stem ;
 ungakkiup HTR_UTE_SSAQ_ssi ;
 ungaleriip@U.Num.Pl@ XIiXmorf ;
-ungaleriissip TaqP ;
 ungaleriiaar@U.Num.Pl@ HTR_longV_GAQ_addi ;
 ungalisaarup XIuteXmorf ;
 ungalitser HTR_r_GAQ_i ;
@@ -23347,7 +23386,7 @@ ungasilli HTR_i_SAQ_si ;
 ungasilli XIi_voqXmorf_stem ;
 ungasip UDEN_HTR_k_TAQ ;
 ungasip XIiXmorf_stem ;
-ungasip+Gram/TV+GUNNAIR+Der/vv+Orth/Alt:ungasigunnaar TV-mod_r ;
+ungasip+Gram/TV+GUNNAIR+Der/vv+Orth/Alt:ungasigunnaar TV_mod_r ;
 ungatanger HTR_ir_GAQ_i ;
 ungatanger+Gram/TV+TUR+Der/vv:ungatangersor HTR_r_GAQ_i ; ! HTR ikke dokumenteret
 ungattor IV_r_stem ;
@@ -23774,6 +23813,7 @@ usorsisimassutige:usorsisimassutigi2 HTR_schwa_SAQ_nnip ;
 usorsisimaar IV_long_stem ;
 usorsisimaarutige:usorsisimaarutigi2 HTR_schwa_SAQ_nnip ;
 usorsisip HTR_C_TAQ_tsi ;
+usorsitsaajuip XItsXmorf ;
 usorsitsaar IV_long_stem ;
 usorsitsaar HTR_longV_GAQ_addi ;
 usorsitsaarutige:usorsitsaarutigi2 HTR_schwa_SAQ_nnip ;
@@ -23799,7 +23839,6 @@ ussatersor IV_r_stem ;
 ussatige:ussatigi2 HTR_schwa_SAQ_nnip ;
 ussatinnaaju IV_voq_stem ;
 ussatinnaare:ussatinnaari2 HTR_schwa_SAQ_nnip ;
-ussativip TaqP ;
 ussativip@U.Num.Pl@ XIiXmorf ;
 ussattorpassuup@U.Num.Pl@ XIuteXmorf ;
 usserar IV_r_stem ;
@@ -23879,7 +23918,7 @@ uteriar IV_r_stem ;
 uteriaruma IV_voq_stem ;
 uteriarumanngivip XIiXmorf_stem ;
 uter UDEN_HTR_r_GAQ ;
-uter+Gram/IV+INNAR+Der/vv+TARE+Der/vv+Orth/Arch+Use/-Spell:utiinnaar flex-iv_schwa ;
+uter+Gram/IV+INNAR+Der/vv+TARE+Der/vv+Orth/Arch+Use/-Spell:utiinnaar flex_iv_schwa ;
 uter+GIARTUR+Der/vv+INNAR+Der/vv+RIAQ+Der/vn+QAR+Der/nv+Orth/Arch+Use/-Spell:uteriartuinnariaqar IV_r_stem ;
 uter+Gram/TV+QQIP+Der/vv:uteqqip HTR_C_TAQ_i ; ! uteqqiivoq NN 20210208
 uteriilli XIi_voqXmorf_stem ;
@@ -23940,7 +23979,7 @@ utoqqarpasip XIiXmorf_stem ;
 utoqqartare:utoqqartari2 HTR_schwa_SAQ_nnip ;
 utoqqasaaq+U+Der/nv+Orth/Arch:utoqqasaa IV_voq ; !utoqqasaavoq piss. 20260203 OD, Kulunnguaq.
 utoqqasaar IV_long_stem ;
-utoqqasaar+Gram/IV+NIRU+Der/vv+Err/Sub:utoqqasaaneru IV_voq2 ;
+utoqqasaar+Gram/IV+NIRU+Der/vv+Err/Sub:utoqqasaaneru IV_voq ;
 utoqqatsersuu IV_voq_stem ;
 utoqqatser XIirXmorf_stem ;
 utoqqatsinar IV_r_stem ;
@@ -24137,7 +24176,7 @@ uunnaavissi XIi_voqXmorf_stem ;
 uunnaavittaar IV_long_stem ;
 uunaannaviu IV_voq_stem ;
 uunaannaa IV_voq_stem ;
-uup+Gram/-schwa:uup IV_k_stem	;
+uup+Gram/-schwa:uup IV_k_stem ;
 uup+Gram/-schwa:uup HTR_C_TAQ_tsi ; ! rettet fra si
 uup+Gram/schwa:uup XIuteXmorf ;
 uup+ALAAR+Der/vv:uualaar HTR_longV_GAQ_addi ; ! NN202400106 Fr.Nielsen Ilissi tassa nunassarsi 'tamalerarlugit'

@@ -2028,7 +2028,7 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Abs+Sg+3PlPoss:^T%<rtaat	Krestr ; !Z1ateqZ
 +Sem/Hum+Prop+Abs+Sg+4PlPoss:^T%<utertik	Krestr ; !Z1ateqZ
 +Sem/Hum+TAQ+Der/nn+Prop+Abs+Sg+4PlPoss:^T%<rtartik	Krestr ; !Z1ateqZ
-+Sem/Hum+Prop+Rel+Sg:^VCT%>qap	Krestr ; !Z1ateqZ 
++Sem/Hum+Prop+Rel+Sg:^VCT%<qap	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Rel+Sg+1SgPoss:^T%<utima	Krestr ; !Z1ateqZ
 +Sem/Hum+Prop+Rel+Sg+2SgPoss:^T%<utivit	Krestr ; !Z1ateqZ
 +Sem/Hum+Prop+Rel+Sg+3SgPoss:^T%<utaata	Krestr ; !Z1ateqZ 
@@ -2041,8 +2041,8 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Rel+Sg+3PlPoss:^T%<rtaata	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Rel+Sg+4PlPoss:^T%<utimik	Krestr ; !Z1ateqZ 
 +Sem/Hum+TAQ+Der/nn+Prop+Rel+Sg+4PlPoss:^T%<rtamik	Krestr ; !Z1ateqZ 
-+Sem/Hum+Prop+Trm+Sg:^VCT%>qamut	TrmVb ; !Z1ateqZ
-+Sem/Hum+Prop+Trm+Sg+Orth/Alt:%>-imut	TrmVb ; !Z1ateqZ
++Sem/Hum+Prop+Trm+Sg:^VCT%<qamut	TrmVb ; !Z1ateqZ
++Sem/Hum+Prop+Trm+Sg+Orth/Alt:%<-imut	TrmVb ; !Z1ateqZ
 +Sem/Hum+Prop+Trm+Sg+1SgPoss:^T%<utinnut	TrmVb ; !Z1ateqZ
 +Sem/Hum+Prop+Trm+Sg+2SgPoss:^T%<utinnut	TrmVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Trm+Sg+3SgPoss:^T%<utaanut	TrmVb ; !Z1ateqZ 
@@ -2055,9 +2055,9 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Trm+Sg+3PlPoss:^T%<rtaannut	TrmVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Trm+Sg+4PlPoss:^T%<utiminnut	TrmVb ; !Z1ateqZ 
 +Sem/Hum+TAQ+Der/nn+Prop+Trm+Sg+4PlPoss:^T%<rtaminnut	TrmVb ; !Z1ateqZ 
-+Sem/Hum+Prop+Abl+Sg:^VCT%>qamit	AblVb ; !Z1ateqZ
-+Sem/Hum+Prop+Abl+Sg+Orth/Alt:%>-imit	AblVb ; !Z1ateqZ !PL20250724 accepterer Naleraq-imit
-+Sem/Hum+Prop+Abl+Sg+Err/Sub:%>-mit AblVb ; !Naleraq-mit NN20250821
++Sem/Hum+Prop+Abl+Sg:^VCT%<qamit	AblVb ; !Z1ateqZ
++Sem/Hum+Prop+Abl+Sg+Orth/Alt:%<-imit	AblVb ; !Z1ateqZ !PL20250724 accepterer Naleraq-imit
++Sem/Hum+Prop+Abl+Sg+Err/Sub:%<-mit AblVb ; !Naleraq-mit NN20250821
 +Sem/Hum+Prop+Abl+Sg+1SgPoss:^T%<utinnit	AblVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Abl+Sg+2SgPoss:^T%<utinnit	AblVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Abl+Sg+3SgPoss:^T%<utaanit	AblVb ; !Z1ateqZ 
@@ -2070,7 +2070,7 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Abl+Sg+3PlPoss:^T%<rtaannit	AblVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Abl+Sg+4PlPoss:^T%<utiminnit	AblVb ; !Z1ateqZ 
 +Sem/Hum+TAQ+Der/nn+Prop+Abl+Sg+4PlPoss:^T%<rtaminnit	AblVb ; !Z1ateqZ 
-+Sem/Hum+Prop+Abl+Sg:^VCT%>qamiit	Krestr ; !Z1ateqZ
++Sem/Hum+Prop+Abl+Sg:^VCT%<qamiit	Krestr ; !Z1ateqZ
 +Sem/Hum+Prop+Abl+Sg+1SgPoss:^T%<utinniit	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Abl+Sg+2SgPoss:^T%<utinniit	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Abl+Sg+3SgPoss:^T%<utaaniit	Krestr ; !Z1ateqZ 
@@ -2083,7 +2083,7 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Abl+Sg+3PlPoss:^T%<rtaanniit	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Abl+Sg+4PlPoss:^T%<utiminniit	Krestr ; !Z1ateqZ 
 +Sem/Hum+TAQ+Der/nn+Prop+Abl+Sg+4PlPoss:^T%<rtaminniit	Krestr ; !Z1ateqZ 
-+Sem/Hum+Prop+Lok+Sg:^VCT%>qami	LokVb ; !Z1ateqZ
++Sem/Hum+Prop+Lok+Sg:^VCT%<qami	LokVb ; !Z1ateqZ
 +Sem/Hum+Prop+Lok+Sg+1SgPoss:^T%<utinni	LokVb ; !Z1ateqZ
 +Sem/Hum+Prop+Lok+Sg+2SgPoss:^T%<utinni	LokVb ; !Z1ateqZ
 +Sem/Hum+Prop+Lok+Sg+3SgPoss:^T%<utaani	LokVb ; 
@@ -2096,8 +2096,8 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Lok+Sg+3PlPoss:^T%<rtaanni	LokVb ; 
 +Sem/Hum+Prop+Lok+Sg+4PlPoss:^T%<utiminni	LokVb ; 
 +Sem/Hum+TAQ+Der/nn+Prop+Lok+Sg+4PlPoss:^T%<rtaminni	LokVb ; !Z1ateqZ
-+Sem/Hum+Prop+Aeq+Sg:^VCT%>qatut	AeqVb ; !Z1ateqZ
-+Sem/Hum+Prop+Aeq+Sg:^VCT%>qatuut	Krestr ; !Z1ateqZ
++Sem/Hum+Prop+Aeq+Sg:^VCT%<qatut	AeqVb ; !Z1ateqZ
++Sem/Hum+Prop+Aeq+Sg:^VCT%<qatuut	Krestr ; !Z1ateqZ
 +Sem/Hum+Prop+Aeq+Sg+1SgPoss:^T%<utittut	AeqVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Aeq+Sg+2SgPoss:^T%<utittut	AeqVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Aeq+Sg+3SgPoss:^T%<utaatut	AeqVb ; !Z1ateqZ 
@@ -2110,7 +2110,7 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Aeq+Sg+3PlPoss:^T%<rtaattut	AeqVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Aeq+Sg+4PlPoss:^T%<utimittut	AeqVb ; !Z1ateqZ 
 +Sem/Hum+TAQ+Der/nn+Prop+Aeq+Sg+4PlPoss:^T%<rtamittut	AeqVb ; !Z1ateqZ
-+Sem/Hum+Prop+Ins+Sg:^VCT%>qamik	Krestr ; !Z1ateqZ
++Sem/Hum+Prop+Ins+Sg:^VCT%<qamik	Krestr ; !Z1ateqZ
 +Sem/Hum+Prop+Ins+Sg+1SgPoss:^T%<utinnik	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Ins+Sg+2SgPoss:^T%<utinnik	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Ins+Sg+3SgPoss:^T%<utaanik	Krestr ; !Z1ateqZ 
@@ -2123,7 +2123,7 @@ LEXICON Z1ateq+qaZ
 +Sem/Hum+TAQ+Der/nn+Prop+Ins+Sg+3PlPoss:^T%<rtaannik	Krestr ; !Z1ateqZ 
 +Sem/Hum+Prop+Ins+Sg+4PlPoss:^T%<utiminnik	Krestr ; !Z1ateqZ 
 +Sem/Hum+TAQ+Der/nn+Prop+Ins+Sg+4PlPoss:^T%<rtaminnik	Krestr ; !Z1ateqZ 
-+Sem/Hum+Prop+Via+Sg:^VCT%>qakkut	ViaVb ; !Z1ateqZ 
++Sem/Hum+Prop+Via+Sg:^VCT%<qakkut	ViaVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Via+Sg+1SgPoss:^T%<utikkut	ViaVb ; !Z1ateqZ
 +Sem/Hum+Prop+Via+Sg+2SgPoss:^T%<utikkut	ViaVb ; !Z1ateqZ 
 +Sem/Hum+Prop+Via+Sg+3SgPoss:^T%<utaagut	ViaVb ; !Z1ateqZ
@@ -3784,7 +3784,7 @@ LEXICON Z1geo+ssPZmorf
 LEXICON Z1geo_oqsZmorf 
 !! ** Lexicon **@LEXNAME@**  Finland
 +Sem/Geo+Prop+INNAQ+Der/nn:%>iinnaq	Z2Zmorf ;
-+Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:%>iinnavik	Z2-Zmorf ;
++Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:%>iinnavik	Z2_Zmorf ;
 +Sem/Geo+Prop+LIAR+Der/nn+Orth/Arch:%>iliaq	tp ;
 +Sem/Geo+Prop+LIAR+Der/nv:%>iliar	IV_r ;
 +Sem/Geo+Prop+LIAR+Der/nv+UTE+Der/vv:%>iliaap	HTR_UTE_SSAQ_ssi ;
@@ -3800,7 +3800,7 @@ LEXICON Z1geo_oqsZmorf
 		LEXICON Z1geo_oqsZmorf_MedPlur 
 !! ** Lexicon **@LEXNAME@**  Finland
 +Sem/Geo+Prop+INNAQ+Der/nn:%>iinnaq	Z2Zmorf ;
-+Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:%>iinnavik	Z2-Zmorf ;
++Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:%>iinnavik	Z2_Zmorf ;
 +Sem/Geo+Prop+LIAR+Der/nn+Orth/Arch:%>iliaq	tp ;
 +Sem/Geo+Prop+LIAR+Der/nv:%>iliar	IV_r ;
 +Sem/Geo+Prop+LIAR+Der/nv+UTE+Der/vv:%>iliaap	HTR_UTE_SSAQ_ssi ;
@@ -3816,7 +3816,7 @@ LEXICON Z1geo_oqsZmorf
 LEXICON Z1geo_oqs-nbestZmorf 
 !! ** Lexicon **@LEXNAME@**  Særlig katalog til lande i bestemt form som Spanien
 +Sem/Geo+Prop+INNAQ+Der/nn:^VCT%>aannaq	Z2Zmorf ;
-+Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:^VCT%>aannavik	Z2-Zmorf ;
++Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:^VCT%>aannavik	Z2_Zmorf ;
 +Sem/Geo+Prop+LIAR+Der/nn+Orth/Arch:^VCT%>aliaq	tp ;
 +Sem/Geo+Prop+LIAR+Der/nv:^VCT%>aliar	IV_r ;
 +Sem/Geo+Prop+LIAR+Der/nv+UTE+Der/vv:^VCT%>aliaap	HTR_UTE_SSAQ_ssi ;
@@ -3830,7 +3830,7 @@ LEXICON Z1geo_oqs-nbestZmorf
 LEXICON Z1geo_oqs-tbestZmorf 
 !! ** Lexicon **@LEXNAME@**  Særlig katalog til lande i bestemt form som Tyrkiet
 +Sem/Geo+Prop+INNAQ+Der/nn:^VCT%>aannaq	Z2Zmorf ;
-+Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:^VCT%>aannavik	Z2-Zmorf ;
++Sem/Geo+Prop+INNAQ+Der/nn+VIK+Der/nn:^VCT%>aannavik	Z2_Zmorf ;
 +Sem/Geo+Prop+LIAR+Der/nn+Orth/Arch:^VCT%>aliaq	tp ;
 +Sem/Geo+Prop+LIAR+Der/nv:^VCT%>aliar	IV_r ;
 +Sem/Geo+Prop+LIAR+Der/nv+UTE+Der/vv:^VCT%>aliaap	HTR_UTE_SSAQ_ssi ;
@@ -4255,7 +4255,7 @@ LEXICON Zateq_oqsZmorf
 +Sem/Hum+KKUT+Der/nn:%>ikkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@%>ikkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@%>ikkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:%>innguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:%>innguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:%>innguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:%>eqar IV_r ;
 +Sem/Hum+Prop+QAR+Der/nv+Orth/Alt+Use/-Spell:%>-eqar IV_r ;
@@ -4269,7 +4269,7 @@ LEXICON Zateq_oqsZmorf
 +Sem/Hum+KKUT+Der/nn+Orth/Alt+Use/-Spell:%>-kkut ZPropKKUTZ ; !alternativ stavning af fremmede navne 
 +Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+Use/-Spell:%>-kkormiu Proptp ;
 +Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:%>-kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn+Orth/Alt+Use/-Spell:%>-nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn+Orth/Alt+Use/-Spell:%>-nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn+Orth/Alt+Use/-Spell:%>-nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv+Orth/Alt+Use/-Spell:%>-qar IV_r ;
 +Sem/Hum+RUSAQ+Der/nn+Orth/Alt+Use/-Spell:%>-rusaq Proptp ;
@@ -4285,7 +4285,7 @@ LEXICON Zateq_numCZmorf
 +Sem/Hum+KKUT+Der/nn:%>-ikkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@%>-ikkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@%>-ikkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:%>-innguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:%>-innguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:%>-innguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:%>-eqar IV_r ;
 +Sem/Hum+RUSAQ+Der/nn:%>-erusaq Proptp ;
@@ -4301,7 +4301,7 @@ LEXICON Zateq_numVZmorf
 +Sem/Hum+KKUT+Der/nn:%>-kkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@%>-kkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@%>-kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:%>-nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:%>-nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:%>-nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:%>-qar IV_r ;
 +Sem/Hum+RUSAQ+Der/nn:%>-rusaq Proptp ;
@@ -4318,7 +4318,7 @@ LEXICON Z1ateq_iaqZmorf
 +Sem/Hum+KKUT+Der/nn:^T%>kkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@^T%>kkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@^T%>kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:^T%>nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:^T%>qar IV_r ;
 +Sem/Hum+SUAQ+Der/nn:^T%>rsuaq Z2suaq_ateqZ ;
@@ -4332,7 +4332,7 @@ LEXICON Z1ateq_iaĸZmorf
 +Sem/Hum+KKUT+Der/nn:^VCT%>ákut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@^VCT%>ákormio tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@^VCT%>ákormioĸ K ;
-+Sem/Hum+NNGUAQ+Der/nn:^VCT%>ánguaĸ Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:^VCT%>ánguaĸ Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:^VCT%>ánguákuluk tup- ;
 +Sem/Hum+SUAQ+Der/nn:^T%>rssuaĸ Z2suaq_ateqZ ;
 +Sem/Hum+TUQAQ+Der/nn:^T%>toĸaĸ Z1Prop+qaZ ;
@@ -4343,7 +4343,7 @@ LEXICON Z1ateq_ioqZmorf
 +Sem/Hum+KKUT+Der/nn:^T%>kkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@^T%>kkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@^T%>kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:^T%>nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:^T%>qar IV_r ;
 +Sem/Hum+SUAQ+Der/nn:^T%>rsuaq Z2suaq_ateqZ ;
@@ -4357,7 +4357,7 @@ LEXICON Z1ateq_naqZmorf
 +Sem/Hum+KKUT+Der/nn:^T%>kkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@^T%>kkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@^T%>kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:^T%>nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:^T%>qar IV_r ;
 +Sem/Hum+SUAQ+Der/nn:^T%>rsuaq Z2suaq_ateqZ ;
@@ -4371,7 +4371,7 @@ LEXICON Z1ateq_noqZmorf
 +Sem/Hum+KKUT+Der/nn:^T%>kkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@^T%>kkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@^T%>kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:^T%>nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:^T%>qar IV_r ;
 +Sem/Hum+SUAQ+Der/nn:^T%>rsuaq Z2suaq_ateqZ ;
@@ -4385,7 +4385,7 @@ LEXICON Z1ateq_meqZmorf
 +Sem/Hum+KKUT+Der/nn:^T%>kkut ZPropKKUTZ ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn:@C.Num@^T%>kkormiu tp ;
 @C.Num@+Sem/Hum+KKUT+Der/nn+MIU+Der/nn+Orth/Alt+N+Abs+Sg:@C.Num@^T%>kkormioq K ;
-+Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZ ;
++Sem/Hum+NNGUAQ+Der/nn:^T%>nnguaq Z1nnguaqZmorf ;
 +Sem/Hum+NNGUAQ+Der/nn+KULUK+Der/nn:^T%>nnguakkuluk tup- ;
 +Sem/Hum+Prop+QAR+Der/nv:^T%>qar IV_r ;
 +Sem/Hum+SUAQ+Der/nn:^T%>rsuaq Z2suaq_ateqZ ;
@@ -4686,7 +4686,7 @@ LEXICON ZPropKKUTZ !!= * @CODE@ kopieret fra ZkkutZ. Det meste af derivation udk
 +LISAAR+Der/nv+UTE+Der/vv:^T%<lisaarup XTuteXmorf ;
 +LISAR+Der/nv:^T%<lisar IV_r ;
 +NNGUR@U.Num.Pl@+Der/nv:^T%<nngor@U.Num.Pl@ IV_r ;
-+NNGUR@U.ObjNum.Pl@+Der/nv:^T%<nngor@U.ObjNum.Pl@ TV;
++NNGUR@U.ObjNum.Pl@+Der/nv:^T%<nngor@U.ObjNum.Pl@ TV ;
 +NNGUR+Der/nv+SAR@U.ObjNum.Pl@+Der/vv:^T%<nngorsar@U.ObjNum.Pl@ HTR_r_GAQ_i ;
 +NNGUR+Der/nv+UTE@U.ObjNum.Pl@+Der/vv:^T%<nnguup@U.ObjNum.Pl@ XTuteXmorf ;
 +PALAAR@U.Num.Pl@+Der/nv:^T%<rpalaar@U.Num.Pl@ IV_r ;
@@ -4738,13 +4738,13 @@ LEXICON Z1Prop+qaZ !!= * @CODE@ kopieret ind fra Z1+qaZ (tp), hvis størstedel e
 +U+Der/nv:^T%<u IV_voq ;
 +USAAR+Der/nv:^T%<usaar IV_r ;
 +Prop+Abs+Sg: Krestr ; !Z1+qaZ
-+Prop+Rel+Sg:^VCT%>qap Krestr ; !Z1+qaZ
-+Prop+Trm+Sg:^VCT%>qamut TrmVb ; !Z1+qaZ
-+Prop+Abl+Sg:^VCT%>qamit AblVb ; !Z1+qaZ
-+Prop+Lok+Sg:^VCT%>qami LokVb ; !Z1+qaZ
-+Prop+Aeq+Sg:^VCT%>qatut Krestr ; !Z1+qaZ
-+Prop+Ins+Sg:^VCT%>qamik Krestr ; !Z1+qaZ
-+Prop+Via+Sg:^VCT%>qakkut ViaVb ; !Z1+qaZ
++Prop+Rel+Sg:^VCT%<qap Krestr ; !Z1+qaZ
++Prop+Trm+Sg:^VCT%<qamut TrmVb ; !Z1+qaZ
++Prop+Abl+Sg:^VCT%<qamit AblVb ; !Z1+qaZ
++Prop+Lok+Sg:^VCT%<qami LokVb ; !Z1+qaZ
++Prop+Aeq+Sg:^VCT%<qatut Krestr ; !Z1+qaZ
++Prop+Ins+Sg:^VCT%<qamik Krestr ; !Z1+qaZ
++Prop+Via+Sg:^VCT%<qakkut ViaVb ; !Z1+qaZ
 
 LEXICON Proptp !!= * @CODE@ 
 +U+Der/nv:^T%<u IV_voq ;
@@ -4997,15 +4997,15 @@ LEXICON PropZ1Zmorf
         +Err/Sub+Prop+Abl+Pl+3PlPoss:%>-iinit         AblVb        ;
                            +Prop+Aeq:%>-tut           AeqVb       ;
                    +Err/Sub+Prop+Aeq:%>-itut          AeqVb       ;
-                           +Prop+Via:%>-kkut          ZkkutZ       ;
-                   +Err/Sub+Prop+Via:%>-ikkut         ZkkutZ       ;
+                           +Prop+Via:%>-kkut          ZkkutZmorf       ;
+                   +Err/Sub+Prop+Via:%>-ikkut         ZkkutZmorf       ;
                       +Prop+U+Der/nv:%>-u             IV_voq       ;
               +Prop+U+Der/nv+Err/Sub:%>-iu            IV_voq       ;
               +Prop+U+Der/nv+Err/Sub:%>-ju            IV_voq       ;
-               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex-iv      ;
-       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex-iv      ;
-               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex-tv      ;
-       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex-tv      ;
+               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex_iv      ;
+       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex_iv      ;
+               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex_tv      ;
+       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex_tv      ;
                +Prop+KKUUTAAT+Der/nn:%>-kkuutaat      tptmorf      ;
        +Prop+KKUUTAAT+Der/nn+Err/Sub:%>-ikkuutaat     tptmorf      ;
                     +Prop+LIR+Der/nv:%>-ler           HTR_ir_GAQ_i ;
@@ -5082,10 +5082,10 @@ LEXICON PropZ1CZmorf !type KNR og KNR1
                       +Prop+U+Der/nv:%>-iu             IV_voq       ;
               +Prop+U+Der/nv+Err/Sub:%>-u            IV_voq       ;
               +Prop+U+Der/nv+Err/Sub:%>-ju            IV_voq       ;
-               +Prop+KKUUTAAR+Der/nv:%>-ikkuutaar      flex-iv      ;
-       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-kkuutaar     flex-iv      ;
-               +Prop+KKUUTAAR+Der/nv:%>-ikkuutaar      flex-tv      ;
-       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-kkuutaar     flex-tv      ;
+               +Prop+KKUUTAAR+Der/nv:%>-ikkuutaar      flex_iv      ;
+       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-kkuutaar     flex_iv      ;
+               +Prop+KKUUTAAR+Der/nv:%>-ikkuutaar      flex_tv      ;
+       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-kkuutaar     flex_tv      ;
                +Prop+KKUUTAAT+Der/nn:%>-ikkuutaat      tptmorf      ;
        +Prop+KKUUTAAT+Der/nn+Err/Sub:%>-kkuutaat     tptmorf      ;
                     +Prop+LIR+Der/nv:%>-iler           HTR_ir_GAQ_i ;
@@ -5161,10 +5161,10 @@ LEXICON PropZ1VZmorf !type Inu:IT
               +Prop+U+Der/nv+Err/Sub:%>-ju            IV_voq       ;
               +Prop+KKUT@U.Num.Pl@+Der/nn:%>-kkut@U.Num.Pl@ ZPropKKUTZ ;
 @C.Num@+Prop+KKUT+Der/nn+MIU+Der/nn:@C.Num@%>-kkormiu tp ;
-               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex-iv      ;
-       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex-iv      ;
-               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex-tv      ;
-       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex-tv      ;
+               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex_iv      ;
+       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex_iv      ;
+               +Prop+KKUUTAAR+Der/nv:%>-kkuutaar      flex_tv      ;
+       +Prop+KKUUTAAR+Der/nv+Err/Sub:%>-ikkuutaar     flex_tv      ;
                +Prop+KKUUTAAT+Der/nn:%>-kkuutaat      tptmorf      ;
        +Prop+KKUUTAAT+Der/nn+Err/Sub:%>-ikkuutaat     tptmorf      ;
                    +Prop+LIAR+Der/nv:%>-liar IV_r ; !PL20241126
@@ -5200,5 +5200,4 @@ LEXICON PropZ1VZmorf !type Inu:IT
         
 !flag section for spellchecker to reduce overgeneration
 LEXICON prop_u
-< "@U.ja.OFF@" "@U.nga.OFF@" "@U.copula.ON@" > flex-iv_voq ; !IV_voq
-!blocks: Avatauiuserput
+< "@U.ja.OFF@" "@U.nga.OFF@" "@U.copula.ON@" > flex_iv_voq ; !IV_voq, blocks: Avatauiuserput

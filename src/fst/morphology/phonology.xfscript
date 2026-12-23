@@ -30,8 +30,8 @@ define Vow [ a|e|i|i2|i3|o|u|í|á|ú|î|â|û|ê|ô|ĩ|ã|ũ ] ;
 
 
 echo <<< Consonants >>>
-define Cns [ c2|c|d|f|g|g2|g3|g4|g5|h|j|j2|ĸ|k|l|m |
-             n|p|q|r|r2|s|t|%{t2%}|v ]  ;  
+define Cns [ c2|c|d|f|f2|g|g2|g3|g4|g5|h|j|j2|ĸ|k|l|m |
+             n|n2|p|q|r|r2|s|t|%{t2%}|t3|v|v2 ]  ;  
 
 
 echo <<< Segments >>>
@@ -46,7 +46,7 @@ define OpenVowel [e|o] ;
 
 echo <<< Dummy symbols >>>
 define Border [ %> | %< ] ;
-define Dummy [ «|»|%^|%^ALTINF|Border|%^CLIT|%^CVqT|%^EPH|%^FUS|%^GEM|%^GEMEQ|%^GEMS|%^Loan|%^POSST|%^ProgI|%^PROP|%^ST|%^T|%^VCT|%^VT ] ;
+define Dummy [ «|»|%^|%^ALTINF|Border|%^CLIT|%^CVqT|%^EPH|%^GEM|%^GEMEQ|%^GEMS|%^Loan|%^POSST|%^ProgI|%^PROP|%^ST|%^T|%^VCT|%^VT ] ;
 define InflBorderDel [ %^GEM|%^GEMC|%^GEMEQ|%^GEMS|%^Loan ] -> 0 ;
 define InflBorderDel2 %< -> %> ; !normalization of morpheme boundary
 
@@ -54,84 +54,104 @@ define InflBorderDel2 %< -> %> ; !normalization of morpheme boundary
 echo <<< Morphophonemic rules >>>
 echo <<< Propernouns >>>
 define CHtrunkering [ c h -> 0 || i _ %^T %< {up} ] ;   !Heinrich -> Heinriup
-define roĸ [ o -> 0 || r _ ĸ %^VCT %> u [m|p] ] ;       !Aĸajaroĸ+Rel -> Aĸajarĸup, Aĸajaroĸ+Trm -> Aĸajarĸumut
-define uaĸ [ u a ĸ %^VCT %> u p -> û p ] ;              ! suaĸ+Rel -> sûp og nguaĸ+Rel -> ngûp
-define ssuaĸ1 [ ĸ -> r || u a _ %> m ] ;                !suaĸ+Trm -> ssuarmut/ -rmi etc.
+define roĸ [ o -> 0 || r _ ĸ %^VCT %< u [m|p] ] ;       !Aĸajaroĸ+Rel -> Aĸajarĸup, Aĸajaroĸ+Trm -> Aĸajarĸumut
+define uaĸ [ u a ĸ %^VCT %< u p -> û p ] ;              ! suaĸ+Rel -> sûp og nguaĸ+Rel -> ngûp
+define ssuaĸ1 [ ĸ -> r || u a _ %< m ] ;                !suaĸ+Trm -> ssuarmut/ -rmi etc.
 
 
 echo <<< Sound alternations >>>
-define AltNegInf [ n -> 0 || r %> %^ALTINF _ a ] ;
 
-define g2toX [ g2 -> %^FUS [ n n g ] || [k|p|t] %^CLIT _ ,,
-               g2 -> g               || Uvular [%>|%^CLIT] _ ,,
-               g2 -> %^FUS g         || [ p|k ] %> _ ] ;
+define gtoX  [ g2 -> g || {ssa} %< _ {uk} .#. ] .o.
+             [ g2 -> [ g|0 ] || .#. [ {pi}|{su} ] %< _ {uk} .#. ] .o.
+             [ g2 -> [ g|0 ] || i %< _ {uk} .#. ] .o.
+             [ g2 -> [ g|j|0 ] || [? - s] u %< _ {uk} .#. ] .o.
+             [ g2 -> [ g|j ] || a %< _ {uk} .#. ] .o.
+             [ g2 -> 0 || Uvular [%>|%<|%^CLIT] _ ] .o.            !g2-1
+             [ [ [k|p|t] %^CLIT g2 ] -> [ n n g ] ] .o.            !g2-2
+             [ [ [ p|k ] [ %>|%< ] g2 ] -> g ] .o. [ g2 -> g ] .o. !g2-3
+!g2 bruges i lexc-filerne både ved +Imp, ved +N+Abs+Sg+1SgPoss, ved suffikset +GE+Der/nv, samt ved det enklitiske partikel +GUUQ
+![ fusion ved uvulær og konsonantstamme ]:
+!g2-1: qimmera	qimmeq+N+Abs+Sg+1SgPoss, qimmeraa	qimmeq+GE+Der/nv+Gram/TV+Gram/TV+V+Ind+3Sg+3SgO, aggerit	agger+Gram/IV+Gram/IV+V+Imp+2Sg, qimmerooq	qimmeq+N+Abs+Sg+GUUQ
+!g2-2: +GUUQ: kaminngooq	kamik+N+Abs+Sg+GUUQ, kamiunngooq	kamik+Gram/str+N+Rel+Sg+GUUQ, angunngooq	angut+N+Abs+Sg+GUUQ 
+!g2-3: kamiga	kamik+N+Abs+Sg+1SgPoss, kamigaa	kamik+GE+Der/nv+Gram/TV+V+Ind+3Sg+3SgO, qamiguk	qamip+Gram/TV+Gram/TV+V+Imp+2Sg+3SgO
 
-define g3toX [ g3 i -> 0 || i      %> _ ,,
-               g3 i -> j || [u|a]  %> _ ,,
-                 g3 -> 0 || i      %> _ u ,,
-                 g3 -> j || [a|u]  %> _ u ,,
-                 g3 -> g || Uvular %> _ ] ;
+             [ g3 -> 0 || i      %> _ u ,,                !g3-1
+               g3 -> j || [a|u]  %> _ u ,,                !g3-2
+               g3 -> 0 || Uvular %> _ ,,                  !g3-3
+               g3 -> 0 || %> i _ u ] .o. [ g3 -> g ] .o.
+!g3 bruges ved suffikserne: +GUMA+Der/vv, +GUMINAR+Der/vv, +GUMINAALLI+Der/vv, +GUNAR+Der/vv, +GUNNAIR+Der/vv, +GUNNAR+Der/vv
+!g3-1: aniumavoq	ani+Gram/IV+GUMA+Der/vv+V+Ind+3Sg
+!g3-2: takujumavaa	taku+Gram/TV+GUMA+Der/vv+V+Ind+3Sg+3SgO, aalajumavoq	aala+Gram/IV+GUMA+Der/vv+V+Ind+3Sg
+!g3-3: oqarumavoq	oqar+Gram/IV+GUMA+Der/vv+V+Ind+3Sg
+
 
 !g4uk introduceret 7.6. for specifikt at haandtere dobbeltformer som takuuk og takujuk
-define g4toX [ g4 -> 0 || [i|u]  %> _ ,,
-               g4 -> j || a      %> _ ,,
-               g4 -> g || Uvular %> _ ] ;
+             [ g4 -> 0 || [i2|i|u]  %< _ ,,               !g4-1
+               g4 -> j || a      %< _ ,,                  !g4-2
+               g4 -> 0 || Uvular %< _ ] .o.               !g4-3
+!g4 bruges ved +Imp:
+!g4-1: iliuk	ili+Gram/TV+V+Imp+2Sg+3SgO, takuuk	taku+Gram/TV+V+Imp+2Sg+3SgO
+!g4-2: ilajuk	ila+Gram/TV+V+Imp+2Sg+3SgO
+!g4-3: qileruk	qiler+Gram/TV+Gram/TV+V+Imp+2Sg+3SgO
 
-define gtor [ g -> 0 || Uvular [%>|%^CLIT] _ ] ;
+[ [ n n g i p %< g a %< ] -> [ n n g i n %< n a %< ] || _ [ {ma}|{mik}|{mi}|{ssi}|{tta}|v2 i t ] ] .o.
 
+[ g -> 0 || Uvular [ %>|%< ] _ ,,
+  g -> k || [p|k ] [ %>|%< ] _ ] ;
+
+define gijartur [ g5 -> 0 || i     %> _ ,,     !g5-1
+                  g5 -> 0 || [a|u] %> _ ,,     !g5-2
+                  g5 -> 0 || r     %> _ ,,     !g5-3
+                  g5 -> k || p     %> _ ] .o.  !g5-4
+                [ j2 -> 0 || i     %> _ ,,     !j2-1
+                  j2 -> j || [a|u] %> _ ,,     !j2-2
+                  j2 -> i || r     %> _ ,,     !j2-3
+                  j2 -> i || k        _ ] ;    !j2-4
 !g5j2 +GIARTUR+Der/vv -> artor (efter i), jartor (efter a og u), iartor (efter r), kiartor (efter k/t, dvs. p, i lexc-filerne)
+!g5-1 + j2-1: iliartorpaa	ili+Gram/TV+GIARTUR+Der/vv+Gram/TV+V+Ind+3Sg+3SgO
+!g5-2 + j2-2: ilajartorpaa	ila+Gram/TV+GIARTUR+Der/vv+Gram/TV+V+Ind+3Sg+3SgO
+!g5-3 + j2-3: oqariartorpoq	oqar+Gram/IV+GIARTUR+Der/vv+Gram/IV+V+Ind+3Sg
+!g5-4 + j2-4: kamakkiartorpoq	kamap+Gram/IV+GIARTUR+Der/vv+Gram/IV+V+Ind+3Sg
 
-define g5toX [ g5 -> 0 || i     %> _ ,,
-               g5 -> 0 || [a|u] %> _ ,,
-               g5 -> 0 || r     %> _ ,,
-               g5 -> 0 || i2    %> _ ,,
-               g5 -> k || p     %> _ ] ;
-
-define j2toX [ j2 -> 0 || i     %> _ ,,
-               j2 -> j || [a|u] %> _ ,,
-               j2 -> i || r     %> _ ,,
-               j2 -> i || k        _ ] ;
 
 echo <<< Metathesis and schwa deletion then gemination  >>>
 !i2 introduceret 4.juni for at haandtere ateq, tupeq, aleq typer i samme paradigme
-define metagem [ [ u l i2 q ] -> [ o r l ],
+define metagem [ [ u l i2 q ] -> %> [ o r l ],
                    [ l i2 q ] -> %> [ r l ],
                    [ p i2 q ] -> %> [ q q ],
-                   [ t i2 q ] -> %> [ q q ] || _ %> Vow ] ; !den mærkelige morfemgrænse tilføjet 20170628 for at forebygge *qiqqa
+                   [ t i2 q ] -> %> [ q q ] || _ %< Vow ] ; !den mærkelige morfemgrænse tilføjet 20170628 for at forebygge *qiqqa
 
 
 echo <<< Alternations - Vowels >>>
 
-define VowelLowering [ [ i i ]                -> [ e e ] ,                                  !*kujataaniersoq
+define VowelLowering [ [ i (%^T) (%>) i ]     -> [ e e ] ,                                  !*kujataaniersoq
                        [ i %> ( %^ProgI ) i ] -> [ e e ] ,                                  !(pl) ( %^ProgI ) paa venstre af hensyn til progressiv ass. ved i
-                       [ u %> o ]             -> [ o o ] ,                     
+                         i -> e  || _ (\Segment) ([ %^CVqT|%^T ]) [ %>|%< ] (%^ProgI) (\Segment|e) Uvular ,,
+                       [ u (%^T) %> o ]       -> [ o o ] ,
                        [ u ( Dummy ) %> u ]   -> [ o o ] ,
                        [ u u ]                -> [ o o ] ,
-                       u -> o ,                                                             !*saniatiguorpugut
-                       i -> e || _ (\Segment) %> (\Segment|OpenVowel) Uvular ] ;
+                       u -> o || _ (\Segment) ([ %^CVqT|%^T ]) [ %>|%< ] (%^ProgI) (\Segment|o) Uvular ] ; !*saniatiguorpugut
 
-define VowelRaising  [ [ e e ] -> [ i i ] ,                                                 !*taareigaq
-                       [ o o ] -> [ u u ] ,
-                             o -> u ,                                
-                       [ o u ] -> [ u u ] || _ (%^T) [%>|%^CLIT] [NonUvular|CloseVowel|a] ] ; !*naammattougaqarpoq, Farao+LI -> Farauli
-
-define VowelRaising2 [ e -> i || _ (%^T) %> (%^CLIT) [NonUvular|CloseVowel|a| o %> ] ] ;    !o grundet qimmiorusup-
-
-define VowelRaising3 [ o -> u || _ (%^T) %> e ] ;                                           !xxsueruppoq
+define VowelRaising [ [ e e ] -> [ i i ] || _ (%^T) [ %>|%< ] [ NonUvular|CloseVowel ] ,, !*taareigaq
+                      [ o o ] -> [ u u ] || _ (%^T) [ %>|%< ] [ NonUvular|CloseVowel|a ] ,,
+                      e -> i             || [ Cns|u ] _ (%^T) [ %>|%< ] (%^ProgI) [ NonUvular|CloseVowel|a ] ,, !qimmiusaarpoq
+                      e -> i             || i %^T %> _ %^T %> NonUvular ,, !+Gram/Hyb+IR
+                      o -> u             || u %^T %> _ %^T %> NonUvular ,, !+Gram/Hyb+UR+Der/n
+                      o -> u             || [ Cns|CloseVowel ] _ (%^T) [ %>|%<|%^CLIT ] (%^ProgI) [ NonUvular|CloseVowel|a|e ] ] ; !takitigisokkaarlugit -> takitigisukkaarlugit, !xxsueruppoq
 
 
 echo <<< Progressive Vowel Assimilation >>>
 
-define progressivVassimilering [ [ u|o|i|e ] -> a || a (%^T) %> _ (%>) (Dummy) Cns ] ;
+define progressivVassimilering [ [ u|o|i|e ] -> a || a (%^T) [ %>|%< ] (%^ProgI) _ ([%^T|%^CVqT]) ([ %>|%< ]) (Dummy) Cns ,,
+                                           u -> a || a %^T %> _ g (%^T) %> {inna} ] ; !kinguarsaat^T%>u
 
 define htrass [ i -> a || a (Cns) %^T %> _ %> ] ; ! HTR i asaiartortariaaruppoq -> asaajartortariaaruppoq, før g5j2 +GIARTUR+Der/vv
 !20100117 (pl) ProgI for at haandtere allaffeeraq men viinniaraq
 
-define ProgressivIA [ Vow (->) e || [ e|i ] ( %^T ) %> %^ProgI _ Uvular ] ;
+define ProgressivIA [ Vow (->) e || [ e|i|i2 ] ( %^T ) %> %^ProgI _ Uvular ] ;
 
-define clitisVAssimilation [ Vow -> a || a ( %> ) %^CLIT _ ] ;
-
-define clitisAass [ i -> a || a _ %^CLIT ] ;
+define clitisVAssimilation [ Vow -> a || a ( %> ) %^CLIT _ ,,
+                             i -> a   || a _ %^CLIT ] ;
 
 define progru [ u (->) i || i ( %^T ) %> %^ProgI _ ,,
                 u (->) i || [ e|i ] Cns %^T %> %^ProgI _ ,,
@@ -141,18 +161,28 @@ define progru [ u (->) i || i ( %^T ) %> %^ProgI _ ,,
 echo <<< Alternations - Schwa >>>
 !the normal schwa called i2 noun_to_noun.lexc: 0:i2 before verbalizers, stem final null in Abs Sg
 
-define schwaltos l -> [ l|%^l ] || t i2 %^T %> _ [{er}|{eri}|{ersor}|{iup}|{iuup}|{ior}] ( %^T ) %> ; 
+define schwaltos [ l -> [ l|%^l ] || t i2 %^T %> _ [{er}|{eri}|{ersor}|{iup}|{iuup}|{ior}] ( %^T ) [%>|%<|.#.] ,,
+                   l -> [ l|%^l ] || t i2 %^T %> _ [ i a | i i ] ] ; !pilersaarusiassatut, takussutissiisartut 
 !fusion t+schwa+l -> t+l=s (certain suffixes w/initial l): 
 !+LIR+Der/nv -ssutilerpaa -ssuserpaa (naqissuserpaa), +LIUR+Der/nv -ssutiliorpoq, -ssusiorpoq (akissusiorpoq)
 
-define schwatoX [ i2 -> 0 || t _ %^T %> %^l [{er}|{eri}|{ersor}|{iup}|{iuup}|{ior}] ( %^T ) %> ,,
-                  i2 -> i || _ ( %^T ) ( %> ) NonUvular ,,
-                  i2 -> i || _ %> j2 ,,
+define schwatoX [ i2 -> 0 || t _ %^T %> %^l [{er}|{eri}|{ersor}|{iup}|{iuup}|{ior}] ( %^T ) [%>|%<|.#.] ,,
+                  i2 -> 0 || t _ %^T %> %^l [ i a | i i ] ,,
+                  i2 -> 0 || t _ %> r2 ,,
+                  i2 -> i || _ ( %^T ) ( [ %>|%< ] ) [ NonUvular-c2-v2] ,,  !%< grundet opstillingen ved +LIK+Dernn
+                  i2 -> i || _ %< c2 [ m|n|p ] ,,
+                  i2 -> i || _ %^ %^ %> g5 j2 ,,
+                  i2 -> i || _ %< i t ,,
                   i2 -> e || _ ( %^T ) ( %> ) Uvular ,, 
+                  i2 -> i || _ ( %^T ) ( %> ) ( %^ProgI ) Vow ,,
                   i2 -> a || _ ( %^T ) ( %> ) Vow ,,
+                  i2 -> a || _ %< i .#. ,,
+                  i2 -> a || %< g _ %< Vow ,,
+                  i2 -> i || %< g _ %< Cns ,,
                   i2 -> 0 || _ .#. ] ;
 
-define fricat %^l -> s || %^T %> _ [{er}|{eri}|{ersor}|{iup}|{iuup}|{ior}] ( %^T ) [%>|%<] ; !-ssuserpaa
+define fricat [ %^l -> s || %^T %> _ [{er}|{eri}|{ersor}|{iup}|{iuup}|{ior}] ( %^T ) [%>|%<|.#.] ,,
+                %^l -> s || %^T %> _ [ i a | i i ] ]; !-ssuserpaa
 
 !schwa 2 called i3, nouns.lexc i3 (Z1eZmorf) where the stem final schwa is 'i' and not null in Abs Sg
 !TODO later: inflections, i3 -> a is not optimal at the moment by 3SgPoss for example, it is handled w/Vow deletion
@@ -168,24 +198,51 @@ define schwa2toX [ i3 -> i || _ %^T %> %^ProgI ,,
 echo <<< Alternations - Consonants >>>
 echo <<< Recessive consonants >>>
 
-define recessiveAFTCns [ r2 -> 0 ,
-                     %{t2%} -> 0 || Cns [%>|%^CLIT] _ ] ;   !{t2} because neither t2 nor ^t2 would work
+define recessiveCns [ r2 -> r , !recessive konsonanter
+                  %{t2%} -> t ,
+                      f2 -> f || Vow [%>|%^CLIT] _ ] .o.
+      [ [ r2|%{t2%}|f2 ] -> 0 || Cns [%>|%^CLIT] _ ] ;  
 
-define recessiveAFTVow [ r2 -> r ,
-                     %{t2%} -> t || Vow [%>|%^CLIT] _ ] ;  !{t2} because neither t2 nor ^t2 would work
+!recessive konsonanter ved modi
+define c2toX [ [ i2 %< c2 l u ] -> [ a %< l u ] ] .o. 
+             [ c2 -> [ n|0 ] || .#. [ {pi}|{su} ] %< _ n2 ] .o.
+             [ c2 -> [ n|0 ] || .#. [ {pi}|{su} ] %< _ {nak} .#. ] .o. !pinnak
+             [ c2 -> l || [Vow-i2] %< _ l u ,,
+               c2 -> m || Vow %< _ m a ,,
+               c2 -> p || Vow %< _ p a ,,
+               c2 -> 0 || Cns %< _ ] .o. 
+               [ c2 -> 0 ] ;
 
+echo <<< morphophonemic alternations >>>>
+
+define alternatingT [ t3 -> s       || [ {er} | g2 i p | g2 i i p |  {qip} | {rip} | {sip} | {vip} | .#. m a n i p ] %> _ [ o|u ] ([ q|r ]) (%^T) ([ %>|%< ]) ,, !erinagissoq, peqqissoq, qaallorissoq, qaffasissoq, pillagunavissoq, silagissutut, manissoq
+                      t3 -> s       || e r %> i p %< _ ,, !sikkernerissunik 
+                      t3 -> t       || Cns %> _ ,,
+                      t3 -> t       || p %^ %< _ a ,, !caret sat ind ved intransitive konsonantstammer p %^ som er it-stammer -> tsoq og ikke ttoq ved participium 
+                      t3 -> s       || Vow %> _ ,,
+                      t3 -> s       || [ a|i|u|{qip}|{rip}|{sip}|{vip}| .#. m a n i p ] %< _ ,,
+                      t3 -> [ s|t ] || {er} %< _ u ,, !t medtaget her grundet pisiarineqarsimalereertut ingen analyse i regression når kun s, men så kommer der oqallinnertugut - det må tages op til overvejelse
+                      t3 -> s       || {er} %< _ a ,,
+                      t3 -> t       || %> r %< _ ,,
+                      t3 -> t       || [ a|o ] r %< _ [ a|u ] ,,
+                      t3 -> t       || p %< _ ] .o. [ [ p %^ %< t3 u ] -> [ t s u ] ] ;
+
+define n2toX [ n2 -> n || [{qina}|{ssa}] %< _ ] .o. 
+             [ n2 -> n || %< n _ a %<] .o. !pinnagu osv. +ContNeg
+             [ n2 -> [ g2|n ] || %< _ a (%<) [ {ni}|{ta}|{tik}|{si}|{sigit}|{siuk} ] ] .o. [ n2 -> n ] ; !+ContNeg [20261014 (%<) midlertidigt da AltNegInf og ^ALTINF sløjfet]
 
 echo <<< Nasalization >>>
 
 define nasalization [ k -> [ n g ] ,
                       p -> m ,
-                      t -> n || _ %^CLIT [a|u] ] ;
+                      t -> n || _ %^CLIT [a|u] ,,
+                      m -> n || %< g u %< _ i ] ;
 
 
 echo <<< Assibilation >>>
 
-define assibilation [ t -> s || t %> _ [ i|e ] ,,
-                      t -> s || i %^POSST (%>) _ ] ;
+define assibilation [ t -> s || t [ %>|%< ] _ [ i|e ] ,,
+                      t -> s || i %^POSST ([%>|%<]) _ ] ;
 
 define ttaaqAssibilering [ [ t t ] -> [ s s ] || i %^CLIT _ ] ;
 
@@ -193,37 +250,58 @@ define ttaaqAssibilering [ [ t t ] -> [ s s ] || i %^CLIT _ ] ;
 echo <<< Fricativization >>>
 
 define frikativisering [ Kra -> r || Vow _ [%> Segment|%^CLIT] ,,
-                         Kra -> r || _ ( %> ) %^CLIT [ m|l ] ] ;
+                         Kra -> r || %< _ %^CLIT ,,                       !+3Sg
+                         Kra -> r || Vow _ %< Segment ,,
+                         Kra -> r || _ ( [ %>|%< ] ) %^CLIT [ m|l ] ] ;
 !toqqit -> *toqrit
 !ajoqaaq -> *ajoraaq
 
 
 echo <<< Stopping >>>
-!tilfoejet efter 16.10. for skyld innar efter langt a. Skal komme foer aVepentese
 
-define c2v [ c2 %> v -> p p || Vow _ Vow ] ;
-!tilfoejet efter 16.10. (17.11.06) for at bringe LIR-TAQ uden om qgFusion
-
-define IndikativVu [ v -> p || [ p|r ] %> _ [ u|i|a|o ] ] ;
-
+define vtoX [ [ i2 %< v2 a %< ] -> [ i %< v a %< ] || _ [ {anga}|{annga}|a .#.|{asi}|{at} .#.|{atigut}|{atit}|{atsit}|{gut}|i .#.|{kka}|{kkit}|{ra}|{rma}|{rput}|{rsi}|{si}|{ssinga}|{ssi}|{atigut}|{tit}|{tsigit}|{tsigut}|t|{vut} ] ,,
+              [ i2 %< v2 a %< ] -> [ a %< a %< ] || _ [ {gut}|{kka}|{kkit}|{ra}|{rma}|{rput}|{rsi}|{si}|{ssi}|{ssinga}|t|{tit}|{tsigit}|{tsigut}|{vut} ] ,,
+              [ i2 %< v2 a %< ] -> a            || _ [ a .#.|a %^CLIT l u|a t %^CLIT l u|{anga}|{annga}|{asi}|{at} .#.|{atigut}|{atit}|{atsit}|i .#. ] ,,
+              [ i2 %< v2 i %< ] -> [ i %< v i %<]|[ a %< a %< ]        || _ [ {sigut}|{singa}|{sigit}|{siuk}|{sigut}|{nga}|{git}|{uk} ] ,,
+              [ i2 %< v2 u %< ] -> [ a %< a %< ]               || _ [ {gut}|{nga}|Uvular|{si}|t .#.|{tit} ] ,,
+              [ i2 %< v2 i ] -> [ [ a %< a ]|[ i %< v i ] ]    || _ t ,,
+              [ i2 %< v2 i ] -> [ a %< a ]                     || _ {si} ,, 
+              [ i2 %< v2 a ] -> [ [ a %< a ]|[ i %< v a ] ]    || _ .#. ,, 
+              [ i2 %< v2 a ] -> [ [ a %< a ]|[ i %< p p a ] ]  || _ t .#. ] .o.
+              [ [ q i n a %< v2 u %< ] -> [ [ q i n a %< v u %< ]|[ q i n a %< a %< ] ] || _ [ {gut}|{nga}|Uvular|{si}|{tit} ] ] .o.
+              [ [ s s a %< v2 u %< ] -> [ s s a %< a %< ] || _ [ {gut}|{nga}|Uvular|{si}|{tit} ] ] .o.
+              [ v2 -> 0       || u %> _ ,,                                                  !+VALLAAQ+Der/vn
+                v2 -> v       || [ a|i ] %> _ ,,                                            !+VALLAAQ+Der/vn
+                v2 -> p       || Cns %> _ ,,                                                !+VALLAAQ+Der/vn
+                v2 -> v       || Vow %< _ i %< ,,
+                v2 -> p       || Cns %< _ i %< ,,
+                v2 -> v       || [ a|i|u ] %< _ u %< [ {gut}|{nga}|Uvular|{si}|{tit} ] ,,   !+Ind: +1Sg +2Sg +3Sg verb_itr_pers_num | ændret q til Uvular grundet frikativisering
+                v2 -> v       || [ a|i|u ] %< _ u g u [ t|k] ,,                             !+Ind: +1Du, +Int: +1Pl
+                v2 -> p       || Cns %< _ u %< [ {gut}|{nga}|Uvular|{si}|t|{tit} ] ,,       !+Ind: +1Sg +2Sg +3Sg verb_itr_pers_num
+                v2 -> p       || Cns %< _ u g u [ t|k] ,,                                   !+Ind: +1Du, +Int: +1Pl
+                v2 -> [ p p ] || Vow %< _ u %< t [ [? - i]|.#. ] ,,                         !+Ind: +3Pl verb_itr_pers_num
+                v2 -> v       || [ a|i ] %< _ [ a .#. | a [? - t] |{isi}|{iit}|{it} ] ,,    !+Int: +2Sg +2Pl +3Sg
+                v2 -> 0       || u %< _ [ a .#. | a [? - t] |{isi}|{iit}|{it} ] ,,          !+Int: +2Sg +2Pl +3Sg
+                v2 -> p       || i p %< _ {it} ,,                                           !+Int: +2Sg
+                v2 -> p       || Cns %< _ ,,
+                v2 -> [ p p ] || Vow %< _ a t ,,                                            !+Int: +3Pl
+                v2 -> p       || Cns %< _ a %< ] ;                                          !+Ind transitiv
 
 echo <<< Regressive consonant assimilation >>>
 
-define gtok [ g|g3 ] -> k || [p|k ] %> _ ;
-
-define regrass [ NonUvular -> p || Vow _ %> v ,, !regressiv assimilation - konsonanter
-                 NonUvular -> m || Vow _ %> m ,,
-                 NonUvular -> m || _ (%>) %^CLIT m ,,
-                 NonUvular -> n || Vow _ [ %>|%^POSST ] ([ %^ALTINF|%> ]) n ,,
-                 NonUvular -> k || Vow (%>) _ (\Segment) [ %>|%< ] k ,,
-                 NonUvular -> l || Vow _ %> l ,,
-                 NonUvular -> l || _ ([ %>|%^POSST ]) %^CLIT l ,,
-                 NonUvular -> f || Vow _ %> f ,,
-                 NonUvular -> p || Vow _ %> p ,,
-                 NonUvular -> r || Vow _ %> r ,,
-                 NonUvular -> s || Vow _ [ %> ] (\Segment) s ,,
-                 NonUvular -> t || Vow _ [%>|%^CLIT] t ] ;
-define ctoq Cns -> q || Vow _ (\Segment) %> q ;
+define regrass [ NonUvular -> p || Vow _ (%^T) [ %>|%< ] v ,, !regressiv assimilation - konsonanter
+                 NonUvular -> m || Vow _ (%^T) [ %>|%< ] m ,,
+                 NonUvular -> m || _ (%^T) (%>) %^CLIT m ,,
+                 NonUvular -> n || Vow _ (%^T) [ %>|%<|%^POSST ] ([ %^ALTINF|%>|%< ]) n ,,
+                 NonUvular -> k || Vow (%^T) (%>) _ (\Segment) [ %>|%< ] k ,,
+                 NonUvular -> l || Vow _ (%^T) [ %>|%< ] l ,,
+                 NonUvular -> l || _ (%^T) ([ %>|%<|%^POSST ]) %^CLIT l ,,
+                 NonUvular -> f || Vow _ (%^T) %> f ,,
+                 NonUvular -> p || Vow _ (%^T) [ %>|%< ] p ,,
+                 NonUvular -> r || Vow _ (%^T) %> r ,,
+                 NonUvular -> s || Vow _ (%^T) [ %>|%< ] (\Segment) s ,,
+                 NonUvular -> t || Vow _ (%^T) [%>|%<|%^CLIT] t ] .o.
+                       [ r -> q || _ %^VCT %< q ] ; !ikke regressiv assimilation per se, burde laves om til geminering senere
 
 
 echo <<< Gemination >>>
@@ -235,7 +313,8 @@ define Qogeminering [ o q -> q u ||Vow _ %> %^ST ] ;
 
 echo <<< Gemination - Inflections >>>
 
-define geminationEQ l -> [ l l ], s -> [ t s ] || [ Vow|%^T ] ( %> ) _ Vow Cns %^GEMEQ %^T %> NonUvular ; !PL20200717
+define geminationEQ [ l -> [ l l ], s -> [ t s ] || [ Vow|%^T ] ( %> ) _ Vow Cns %^GEMEQ %^T %> NonUvular ,, !PL20200717
+                      l -> [ l l ] || %^T %< _ a %< t .#. ] ; 
 
 define geminationS (r) g -> [ k k ],
                        j -> [ t s ],
@@ -279,45 +358,34 @@ define geminationLoan2 [ b %- -> [ b %- b i ],
 echo <<< Deletions >>>
 
 !###### TEMPORARY!
-define schwacaret [ i2 -> i || _ %^ %^ %> g5 ,,
-                    i2 -> 0 || _ %^ ] ;
+define schwacaret [ i2 -> 0 || _ %^ ] ; !fjernet i2 -> i || _ %^ %^ %> g5 ,, -> tilføjet i schwatoX
 !temporary dummy to remove i2 before inflections (LEXICON HTR_schwa_SAQ_nnip), will be fixed later
 !together with the caretcaret rule further down
 !######
 
-define gaqTrunc [ r -> 0 || [a|e|o] _ %^T %> g a ] ;
 
-define CnsReduktion [ Cns -> 0 || _ %> ( \Segment ) s s ] ;
+define trunkering [ Cns -> 0 || _ (%^) %^T ( [ %>|%< ] ) ] ;
 
-define c2slet [ c2 -> 0 || Cns _ %> ] ;
+define Possessortrunc [ t -> 0 || [ o|u|i|e|{aaq} ] (Cns) (%^T) %< i _ %^POSST ] ;
 
-define trunkering [ Cns -> 0 || _ %^T ( %> ) ] ;
-
-define fus [ [k|p|t|Uvular] -> 0 || _ [%>|%^CLIT] %^FUS ] ;
-
-define Possessortrunc [ i t -> i || [ o|u|i|e ] (Cns) (%^T) %> _ %^POSST ] ;
-
-define PossessortruncLangvokal [ t -> 0 || a a q %^T Border i _ %^POSST ] ;
-! PL20250512 snæver regel til bl.a. angajoqqaavi for *angajoqqaavit
-
-define geminationfusion g a q %^GEMS %^T %> l -> k k || [ Segment - r - q ] _ [ e|i ] [ Cns - k ];
+define geminationfusion g a q %^GEMS %^T %< l -> k k || [ Segment - r - q ] _ [ e|i ] [ Cns - k ];
 !fusion, e.g. naalakkersuisoq
 
 !ikke fusion, replaciv: stammefinal VC slettes gaq -> g, 
 !suffiks initial konsonant slettes lir -> ir = ger, dernæst gemination: kker
 
-define VCtrunkering [ [ e|a|o ] ( [ q|r|k|n|t ] ) -> 0 || _ %^VCT %> ] ;
+define VCtrunkering [ [ e|a|o ] ( [ q|r|k|n|t ] ) -> 0 || _ %^VCT [ %<|%> ] ] ; !%> ved eksempelvis copula
 !n og t 20180309 aht. Algeriet, Kroatien m.fl. !Erstattet af forslag fra Sjur
 
-define SEQtrunkering [ [ g|s|n|m ] [ e|a ] ( Kra ) -> 0 || _ %^CVqT %> ] ;
+define SEQtrunkering [ [ g|s|n|m ] [ e|a ] ( Kra ) -> 0 || _ %^CVqT %< ] ;
 !virker ikke ved fx NIQ fordi der efterlades morfemgrænse to gange. Forsøgt rettet med følgende særregel:
 
 define Vtrunkering [ Vow (Cns) -> 0 || _ %^VT [ %>|%< ] ] ;
 
-define vSlet [ v -> 0 || u %> _ [ i|e|a ] ] ;
+define vSlet [ v -> 0 || u (%^T) [ %>|%< ] _ [ i|e|a ] ] ; !%> ved +VALLAAR+Der/vv
 !En rent ortografisk regel
 
-define jSlet [ j -> 0 || i %> _ ] ; !Tilfoejet 26.5.08
+define jSlet [ j -> 0 || i (%^T) %> _ ] ; !Tilfoejet 26.5.08
 
 define TripleUReduktion [ u u -> u || _ %> u ] ;
 !Nyt 26.6.08 for at forebygge bugs af typen Nuuuk og Kuuup
@@ -334,40 +402,34 @@ define insertB4trc [ 0 -> j || a Vow [ %>|%^CLIT ] _ [o|u] ,,                !eq
                      0 -> j || {oo} [q|r] %^T %> _ u ,,                      !qallunaajuvoq, mattusuujuvoq, (før progressivVassimilering)
                      0 -> j || {uu} k %^T %> _ u ] ;
 
-define insertAFTtrc [ 0 -> g || a (%>) Vow (Segment) (Dummy) %> _ {inna} ,,
+define insertAFTtrc [ 0 -> g || a (%^T) (%>) Vow (Segment) (Dummy) (%^T) %> _ {inna} ,,
                       0 -> g || i (%>) [e|i] (Segment) (Dummy) %> _ {inna} ,,
-                      0 -> g || [o|u] (%>) [o|u] (Segment) (Dummy) %> _ {inna} ,,
+                      0 -> g || e e %^T %> _ {inna} ,,
+                      0 -> [ 0|g ] || [o|u] (%^T) (%>) [o|u] (Segment) (Dummy) %> _ {inna} ,,
                       0 -> j || {aa} (Segment) (Dummy) %> _ {alla} ,,              !nangaajallappoq, *nangaavallappoq
                       0 -> v || {aa} (%>) _ [a|i] ,,
+                      0 -> v || {aa} (%^T) %< _ [ a|i ] ,,
                       0 -> v || [e|i] (%>) [e|i] _ [e|i] ,,
                       0 -> j || a (%^T) %> i _ a ,,                                !Særlig regel til IAR+nv+HTR+vv efter a
-                      0 -> j || a %> i %^CLIT _ {aa} ,,                            !Snæver regel for ..gai+AASIIT
+                      0 -> j || a (%^T) %< i %^CLIT _ {aa} ,,                            !Snæver regel for ..gai+AASIIT
                       0 -> j || a %> i _ a %> i ,,
                       0 -> i || [Cns|%-] %^EPH _ %^CLIT ,,
                       0 -> j || a ( %^T ) ( %> ) a %^CLIT _ a a ,,
                       0 -> %- || a %^CLIT _ a a .#. ] ;
 
+define insertBFinfl [ 0 -> j || a %< a %< _ u k ] ;
 
 echo <<< Cleanup >>>
-define DobbeltmorfemgraenseVaek [ %> -> 0 || %> _ ] ;
-define TruncVaek [ %^T -> 0 ] ;
-define PossessortruncVaek [ %^POSST -> 0 ] ;
-define IngenArkefonemer [ g2 -> g, g3 -> 0, g4 -> 0 ] ;
 define DummyDeletion [ Dummy -> 0 ] ;
-define ProgIVaek [ %^ProgI -> 0 ] ;
 
 !##### TEMPORARY!
-define caretcaret [ [ %^ %^ ] -> 0 || _ (%^T) %> ] ; ! remove temporary dummies LEXICON HTR_schwa_SAQ_nnip + TVschwa + TV-mod_schwa
+define caretcaret [ [ %^ %^ ] -> 0 || _ (%^T) %> ] .o. [ %^ -> 0 ] ; ! remove temporary dummies LEXICON HTR_schwa_SAQ_nnip + TVschwa + TV-mod_schwa
 !#####
 
 echo <<< Compilation >>>
 read regex [
 ! Lexicon ! Kommenter inn disse to linjer dersom du også læser inn leksikon-fst-en
 ! .o.     ! i begynnelsen av filen. Se kommentar øverst.
-schwacaret
-.o.
-caretcaret
-.o.
 geminationEQ ! l -> l l , s ->  t s  ||  [ Vow|%^T ] _ Vow Cns %^GEMEQ %> %^T NonUvular ; !PL20200717
 .o.
 geminationS !(r) g -> [ k k ], j -> [ t s ], s -> [ t s ], m -> [ m m ], n -> [ n n ], [ n g ] -> [ n n g], q -> [ q q ], r -> [ q q ], t -> [ t t ], v -> [ p p ] || [ Vow|%^T ] _ Vow (Cns) %^GEMS %< %^T NonUvular ; !geminating stops
@@ -384,8 +446,6 @@ CHtrunkering ![ c h -> 0 || i _ %^T %< {up} ]
 .o.
 InflBorderDel !define InflBorderDel [%^GEMS|%^GEM|%^Loan|%^GEMEQ ] -> 0 ;
 .o.
-InflBorderDel2 !define InflBorderDel2 %< -> %> ; !normalization of morpheme boundary
-.o.
 roĸ ![ o -> 0 || r _ ĸ %^VCT %> u [m|p] ] ! Aĸajaroĸ + Rel -> Aĸajarĸup
 .o.
 uaĸ ![ u a ĸ %^VCT %> u p -> û p ] ; ! suaĸ+Rel -> sûp og nguaĸ+Rel -> ngûp
@@ -396,37 +456,11 @@ metagem
 .o.
 htrass
 .o.
-g5toX
-.o.
-schwaltos
-.o.
-schwatoX
-.o.
-fricat
-.o.
-j2toX
-.o.
-schwa2toX
-.o.
-AltNegInf ![ n -> 0 || r %> %^ALTINF _ a ] ;
-.o.
-c2slet ![ c2 -> 0 || Cns _ %> ] 04
-.o.
-c2v ![ c2 %> v -> p p || Vow _ Vow ] 05
-.o.
-IndikativVu ![ v -> p || [ p|r ] %> _ [ u|i|a|o ] ] 06
-.o.
 Possessortrunc ![ i t -> i || [ e|u|i ] (Cns) %> (%^T) _ %^POSST] 07
 .o.
-PossessortruncLangvokal ![ i t -> i || a a q %< %^T _ %^POSST ] ; ! PL20250512 snæver regel til bl.a. angajoqqaavi for *angajoqqaavit
-.o.
-gaqTrunc
-.o.
-VCtrunkering ![ [ e|a|o ] ( [ q|r|k|n|t ] ) -> 0 || _ %^VCT %> ]
+VCtrunkering ![ [ e|a|o ] ( [ q|r|k|n|t ] ) -> 0 || _ %^VCT %< ]
 .o.
 SEQtrunkering ! define SEQtrunkering [ [ g|s|n|m ] [ e|a ] Kra -> 0 || _ %^CVqT %> ] 13
-.o.
-DobbeltmorfemgraenseVaek ! [ %> -> 0 || %> _ ] ; !midlertidigt udkommenteret, da det blokerer for xxx-løsningen. Skal nok løses i der-infl. i stedet.
 .o.
 Vtrunkering ![ Vow (Cns) -> 0 || _ %^VT %> ] 14
 .o.
@@ -434,25 +468,23 @@ Qageminering ![ a q -> q a ||Vow _ %> %^ST ] ; 25
 .o.
 Qogeminering ![ o q -> q u ||Vow _ %> %^ST ] ; 26
 .o.
-recessiveAFTCns
-.o.
-recessiveAFTVow
-.o.
 nasalization
 .o.
 frikativisering ![ q -> r || Vow _ [ %> Segment|%^CLIT ] ] ;
 .o.
 insertB4trc
 .o.
-g2toX
+schwaltos
 .o.
-g4toX
+schwatoX
 .o.
-g3toX
+fricat
 .o.
-fus
+schwa2toX
 .o.
-gtor
+recessiveCns
+.o.
+alternatingT
 .o.
 trunkering ![ Cns -> 0 || _ [ %> ] %^T ] ;
 .o.
@@ -460,49 +492,47 @@ ProgressivIA ! [ Vow (->) e || [ e|i ] %> ( %^T ) %^ProgI _ Uvular ] ;
 .o.
 progru
 .o.
-ProgIVaek ! [ %^ProgI -> 0 ] ;
+insertAFTtrc
 .o.
-TruncVaek ! [ %^T -> 0 ] ; 31
+progressivVassimilering ![ [ u|o|i|e ] -> a || a %> ( %^T ) _  ( %> ) Cns ] ;
 .o.
-ttaaqAssibilering ![ t t -> s s || i %^CLIT _ ] !flyttet fra linie 320 hertil  for at forbygge at
+schwacaret
 .o.
-gtok
+caretcaret
 .o.
-regrass
+c2toX
 .o.
-assibilation
+n2toX
 .o.
-PossessortruncVaek ![ %^POSST -> 0 ] 09
+gtoX
 .o.
-ctoq
+vtoX
+.o.
+insertBFinfl
 .o.
 VowelLowering
 .o.
 VowelRaising
 .o.
-VowelRaising2
-.o.
-VowelRaising3
-.o.
-insertAFTtrc
-.o.
-progressivVassimilering ![ [ u|o|i|e ] -> a || a %> ( %^T ) _  ( %> ) Cns ] ;
-.o.
 clitisVAssimilation ![ Vow -> a || a %^CLIT _ ]
 .o.
-clitisAass ![ Vow -> a || a _ %^CLIT ] ;
-.o.
 aasiit1Vokal ![ a -> 0 || _ %^CLIT a a ]
-.o.
-IngenArkefonemer ![ g2 -> g, g3 -> 0, g4 -> 0  ]
-.o.
-CnsReduktion ! [ Cns -> 0 || _ %> ( \Segment ) s s ] ;
 .o.
 jSlet
 .o.
 TripleUReduktion ![ u u -> u || _ %> u ] ;
 .o.
 vSlet ![ v -> 0 || u %> _ [ i|e|a ] ] ; !En rent ortografisk regel
+.o.
+gijartur
+.o.
+ttaaqAssibilering ![ t t -> s s || i %^CLIT _ ] !flyttet fra linie 320 hertil  for at forbygge at
+.o.
+regrass
+.o.
+assibilation
+.o.
+InflBorderDel2 !define InflBorderDel2 %< -> %> ; !normalization of morpheme boundary
 .o.
 DummyDeletion ] ; ![ Dummy -> 0 ]
 

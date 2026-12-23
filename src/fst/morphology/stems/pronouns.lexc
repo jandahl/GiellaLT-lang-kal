@@ -55,7 +55,7 @@ AA+inna:aajiv	DemPron4 ;
 AA+kanna:aakan	DemPron4 ;
 AA+qanna:aaqam	DemPron4 ;
 AA+sanna:aasam	DemPron4 ;
-AA+pinnga+RALAAQ+Der/nn+NNGUAQ+Der/nn+Gram/Dem+Pron+Abs+Pl@U.Num.Pl@:aapikkoralaannguit@U.Num.Pl@	Z1nnguaqZ ;
+AA+pinnga+RALAAQ+Der/nn+NNGUAQ+Der/nn+Gram/Dem+Pron+Abs+Pl@U.Num.Pl@:aapikkoralaannguit@U.Num.Pl@	Z1nnguaqZmorf ;
 AA+pinnga+RALAAQ+Der/nn+SUAQ+Der/nn+Gram/Dem+Pron+Abs+Pl@U.Num.Pl@:aapikkoralaarsuit@U.Num.Pl@	Z2aqZmorf ;
 AA+pinnga+RALAAQ+Der/nn+NNGUAQ+Der/nn+Gram/Dem+Pron+Abs+Sg:aapinngaralaannguaq # ; !Z1nnguaqSZ fjernet da den ikke er produktiv - ingen andre går til dette leksikon
 AA+pinnga+RALAAQ+Der/nn+SUAQ+Der/nn+Gram/Dem+Pron+Abs+Sg:aapinngaralaarsuaq	Z2aqZmorf ;
@@ -188,13 +188,13 @@ LEXICON DemAdv1	!(av,pav,qav,kan,qam,sam,pik,ik,kig) (følgende til UpkiSuaq av,
 +Gram/Dem+Adv+Trm+R+Der/nv+UTE+Der/vn:%>unnassut	tptmorf ;
 +Gram/Dem+Adv+Lok:%>ani	LokVb ;
 +Gram/Dem+Adv+Lok+ARAQ:%>aneeraq	K ;
-+Gram/Dem+Adv+Lok+RALAK+Der/nn+NNGUAQ+Der/nn:%>aneralannguaq	Z1nnguaqZ ;
++Gram/Dem+Adv+Lok+RALAK+Der/nn+NNGUAQ+Der/nn:%>aneralannguaq	Z1nnguaqZmorf ;
 !+Gram/Dem+Adv+Lok+TTAAQ:anissaaq	# ; !livm 20170816 !overflødig
 +Gram/Dem+Adv+Lok+MIU+Der/nn:%>animiu	Z1Zmorf ; !liv 170405
 +Gram/Dem+Adv+Lok+MIU+Der/nn+Err/Sub:%>anermiu	Z1Zmorf ;
 +Gram/Dem+Adv+Lok+NGAAQ+TSIAQ:%>aningaatsiaq Krestr ;
 +Gram/Dem+Adv+Lok+NGAAQ+TSIAQ+SUAQ:%>aningaatsiarsuaq Krestr ;
-+Gram/Dem+Adv+Lok+NNGUAQ:%>aninnguaq	Z1nnguaqZ ; !ikaninnguaq
++Gram/Dem+Adv+Lok+NNGUAQ:%>aninnguaq	Z1nnguaqZmorf ; !ikaninnguaq
 +Gram/Dem+Adv+Lok+PIAQ:%>anerpiaq	K ; !tassanerpiaq
 +Gram/Dem+Adv+Lok+SUAQ:%>anersuaq	Z2aqZ ; !pavanersuaq
 +Gram/Dem+Adv+Abl:%>annga	DemAdv_AblVb ;
@@ -248,7 +248,7 @@ uv+Gram/Dem+Adv+Via+Err/Sub:%>ugguunaatigut	ViaVb ;
 LEXICON DemAdv3
 +Gram/Dem+Adv+Trm:^T%>anga	UpkiSuaq ;
 +Gram/Dem+Adv+Trm+R+Der/nv:^T%>angar	IV_r ;
-+Gram/Dem+Adv+Trm+UTE+Der/nv:^T%>angaap flex_tv2_ute_inflections ; !XTuteXmorf 20251010 for at forhindre ma+Gram/Dem+Adv+Trm+UTE+Der/nv+Gram/TV+Gram/Pass+NIQ+Der/vn+UTE+Der/nn+N+Abs+Sg
++Gram/Dem+Adv+Trm+UTE+Der/nv:^T%>angaap transitive_inflections ; ! flex_tv2_ute_inflections !XTuteXmorf 20251010 for at forhindre ma+Gram/Dem+Adv+Trm+UTE+Der/nv+Gram/TV+Gram/Pass+NIQ+Der/vn+UTE+Der/nn+N+Abs+Sg
 +Gram/Dem+Adv+Lok:^T%>ani	LokVb ;
 +Gram/Dem+Adv+Abl:^T%>annga	UpkiSuaq ;
 +Gram/Dem+Adv+Abl+R+Der/nv:^T%>anngar	IV_r ;
@@ -324,7 +324,7 @@ LEXICON DemPron1	!(av,pav,qav,kan,qam,sam,im,ik,man,uv, også dem med 'TA' foran
 +Gram/Dem+Pron+QAR+Der/vv:%>naqar IV_r ;
 +SUAQ+Der/nn+Gram/Dem+Pron:%>narsuaq	Z2aqZmorf ; !takannarsuit
 +TUAQ+Der/nn+Gram/Dem+Pron:%>natuaq	Z1Zmorf ; !taannatuaavoq
-+VIK+Der/nn+Gram/Dem+Pron+Abs+Sg:%>navik Z2-Zmorf ;
++VIK+Der/nn+Gram/Dem+Pron+Abs+Sg:%>navik Z2_Zmorf ;
 +VIK+Der/nn+SUAQ+Der/nn+Gram/Dem+Pron+Abs+Sg:%>navissuaq Z2aqZmorf ;
 +Gram/Dem+Pron+Abs+Pl:%>kua	K_plur ;
 +Gram/Dem+Pron+Abs+Pl:%>ku	K_plur ;
@@ -389,6 +389,7 @@ LEXICON DemPron2	!(uv)
 +Gram/Dem+Pron+U@U.Num.Pl@+Der/nv:^T%>kuu@U.Num.Pl@	IV_voq ;
 +Gram/Dem+Pron+Abs+Sg:^T%>na	Krestr ;
 +Gram/Dem+Pron+Abs+Pl:^T%>ku	K_plur ;
++Gram/Dem+Pron+Abs+Pl+Orth/Youth:^T%>kua	K_plur ;
 +Gram/Dem+Pron+Rel+Sg:^T%>uma	Krestr ;
 +Gram/Dem+Pron+Rel+Sg+Err/Sub:^T%>umap	Krestr ;
 +Gram/Dem+Pron+Rel+Pl:^T%>kua	K_plur ;
@@ -738,6 +739,7 @@ LEXICON PersPron2	!(illit:il)
 +Gram/Pers+Pron+Trm+2Pl:%>issinnut	TrmVb ;
 +Gram/Pers+Pron+Via+2Sg:%>ikkut	ViaVb ;
 +Gram/Pers+Pron+Via+2Pl:%>issigut	ViaVb ;
++Gram/Pers+Pron+Via+2Pl+Orth/Alt+Use/-Spell:%>issitigut	# ;
 +Gram/Pers+Pron+Aeq+2Sg:%>ittut	AeqVb ;
 +Gram/Pers+Pron+Aeq+2Pl:%>issitut	AeqVb ;
 +NNGUAQ+Der/nn+Gram/Pers+Pron+Abs+2Sg:%>linnguaq	Krestr ;
